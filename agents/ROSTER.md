@@ -102,16 +102,16 @@ verdict (promising / dead / inconclusive), next step.
 
 ## Batch 08 — CI candidate checks (re-aimed)
 
-- [ ] Agent 071: CI implement agent-032+049 brainwallet lists (1343)
-- [ ] Agent 072: CI implement agent-033 hash constructions (232)
-- [ ] Agent 073: CI implement agent-048 trivial scalars
-- [ ] Agent 074: CI implement grey-map candidate set v1 (batch 06)
-- [ ] Agent 075: CI grey-map candidate set v2 (batch 07 variants)
-- [ ] Agent 076: Digit-generator simulation vs fingerprint (agent 045)
-- [ ] Agent 077: Colour-sequence maps M/G/N/O joint extraction CI set
-- [ ] Agent 078: Letter-position / A1Z26 stream decodings under map
-- [ ] Agent 079: Date/time + obvious scalar CI closure
-- [ ] Agent 080: Address hash160 relations to map outputs
+- [x] Agent 071: CI implement agent-032+049 brainwallet lists (1343)
+- [x] Agent 072: CI implement agent-033 hash constructions (232)
+- [x] Agent 073: CI implement agent-048 trivial scalars
+- [x] Agent 074: CI implement grey-map candidate set v1 (batch 06)
+- [x] Agent 075: CI grey-map candidate set v2 (batch 07 variants)
+- [x] Agent 076: Digit-generator simulation vs fingerprint (agent 045)
+- [x] Agent 077: Colour-sequence maps M/G/N/O joint extraction CI set
+- [x] Agent 078: Letter-position / A1Z26 stream decodings under map
+- [x] Agent 079: Date/time + obvious scalar CI closure
+- [x] Agent 080: Address hash160 relations to map outputs
 
 ## Batch 09 — Adversarial / meta (grey-map aware)
 
