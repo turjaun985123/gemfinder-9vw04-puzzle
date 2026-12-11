@@ -38,4 +38,12 @@ Verdicts:
   image missing, harness parity hole fix specified not applied.
 - 200 final report draft (batch-20 fold-in by coordinator).
 
-Status before CI: NOT SOLVED, hits 0 pending census verdict.
+CI: commit 7938071, run 48837408523 GREEN. Census: admitted 7,934
+objects, truncated 0, oracle_checked 0. F_clean real: tier1 50/624,
+tier2 16/122, tier12 (190-literal headline) 66/746, grand union
+169/1586. Controls equal or higher (tier12 M80 G114 N99 shuffled73;
+grand M202 G254 N267 shuffled228) — no separation, as pre-registered
+not signal. MITM sizing: baby table 2^24, giant steps 2^30.157
+(tier12) / 2^31.514 (grand) over 8 placements. F_real>0, so lane is
+sized, not closed; owner-PC run gated on synthetic proof +
+RELATION_HIT fix. NOT SOLVED, hits 0. Round 2 closed 200/200.
