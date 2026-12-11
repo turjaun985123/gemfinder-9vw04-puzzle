@@ -76,16 +76,16 @@ verdict (promising / dead / inconclusive), next step.
 
 ## Batch 06 — Grey map I (re-aimed 2026-12-11: grey numbers = map, not shifts)
 
-- [ ] Agent 051: Grey digit as index into its own row (char/pair column)
-- [ ] Agent 052: Grey digit as offset from O pair (fwd/back/mirror)
-- [ ] Agent 053: Grey digits as order permutation (stable sort by digit)
-- [ ] Agent 054: Grey digit pairs as coordinates (row/col, flat index)
-- [ ] Agent 055: Grey digits as variable skip lengths (cumulative)
-- [ ] Agent 056: Mirror doubling: map on mirrored grid, 20+20 lengths
-- [ ] Agent 057: Grey map into alphabet cycle / letter positions
-- [ ] Agent 058: Grey digits select/order other colour sequences M/G/N
-- [ ] Agent 059: Grey map chained/repeated application
-- [ ] Agent 060: Grey-map outputs scored vs WIF shape + 9vwo4 filter; CI set design
+- [x] Agent 051: Grey digit as index into its own row (char/pair column)
+- [x] Agent 052: Grey digit as offset from O pair (fwd/back/mirror)
+- [x] Agent 053: Grey digits as order permutation (stable sort by digit)
+- [x] Agent 054: Grey digit pairs as coordinates (row/col, flat index)
+- [x] Agent 055: Grey digits as variable skip lengths (cumulative)
+- [x] Agent 056: Mirror doubling: map on mirrored grid, 20+20 lengths
+- [x] Agent 057: Grey map into alphabet cycle / letter positions
+- [x] Agent 058: Grey digits select/order other colour sequences M/G/N
+- [x] Agent 059: Grey map chained/repeated application
+- [x] Agent 060: Grey-map outputs scored vs WIF shape + 9vwo4 filter; CI set design
 
 ## Batch 07 — Grey map II + WIF construction (re-aimed)
 
