@@ -10,24 +10,20 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch13 seat 121
-        run: python3 tools/ci/check_121_scan.py
-      - name: Batch13 seat 122
-        run: python3 tools/ci/check_122_scan.py
-      - name: Batch13 seat 123
-        run: python3 tools/ci/check_123_scan.py
-      - name: Batch13 seat 124
-        run: python3 tools/ci/check_124_scan.py
-      - name: Batch13 seat 125
-        run: python3 tools/ci/check_125_scan.py
-      - name: Batch13 seat 126
-        run: python3 tools/ci/check_126_scan.py
-      - name: Batch13 seat 127
-        run: python3 tools/ci/check_127_scan.py
-      - name: Batch13 seat 128
-        run: python3 tools/ci/check_128_scan.py
-      - name: Batch13 seat 129
-        run: python3 tools/ci/check_129_scan.py
+      - name: Batch14 seat 131
+        run: python3 tools/ci/check_131_mask.py
+      - name: Batch14 seat 132
+        run: python3 tools/ci/check_132_mask.py
+      - name: Batch14 seat 133
+        run: python3 tools/ci/check_133_mask.py
+      - name: Batch14 seat 134
+        run: python3 tools/ci/check_134_mask.py
+      - name: Batch14 seat 135
+        run: python3 tools/ci/check_135_mask.py
+      - name: Batch14 seat 136
+        run: python3 tools/ci/check_136_mask.py
+      - name: Batch14 seat 139
+        run: python3 tools/ci/check_139_mask.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

@@ -86,16 +86,16 @@ Canonical semantics (fixed here, before any run):
 
 ## Batch 14 — Mask-middle preimage deep dive (seats 131-140)
 
-- [ ] Agent 131: 20-char middle from best grey extractions (batches 11-13) in 36-char frame, hash variants sha256/sha512/ripemd160-combos, cap 20k
-- [ ] Agent 132: Frame slot variants: 6-char head rules (token-derived, cycle, grey-derived) x token 9vw04/9vwo4 x middle sources
-- [ ] Agent 133: Each-char-twice filter applied to middle candidates; type-constrained chance accounting
-- [ ] Agent 134: Middle = 20 chars but frame lengths 36/40/51/52 placements; literal-WIF gate census
-- [ ] Agent 135: Passphrase forms of frame: separators, spaces, case, reversed, mirrored; sha256 lane cap 20k
-- [ ] Agent 136: Preimage as hex/base58/base36 decoding lanes (validity gates first)
-- [ ] Agent 137: Token-twice in output vs preimage: designability analysis + filter maths update
-- [ ] Agent 138: 36-char fragment as WIF prefix: BSGS union width recomputation with round-2 extractions
-- [ ] Agent 139: Controls: same frame pipeline on M/G/N/shuffled middles; separation test
-- [ ] Agent 140: Mask-middle synthesis: live/dead verdict with exact enumeration bounds
+- [x] Agent 131: 20-char middle from best grey extractions (batches 11-13) in 36-char frame, hash variants sha256/sha512/ripemd160-combos, cap 20k
+- [x] Agent 132: Frame slot variants: 6-char head rules (token-derived, cycle, grey-derived) x token 9vw04/9vwo4 x middle sources
+- [x] Agent 133: Each-char-twice filter applied to middle candidates; type-constrained chance accounting
+- [x] Agent 134: Middle = 20 chars but frame lengths 36/40/51/52 placements; literal-WIF gate census
+- [x] Agent 135: Passphrase forms of frame: separators, spaces, case, reversed, mirrored; sha256 lane cap 20k
+- [x] Agent 136: Preimage as hex/base58/base36 decoding lanes (validity gates first)
+- [x] Agent 137: Token-twice in output vs preimage: designability analysis + filter maths update
+- [x] Agent 138: 36-char fragment as WIF prefix: BSGS union width recomputation with round-2 extractions
+- [x] Agent 139: Controls: same frame pipeline on M/G/N/shuffled middles; separation test
+- [x] Agent 140: Mask-middle synthesis: live/dead verdict with exact enumeration bounds
 
 ## Batch 15 — Digit-generator fingerprint (seats 141-150)
 
