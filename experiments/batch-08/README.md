@@ -25,3 +25,28 @@ Status before CI: NOT SOLVED, hits 0, candidates checked 0 (all prior
 batches). A green CI run with hits=0 in every step closes these
 families by exhaustion of their stated enumerations; any hits>0 stops
 the programme line immediately per law 3.
+
+## CI results (run 48821741868, commit fccc737) — RED at seat 079
+
+Steps 071–078 passed, all hits=0. Seat 079 failed its Jacobian
+self-test (mixed-addition Z3 formula had an extra factor of z; fixed
+in the follow-up commit). Seat 080 was skipped. Counts printed by CI:
+
+- 071 brainwallet: generated 1343, unique 852, hits 0
+- 072 hashes: registered/distinct/checked 232, hits 0
+- 073 trivial: generated 2270, unique 2095, hits 0
+- 074 grey-map A–D + controls: generated 460, checked 486, literal_valid 0, hits 0
+- 075 grey-map v2: generated 15806 (pair_collapse 5472 gate_pass 0,
+  take_d 1118 gate_pass 0, preimage36 9216 ec_checked 9216), hits 0
+- 076 generator sim: no oracle candidates; every simulated generator
+  leaves ~24–31 fingerprint metrics in the extreme tail vs the real
+  stream — no tested label-symmetric/constrained sampler reproduces
+  the digit fingerprint (incl. +1 suppression, P-arc, lag equality)
+- 077 colours: real checked 5320 hits 0; shuffled control checked
+  5320 hits 0; total 10640
+- 078 positions: generated 16524, unique/checked 11848, x_only 0, hits 0
+- 079 dates: FAILED self-test before checking (0 checked this run)
+- 080 hash160: skipped
+
+Oracle-checked subtotal this run (071–078, excl. control):
+852+232+2095+486+9216+5320+11848 = 30,049. Hits 0. NOT SOLVED.

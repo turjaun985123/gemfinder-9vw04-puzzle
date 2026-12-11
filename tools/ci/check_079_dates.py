@@ -85,7 +85,7 @@ def jac_add_g(pt):
     v = x * i % P
     x3 = (r * r - j - 2 * v) % P
     y3 = (r * (v - x3) - 2 * y * j) % P
-    z3 = ((z + h) * (z + h) - zz - hh) % P * z % P   # 2*z*h
+    z3 = 2 * z * h % P
     return (x3, y3, z3)
 
 
