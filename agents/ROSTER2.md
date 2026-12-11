@@ -164,13 +164,13 @@ Canonical semantics (fixed here, before any run):
 
 ## Batch 20 — Synthesis v2 (seats 191-200)
 
-- [ ] Agent 191: Ranking v2: all round-1+2 hypotheses, live/weak/dead with evidence
-- [ ] Agent 192: Negative census v2: round-2 enumerations with exact bounds, reconciled totals
-- [ ] Agent 193: Hint cross-check v2 incl. any new hints found in batch 19
-- [ ] Agent 194: Generator fingerprint verdict synthesis (batch 15)
-- [ ] Agent 195: Grey-map verdict synthesis (batches 11-14,16-17): beaten controls or not
-- [ ] Agent 196: BSGS/rainbow verdict synthesis (batches 17-18)
-- [ ] Agent 197: Exact remaining gap v2: single unknown restated or narrowed
-- [ ] Agent 198: Decision pack v2: ask author / park / grind, with updated questions
-- [ ] Agent 199: Reproducibility audit: every CI count in round 2 traced to run id + commit
-- [ ] Agent 200: Final report draft: solved or not, totals, ranked live, gap
+- [x] Agent 191: Ranking v2: all round-1+2 hypotheses, live/weak/dead with evidence
+- [x] Agent 192: Negative census v2: round-2 enumerations with exact bounds, reconciled totals
+- [x] Agent 193: Hint cross-check v2 incl. any new hints found in batch 19
+- [x] Agent 194: Generator fingerprint verdict synthesis (batch 15)
+- [x] Agent 195: Grey-map verdict synthesis (batches 11-14,16-17): beaten controls or not
+- [x] Agent 196: BSGS/rainbow verdict synthesis (batches 17-18)
+- [x] Agent 197: Exact remaining gap v2: single unknown restated or narrowed
+- [x] Agent 198: Decision pack v2: ask author / park / grind, with updated questions
+- [x] Agent 199: Reproducibility audit: every CI count in round 2 traced to run id + commit
+- [x] Agent 200: Final report draft: solved or not, totals, ranked live, gap

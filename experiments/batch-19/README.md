@@ -52,4 +52,8 @@ Pre-CI verdicts:
   union MITM (never CI). 20-char/token/preimage verdicts unchanged.
   Seat 179 harness parity hole verified still open.
 
-Status before CI: NOT SOLVED, hits 0 pending CI verdict.
+CI: commit 312f29b, first run 48834655214 RED (seat 181 positive
+control bytes vs hex-string), fix 1c953d5, run 48834764671 GREEN.
+Checked: 181 real 7488 + control 3744; 182 total 355; 183 checked
+9701; 184 checked 10149; 188 census 0 candidates; 190 synthetic 141.
+Truncated 0, hits 0. NOT SOLVED.
