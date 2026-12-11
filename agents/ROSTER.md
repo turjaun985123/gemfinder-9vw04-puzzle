@@ -63,76 +63,76 @@ verdict (promising / dead / inconclusive), next step.
 
 ## Batch 05 — Shanks / BSGS
 
-- [ ] Agent 041: BSGS feasibility vs published pubkey (range needed)
-- [ ] Agent 042: BSGS if key in small/structured range: bounds
-- [ ] Agent 043: Shanks = square-root / factorisation clue instead?
-- [ ] Agent 044: Daniel Shanks other work: Tonelli-Shanks
-- [ ] Agent 045: Baby-step = small steps in grid sequence?
-- [ ] Agent 046: Pollard kangaroo vs BSGS for this target
-- [ ] Agent 047: Grid digits as BSGS interval endpoints
-- [ ] Agent 048: 'Overlook the obvious': obvious key candidates list
-- [ ] Agent 049: Brainwallet passphrase candidates from post
-- [ ] Agent 050: WIF prefix K/L + checksum constraint analysis
+- [x] Agent 041: BSGS feasibility vs published pubkey (range needed)
+- [x] Agent 042: BSGS if key in small/structured range: bounds
+- [x] Agent 043: Shanks = square-root / factorisation clue instead?
+- [x] Agent 044: Daniel Shanks other work: Tonelli-Shanks
+- [x] Agent 045: Baby-step = small steps in grid sequence?
+- [x] Agent 046: Pollard kangaroo vs BSGS for this target
+- [x] Agent 047: Grid digits as BSGS interval endpoints
+- [x] Agent 048: 'Overlook the obvious': obvious key candidates list
+- [x] Agent 049: Brainwallet passphrase candidates from post
+- [x] Agent 050: WIF prefix K/L + checksum constraint analysis
 
-## Batch 06 — Skip cipher
+## Batch 06 — Grey map I (re-aimed 2026-12-11: grey numbers = map, not shifts)
 
-- [ ] Agent 051: Every Nth char of grid: N=2..26 readings
-- [ ] Agent 052: Every Nth char of post text
-- [ ] Agent 053: Skip cipher on pairs, colours as selector
-- [ ] Agent 054: Diagonal / column-major grid readings
-- [ ] Agent 055: Spiral / boustrophedon grid readings
-- [ ] Agent 056: Colour-filtered subsequences (blue only etc)
-- [ ] Agent 057: Digit-only and letter-only subsequences
-- [ ] Agent 058: Fixed interval in alphabet-order sequence
-- [ ] Agent 059: Skip + mirror combinations
-- [ ] Agent 060: Skip cipher output scored as Base58/WIF-like
+- [ ] Agent 051: Grey digit as index into its own row (char/pair column)
+- [ ] Agent 052: Grey digit as offset from O pair (fwd/back/mirror)
+- [ ] Agent 053: Grey digits as order permutation (stable sort by digit)
+- [ ] Agent 054: Grey digit pairs as coordinates (row/col, flat index)
+- [ ] Agent 055: Grey digits as variable skip lengths (cumulative)
+- [ ] Agent 056: Mirror doubling: map on mirrored grid, 20+20 lengths
+- [ ] Agent 057: Grey map into alphabet cycle / letter positions
+- [ ] Agent 058: Grey digits select/order other colour sequences M/G/N
+- [ ] Agent 059: Grey map chained/repeated application
+- [ ] Agent 060: Grey-map outputs scored vs WIF shape + 9vwo4 filter; CI set design
 
-## Batch 07 — WIF construction
+## Batch 07 — Grey map II + WIF construction (re-aimed)
 
-- [ ] Agent 061: WIF anatomy: which chars grid could supply
-- [ ] Agent 062: Uppercase grid letters -> WIF charset mapping
-- [ ] Agent 063: Digits in grid -> WIF digits positions
-- [ ] Agent 064: Colour -> case (upper/lower) mapping hypothesis
-- [ ] Agent 065: Pair -> single WIF char encoding (25x10=250)
-- [ ] Agent 066: Grid 1050 chars -> 52 WIF chars selection rules
-- [ ] Agent 067: Checksum-first construction constraints
-- [ ] Agent 068: Compressed vs uncompressed WIF (52 vs 51)
-- [ ] Agent 069: Mask 36 chars = truncated WIF? which 36?
-- [ ] Agent 070: Repeated 9vw04 in WIF: probability/structure
+- [ ] Agent 061: 20 grey digits -> 52-char WIF: length arithmetic options
+- [ ] Agent 062: Other colours as maps too? blue/lavender digit maps
+- [ ] Agent 063: Grey map on post text / address / token strings
+- [ ] Agent 064: Colour -> case mapping under grey-map extraction
+- [ ] Agent 065: Pair -> single WIF char under map selection
+- [ ] Agent 066: Map selection rules ranked by author-plausibility
+- [ ] Agent 067: Checksum-first: which map outputs can be valid WIF
+- [ ] Agent 068: Compressed vs uncompressed under map lengths
+- [ ] Agent 069: Mask 36 vs grey 20+16 / mirror 40 / token positions
+- [ ] Agent 070: Repeated 9vwo4 in map outputs: filter design
 
-## Batch 08 — Crypto transforms
+## Batch 08 — CI candidate checks (re-aimed)
 
-- [ ] Agent 071: SHA256(post) / SHA256(grid) as privkey checks
-- [ ] Agent 072: Brainwallet variants (sha256 passphrase list)
-- [ ] Agent 073: Hash of token / address / pubkey variants
-- [ ] Agent 074: XOR grid-derived bytes with token
-- [ ] Agent 075: Grid pairs as bytes (letter*10+digit)
-- [ ] Agent 076: Base conversions of grid digit stream
-- [ ] Agent 077: Colour values as base-5 number
-- [ ] Agent 078: Letter positions (A1Z26) stream decodings
-- [ ] Agent 079: Date/time-derived key candidates
-- [ ] Agent 080: Address hash160 relations to grid numbers
+- [ ] Agent 071: CI implement agent-032+049 brainwallet lists (1343)
+- [ ] Agent 072: CI implement agent-033 hash constructions (232)
+- [ ] Agent 073: CI implement agent-048 trivial scalars
+- [ ] Agent 074: CI implement grey-map candidate set v1 (batch 06)
+- [ ] Agent 075: CI grey-map candidate set v2 (batch 07 variants)
+- [ ] Agent 076: Digit-generator simulation vs fingerprint (agent 045)
+- [ ] Agent 077: Colour-sequence maps M/G/N/O joint extraction CI set
+- [ ] Agent 078: Letter-position / A1Z26 stream decodings under map
+- [ ] Agent 079: Date/time + obvious scalar CI closure
+- [ ] Agent 080: Address hash160 relations to map outputs
 
-## Batch 09 — Adversarial / meta
+## Batch 09 — Adversarial / meta (grey-map aware)
 
 - [ ] Agent 081: Is puzzle solvable as stated? author-error analysis
 - [ ] Agent 082: 'Technically not correct' statements catalogue
 - [ ] Agent 083: Close-call solvers: public discussion mining
 - [ ] Agent 084: Reddit/Bitcointalk/YouTube solver threads census
-- [ ] Agent 085: Author's other posts / account history clues
+- [ ] Agent 085: Author account history: rename dating, display name
 - [ ] Agent 086: IrrationalLibs era posts
 - [ ] Agent 087: Prize wallet history: key reuse / related addresses
 - [ ] Agent 088: Pubkey point analysis (small x/y? structure?)
-- [ ] Agent 089: Timing: Nov 28 spend -> Dec 21 post meaning
-- [ ] Agent 090: What would 'one person really close' have found?
+- [ ] Agent 089: Timing: Nov 28 spend -> Dec 21 post; hint cadence
+- [ ] Agent 090: What would 'one person really close' have found? grey-map fit
 
 ## Batch 10 — Synthesis + grind
 
 - [ ] Agent 091: Rank all batch 1-9 hypotheses by evidence
-- [ ] Agent 092: Build candidate generator v1 (top hypothesis)
-- [ ] Agent 093: Build candidate generator v2 (runner-up)
+- [ ] Agent 092: Build candidate generator v1 (top hypothesis) for CI
+- [ ] Agent 093: Build candidate generator v2 (runner-up) for CI
 - [ ] Agent 094: CI grind harness: candidate -> oracle, hits only
-- [ ] Agent 095: Rainbow-table build plan with real parameters
+- [ ] Agent 095: Rainbow-table verdict / build plan if space shrinks
 - [ ] Agent 096: BSGS run plan if range hypothesis survives
 - [ ] Agent 097: Negative-results ledger: ruled-out space census
 - [ ] Agent 098: Cross-check every hint against top hypothesis
