@@ -37,16 +37,16 @@ verdict (promising / dead / inconclusive), next step.
 
 ## Batch 03 — Text of post
 
-- [ ] Agent 021: Every-word-clue: word list + first/last letters
-- [ ] Agent 022: Mirror text: reversed post readings
-- [ ] Agent 023: Acrostics / nth word / nth letter of post
-- [ ] Agent 024: Numbers in post: 0.02, 2000, dates, counts
-- [ ] Agent 025: 'Brian' = brain anagram / Shanks link
-- [ ] Agent 026: Misspellings inventory across all 26 posts
-- [ ] Agent 027: Emoji/arrow ⬇️ and punctuation clues
-- [ ] Agent 028: Bio + username GemfinderOfX clues
-- [ ] Agent 029: Post timestamp / status ID as numbers
-- [ ] Agent 030: YouTube overview 'he is close': find + transcribe claims
+- [x] Agent 021: Every-word-clue: word list + first/last letters
+- [x] Agent 022: Mirror text: reversed post readings
+- [x] Agent 023: Acrostics / nth word / nth letter of post
+- [x] Agent 024: Numbers in post: 0.02, 2000, dates, counts
+- [x] Agent 025: 'Brian' = brain anagram / Shanks link
+- [x] Agent 026: Misspellings inventory across all 26 posts
+- [x] Agent 027: Emoji/arrow ⬇️ and punctuation clues
+- [x] Agent 028: Bio + username GemfinderOfX clues
+- [x] Agent 029: Post timestamp / status ID as numbers
+- [x] Agent 030: YouTube overview 'he is close': find + transcribe claims
 
 ## Batch 04 — Rainbow table I
 
