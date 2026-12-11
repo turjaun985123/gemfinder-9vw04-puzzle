@@ -14,7 +14,7 @@ Source: 20 digits d[0..19] with 20 anchors (the source letter's
 pair positions, reading order; anchor row/col per pick i).
 next(i) = d[(i+1) mod 20]. All families make exactly 20 picks.
 
-Pair-target systems (31; each yields letter-20, pair-40, digit-20):
+Pair-target systems (30; each yields letter-20, pair-40, digit-20):
   Single index, positional second axis:
     row_d_col_i        GRID[d][i]              row base0, col = i
     row_d1_col_i       GRID[(d-1) mod 21][i]   row base1, 0 wraps
@@ -108,9 +108,9 @@ Controls, identical pipeline, counts separate, never merged:
   source letter (seat 128 convention), breaking digit-anchor
   pairing. Real source: grey O digits 10219675314392290314.
 
-Accounting (asserted): per source 31 pair systems x 3 takes + 6
-char systems = 99 extracts; x T1-T4 x M0/M1 = 792 shaped; x E1-E3
-= 2,376 encoding offers. Five sources: 495 extracts, 11,880
+Accounting (asserted): per source 30 pair systems x 3 takes + 6
+char systems = 96 extracts; x T1-T4 x M0/M1 = 768 shaped; x E1-E3
+= 2,304 encoding offers. Five sources: 480 extracts, 11,520
 offers, under the hard cap of 20,000 oracle checks (real +
 controls), harness-enforced; truncated must be 0 by arithmetic
 (checked <= offers < cap). Known in-run degeneracies, counted by
@@ -151,8 +151,8 @@ SOURCE_LETTER = {
     "control_N": "N",
     "control_shuffled": "O",
 }
-EXPECTED_EXTRACTS = 99
-EXPECTED_OFFERS = 2376
+EXPECTED_EXTRACTS = 96
+EXPECTED_OFFERS = 2304
 
 
 def load_grid():
@@ -228,7 +228,7 @@ def chain_pick(table, start_digit, hops):
 
 
 def pair_systems(family):
-    """31 systems, each a list of 20 picked pairs, in fixed order."""
+    """30 systems, each a list of 20 picked pairs, in fixed order."""
     digits, anchors = source_data(family)
     letter = SOURCE_LETTER[family]
     prev = [sum(1 for j in range(i) if digits[j] == digits[i])
@@ -314,7 +314,7 @@ def pair_systems(family):
         ("chain_last_3",
          picks(lambda i, d, n, a: chain_pick(LAST_OCC, d, 3))),
     ]
-    assert len(systems) == 31, "pair system count"
+    assert len(systems) == 30, "pair system count"
     return systems
 
 
@@ -347,7 +347,7 @@ def char_systems(family):
 
 
 def family_extracts(family):
-    """99 extracts in deterministic order (name, extract)."""
+    """96 extracts in deterministic order (name, extract)."""
     for name, picked in pair_systems(family):
         yield name + "_letter", "".join(p[0] for p in picked)
         yield name + "_pair", "".join(p[0] + str(p[1]) for p in picked)
@@ -418,8 +418,8 @@ def family_runner(family):
 
 
 def main():
-    print("seat166 rainbow lookup-table: systems=37 extracts_per_"
-          "source=99 sources=5 offers=11880 cap=20000 "
+    print("seat166 rainbow lookup-table: systems=36 extracts_per_"
+          "source=96 sources=5 offers=11520 cap=20000 "
           "transpose_degenerate_systems=4")
     families = OrderedDict(
         (name, (lambda runner, fam: lambda h: runner(h, fam))(

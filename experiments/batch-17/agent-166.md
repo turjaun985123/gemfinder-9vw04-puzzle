@@ -24,7 +24,7 @@ without tiling or truncation.
 
 ## Pre-registered coordinate systems (exact; bases and wrap stated)
 
-Pair-target systems (31; each yields letter-20, pair-40, digit-20):
+Pair-target systems (30; each yields letter-20, pair-40, digit-20):
 
 | Group | Systems |
 |---|---|
@@ -96,8 +96,8 @@ and **shuffled grey** (`random.Random(20261211)` shuffle of the grey
 digits, keeping grey anchors/source letter, seat-128 convention).
 
 Accounting, asserted in code before any check counts as valid:
-per source 31×3 + 6 = **99 extracts**, ×8 shaped = 792, ×3
-encodings = **2,376 offers**; five sources = 495 extracts,
+per source 30×3 + 6 = **96 extracts**, ×8 shaped = 768, ×3
+encodings = **2,304 offers**; five sources = 480 extracts,
 **11,880 offers ≤ cap 20,000** (harness-enforced, real + controls),
 so **truncated must be 0** by arithmetic. Known in-run degeneracies
 counted as duplicates, not signal: T3 = T2 on letter-only extracts;
