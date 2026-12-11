@@ -24,16 +24,16 @@ verdict (promising / dead / inconclusive), next step.
 
 ## Batch 02 — Token 9vw04
 
-- [ ] Agent 011: 9vw04 as Base58-with-0-substitution variants
-- [ ] Agent 012: 9vw04 positions in 36-char mask vs 52-char WIF
-- [ ] Agent 013: Mirror/reverse readings of token + mask
-- [ ] Agent 014: 9vw04 in grid: find v,w,9,4,0 analogues
-- [ ] Agent 015: Spelling-incorrect-on-purpose: which words? Brian/hit/imagine
-- [ ] Agent 016: Token as hex/base36/base62 number
-- [ ] Agent 017: Token twice = repeated substring constraint maths
-- [ ] Agent 018: BINGO GIF frame analysis
-- [ ] Agent 019: Token + address substring relations
-- [ ] Agent 020: 'Not face value': token transformations catalogue
+- [x] Agent 011: 9vw04 as Base58-with-0-substitution variants
+- [x] Agent 012: 9vw04 positions in 36-char mask vs 52-char WIF
+- [x] Agent 013: Mirror/reverse readings of token + mask
+- [x] Agent 014: 9vw04 in grid: find v,w,9,4,0 analogues
+- [x] Agent 015: Spelling-incorrect-on-purpose: which words? Brian/hit/imagine
+- [x] Agent 016: Token as hex/base36/base62 number
+- [x] Agent 017: Token twice = repeated substring constraint maths
+- [x] Agent 018: BINGO GIF frame analysis
+- [x] Agent 019: Token + address substring relations
+- [x] Agent 020: 'Not face value': token transformations catalogue
 
 ## Batch 03 — Text of post
 
