@@ -22,4 +22,4 @@ generator ID would not help key recovery (digits already known) absent
 an evidenced seed=key/payload link. Pre-registered CI reading rules in
 agent-150.md section 6.
 
-Status before CI: NOT SOLVED, hits 0 pending CI verdict.
+CI run 48830548471 GREEN: all generator classes rejected as sole mechanism (real extreme 75/162 metrics iid, 78/162 shuffled); 0 oracle candidates, hits 0. NOT SOLVED.

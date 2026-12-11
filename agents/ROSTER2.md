@@ -112,16 +112,16 @@ Canonical semantics (fixed here, before any run):
 
 ## Batch 16 — Mirror mechanisms (seats 151-160)
 
-- [ ] Agent 151: Mirrored grid reading: row-reversed, column-reversed, both; extraction lanes E1-E3 + controls
-- [ ] Agent 152: Mirror doubling of grey picks: forward+reverse, reverse+forward, interleavings; mask frame
-- [ ] Agent 153: Dihedral group D4 readings of grid (8 transforms) as pools for grey map
-- [ ] Agent 154: Mirror image semantics: identical faces = identity map? author-image analysis vs 2025 mirror hint
-- [ ] Agent 155: Palindromic structures in grid/token/mask; mirror-pair layout 11+5+20+5+11 deep dive
-- [ ] Agent 156: Reversed post text / reversed token / reversed address as pools and passphrases
-- [ ] Agent 157: Mirror + skip cipher: fixed N on mirrored sequences, pre-registered N set
-- [ ] Agent 158: Mirror + colour classes: special pairs mirrored positions census
-- [ ] Agent 159: Left/right face asymmetry hunt in 2026-12-11 image (pixel diff of two grid blocks)
-- [ ] Agent 160: Mirror synthesis: which mirror operation, if any, beats controls
+- [x] Agent 151: Mirrored grid reading: row-reversed, column-reversed, both; extraction lanes E1-E3 + controls
+- [x] Agent 152: Mirror doubling of grey picks: forward+reverse, reverse+forward, interleavings; mask frame
+- [x] Agent 153: Dihedral group D4 readings of grid (8 transforms) as pools for grey map
+- [x] Agent 154: Mirror image semantics: identical faces = identity map? author-image analysis vs 2025 mirror hint
+- [x] Agent 155: Palindromic structures in grid/token/mask; mirror-pair layout 11+5+20+5+11 deep dive
+- [x] Agent 156: Reversed post text / reversed token / reversed address as pools and passphrases
+- [x] Agent 157: Mirror + skip cipher: fixed N on mirrored sequences, pre-registered N set; + match-count scan sub-family (agent 130 top untested, coordinator fold-in)
+- [x] Agent 158: Mirror + colour classes: special pairs mirrored positions census
+- [x] Agent 159: Left/right face asymmetry hunt in 2026-12-11 image (pixel diff of two grid blocks)
+- [x] Agent 160: Mirror synthesis: which mirror operation, if any, beats controls
 
 ## Batch 17 — Rainbow-table metaphor reinterpretations (seats 161-170)
 

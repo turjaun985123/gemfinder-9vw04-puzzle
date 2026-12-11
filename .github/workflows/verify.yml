@@ -10,24 +10,22 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch15 seat 141
-        run: python3 tools/ci/check_141_gen.py
-      - name: Batch15 seat 142
-        run: python3 tools/ci/check_142_gen.py
-      - name: Batch15 seat 143
-        run: python3 tools/ci/check_143_gen.py
-      - name: Batch15 seat 144
-        run: python3 tools/ci/check_144_gen.py
-      - name: Batch15 seat 145
-        run: python3 tools/ci/check_145_gen.py
-      - name: Batch15 seat 146
-        run: python3 tools/ci/check_146_gen.py
-      - name: Batch15 seat 147
-        run: python3 tools/ci/check_147_gen.py
-      - name: Batch15 seat 148
-        run: python3 tools/ci/check_148_gen.py
-      - name: Batch15 seat 149
-        run: python3 tools/ci/check_149_gen.py
+      - name: Batch16 seat 151
+        run: python3 tools/ci/check_151_mirror.py
+      - name: Batch16 seat 152
+        run: python3 tools/ci/check_152_mirror.py
+      - name: Batch16 seat 153
+        run: python3 tools/ci/check_153_mirror.py
+      - name: Batch16 seat 155
+        run: python3 tools/ci/check_155_mirror.py
+      - name: Batch16 seat 156
+        run: python3 tools/ci/check_156_mirror.py
+      - name: Batch16 seat 157
+        run: python3 tools/ci/check_157_mirror.py
+      - name: Batch16 seat 158
+        run: python3 tools/ci/check_158_mirror.py
+      - name: Batch16 seat 159
+        run: python3 tools/ci/check_159_mirror.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"
