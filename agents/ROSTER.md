@@ -50,16 +50,16 @@ verdict (promising / dead / inconclusive), next step.
 
 ## Batch 04 — Rainbow table I
 
-- [ ] Agent 031: Rainbow table theory applied: hash of what?
-- [ ] Agent 032: Hash candidates: post text variants (sha256)
-- [ ] Agent 033: Hash candidates: address / pubkey / token
-- [ ] Agent 034: Reduction functions R1-R3 mapping to WIF charset
-- [ ] Agent 035: Chains diagram pixel-exact reading
-- [ ] Agent 036: Table.jpg (# plate) pixel-exact reading
-- [ ] Agent 037: Rainbow = colour order in grid (spectrum sort)
-- [ ] Agent 038: 'I don't like rainbows' = negation/inversion clue
-- [ ] Agent 039: Known rainbow tables for BTC WIF / brainwallets
-- [ ] Agent 040: privatekeys.pw starting-place: what it implies
+- [x] Agent 031: Rainbow table theory applied: hash of what?
+- [x] Agent 032: Hash candidates: post text variants (sha256)
+- [x] Agent 033: Hash candidates: address / pubkey / token
+- [x] Agent 034: Reduction functions R1-R3 mapping to WIF charset
+- [x] Agent 035: Chains diagram pixel-exact reading
+- [x] Agent 036: Table.jpg (# plate) pixel-exact reading
+- [x] Agent 037: Rainbow = colour order in grid (spectrum sort)
+- [x] Agent 038: 'I don't like rainbows' = negation/inversion clue
+- [x] Agent 039: Known rainbow tables for BTC WIF / brainwallets
+- [x] Agent 040: privatekeys.pw starting-place: what it implies
 
 ## Batch 05 — Shanks / BSGS
 
