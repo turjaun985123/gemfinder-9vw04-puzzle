@@ -11,16 +11,16 @@ verdict (promising / dead / inconclusive), next step.
 
 ## Batch 01 — Grid transcription
 
-- [ ] Agent 001: OCR grid rows 1-21 exactly
-- [ ] Agent 002: Colour-per-pair census (5 colours, exact RGB)
-- [ ] Agent 003: Letter-order sequence from T: period/structure
-- [ ] Agent 004: Digit sequence statistics per column
-- [ ] Agent 005: Pair (letter,digit) frequency table
-- [ ] Agent 006: Blue M/G pairs: positions + digits
-- [ ] Agent 007: Lavender N pairs: positions + digits
-- [ ] Agent 008: Grey O pairs: positions + digits
-- [ ] Agent 009: Crop/continuation: rows before/after visible grid
-- [ ] Agent 010: Grid image metadata/stego (EXIF, LSB, palette)
+- [x] Agent 001: OCR grid rows 1-21 exactly
+- [x] Agent 002: Colour-per-pair census (5 colours, exact RGB)
+- [x] Agent 003: Letter-order sequence from T: period/structure
+- [x] Agent 004: Digit sequence statistics per column
+- [x] Agent 005: Pair (letter,digit) frequency table
+- [x] Agent 006: Blue M/G pairs: positions + digits
+- [x] Agent 007: Lavender N pairs: positions + digits
+- [x] Agent 008: Grey O pairs: positions + digits
+- [x] Agent 009: Crop/continuation: rows before/after visible grid
+- [x] Agent 010: Grid image metadata/stego (EXIF, LSB, palette)
 
 ## Batch 02 — Token 9vw04
 
