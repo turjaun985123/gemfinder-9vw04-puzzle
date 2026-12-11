@@ -2,7 +2,8 @@
 
 **Status: NOT SOLVED. Hits: 0.**
 
-Private research repo for the Bitcoin WIF puzzle posted by
+Public research repo (owner order 2026-12-11, so CI can run) for the
+Bitcoin WIF puzzle posted by
 [@GemfinderOfX](https://x.com/GemfinderOfX/status/1870319691295764655)
 on 2024-12-21.
 
