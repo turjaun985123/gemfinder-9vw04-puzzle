@@ -73,16 +73,16 @@ Canonical semantics (fixed here, before any run):
 
 ## Batch 13 — Next-matching-digit scan + scan/selection semantics (seats 121-130)
 
-- [ ] Agent 121: Next-matching scan: continuous fwd, take letter, lengths 20/36/40/52, all encodings E1-E3 + controls (audit 074 coverage first, only new lanes)
-- [ ] Agent 122: Next-matching scan: continuous backward + restart-per-anchor variants beyond 074 enumeration
-- [ ] Agent 123: Next-matching scan: take pair / take digit / take next-letter-after-match semantics
-- [ ] Agent 124: Scan where grey digit = count to skip then take (skip-d, skip-d+1, skip-d-1) across pools
-- [ ] Agent 125: Scan with no-wrap (stop at grid end) and wrap-once semantics; length outcomes census
-- [ ] Agent 126: Bucket/order semantics: stable sort by digit over special pairs, first-appearance, descending
-- [ ] Agent 127: Per-O local window selection: digit indexes within row / within 26-cycle block / within colour class
-- [ ] Agent 128: Two-digit chunk scan: chunk = absolute pair index / row+col coordinate / offset from anchor
-- [ ] Agent 129: Scan starting points: each O anchor as start, token-position starts, mirror starts
-- [ ] Agent 130: Scan synthesis: which scan semantics remain untested after 121-129; pre-register batch-14 inputs
+- [x] Agent 121: Next-matching scan: continuous fwd, take letter, lengths 20/36/40/52, all encodings E1-E3 + controls (audit 074 coverage first, only new lanes)
+- [x] Agent 122: Next-matching scan: continuous backward + restart-per-anchor variants beyond 074 enumeration
+- [x] Agent 123: Next-matching scan: take pair / take digit / take next-letter-after-match semantics
+- [x] Agent 124: Scan where grey digit = count to skip then take (skip-d, skip-d+1, skip-d-1) across pools
+- [x] Agent 125: Scan with no-wrap (stop at grid end) and wrap-once semantics; length outcomes census
+- [x] Agent 126: Bucket/order semantics: stable sort by digit over special pairs, first-appearance, descending
+- [x] Agent 127: Per-O local window selection: digit indexes within row / within 26-cycle block / within colour class
+- [x] Agent 128: Two-digit chunk scan: chunk = absolute pair index / row+col coordinate / offset from anchor
+- [x] Agent 129: Scan starting points: each O anchor as start, token-position starts, mirror starts
+- [x] Agent 130: Scan synthesis: which scan semantics remain untested after 121-129; pre-register batch-14 inputs
 
 ## Batch 14 — Mask-middle preimage deep dive (seats 131-140)
 

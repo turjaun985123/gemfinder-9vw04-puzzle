@@ -10,26 +10,24 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch12 seat 111
-        run: python3 tools/ci/check_111_cross.py
-      - name: Batch12 seat 112
-        run: python3 tools/ci/check_112_cross.py
-      - name: Batch12 seat 113
-        run: python3 tools/ci/check_113_cross.py
-      - name: Batch12 seat 114
-        run: python3 tools/ci/check_114_cross.py
-      - name: Batch12 seat 115
-        run: python3 tools/ci/check_115_cross.py
-      - name: Batch12 seat 116
-        run: python3 tools/ci/check_116_cross.py
-      - name: Batch12 seat 117
-        run: python3 tools/ci/check_117_cross.py
-      - name: Batch12 seat 118
-        run: python3 tools/ci/check_118_cross.py
-      - name: Batch12 seat 119
-        run: python3 tools/ci/check_119_cross.py
-      - name: Batch12 seat 120
-        run: python3 tools/ci/check_120_cross.py
+      - name: Batch13 seat 121
+        run: python3 tools/ci/check_121_scan.py
+      - name: Batch13 seat 122
+        run: python3 tools/ci/check_122_scan.py
+      - name: Batch13 seat 123
+        run: python3 tools/ci/check_123_scan.py
+      - name: Batch13 seat 124
+        run: python3 tools/ci/check_124_scan.py
+      - name: Batch13 seat 125
+        run: python3 tools/ci/check_125_scan.py
+      - name: Batch13 seat 126
+        run: python3 tools/ci/check_126_scan.py
+      - name: Batch13 seat 127
+        run: python3 tools/ci/check_127_scan.py
+      - name: Batch13 seat 128
+        run: python3 tools/ci/check_128_scan.py
+      - name: Batch13 seat 129
+        run: python3 tools/ci/check_129_scan.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"
