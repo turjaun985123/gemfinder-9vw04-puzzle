@@ -10,10 +10,6 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch10 092 gen1
-        run: python tools/ci/check_092_gen1.py
-      - name: Batch10 093 gen2
-        run: python tools/ci/check_093_gen2.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

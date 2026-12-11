@@ -1,6 +1,6 @@
 # Gem Finder 9vw04 puzzle — 100-agent solve programme
 
-**Status: NOT SOLVED. Hits: 0.**
+**Status: NOT SOLVED. Hits: 0. Programme complete: 100/100 agents actually ran (10 batches), 275,629 oracle-checked candidates in CI (+5,320 control +14,869 HASH160), hits 0. Final synthesis: experiments/batch-10/ (agents 091-100).**
 
 Public research repo (owner order 2026-12-11, so CI can run) for the
 Bitcoin WIF puzzle posted by

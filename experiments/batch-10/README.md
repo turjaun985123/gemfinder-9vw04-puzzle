@@ -29,3 +29,17 @@ from CI log and recorded in the closing commit.
   extraction function (pool, per-digit semantics, output encoding).
 - **100 owner decision pack:** ask author (5 questions) now, park as
   default, grind only after narrowing; pre-committed decision rule.
+
+## CI final (run 48826705859, commit 32a02d9) — GREEN
+
+- 092 gen1: picks 36 unique; standalone checked 489, frame36 checked
+  3,456, extend52 checked 39; total generated 4,021, checked 3,984,
+  hits 0. NOT SOLVED.
+- 093 gen2: generated 15,656, excluded_071 258, duplicates 3,027,
+  unique/checked 12,371, hits 0.
+
+Programme total oracle-checked: 259,274 + 3,984 + 12,371 =
+**275,629** (+5,320 shuffled control +14,869 HASH160). Hits 0.
+100/100 agents actually ran. NOT SOLVED.
+Generator CI steps removed from push workflow after this green run
+(scripts remain in tools/ci/, counts recorded here).
