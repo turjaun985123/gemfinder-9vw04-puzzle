@@ -115,16 +115,16 @@ verdict (promising / dead / inconclusive), next step.
 
 ## Batch 09 — Adversarial / meta (grey-map aware)
 
-- [ ] Agent 081: Is puzzle solvable as stated? author-error analysis
-- [ ] Agent 082: 'Technically not correct' statements catalogue
-- [ ] Agent 083: Close-call solvers: public discussion mining
-- [ ] Agent 084: Reddit/Bitcointalk/YouTube solver threads census
-- [ ] Agent 085: Author account history: rename dating, display name
-- [ ] Agent 086: IrrationalLibs era posts
-- [ ] Agent 087: Prize wallet history: key reuse / related addresses
-- [ ] Agent 088: Pubkey point analysis (small x/y? structure?)
-- [ ] Agent 089: Timing: Nov 28 spend -> Dec 21 post; hint cadence
-- [ ] Agent 090: What would 'one person really close' have found? grey-map fit
+- [x] Agent 081: Is puzzle solvable as stated? author-error analysis
+- [x] Agent 082: 'Technically not correct' statements catalogue
+- [x] Agent 083: Close-call solvers: public discussion mining
+- [x] Agent 084: Reddit/Bitcointalk/YouTube solver threads census
+- [x] Agent 085: Author account history: rename dating, display name
+- [x] Agent 086: IrrationalLibs era posts
+- [x] Agent 087: Prize wallet history: key reuse / related addresses
+- [x] Agent 088: Pubkey point analysis (small x/y? structure?)
+- [x] Agent 089: Timing: Nov 28 spend -> Dec 21 post; hint cadence
+- [x] Agent 090: What would 'one person really close' have found? grey-map fit
 
 ## Batch 10 — Synthesis + grind
 

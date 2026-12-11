@@ -10,26 +10,6 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch08 071 brainwallet
-        run: python tools/ci/check_071_brainwallet.py
-      - name: Batch08 072 hashes
-        run: python tools/ci/check_072_hashes.py
-      - name: Batch08 073 trivial
-        run: python tools/ci/check_073_trivial.py
-      - name: Batch08 074 greymap
-        run: python tools/ci/check_074_greymap.py
-      - name: Batch08 075 greymap2
-        run: python tools/ci/check_075_greymap2.py
-      - name: Batch08 076 generator sim
-        run: python tools/ci/sim_076_generator.py
-      - name: Batch08 077 colours
-        run: python tools/ci/check_077_colours.py
-      - name: Batch08 078 positions
-        run: python tools/ci/check_078_positions.py
-      - name: Batch08 079 dates
-        run: python tools/ci/check_079_dates.py
-      - name: Batch08 080 hash160
-        run: python tools/ci/check_080_hash160.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

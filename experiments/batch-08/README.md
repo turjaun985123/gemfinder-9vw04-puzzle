@@ -50,3 +50,18 @@ in the follow-up commit). Seat 080 was skipped. Counts printed by CI:
 
 Oracle-checked subtotal this run (071–078, excl. control):
 852+232+2095+486+9216+5320+11848 = 30,049. Hits 0. NOT SOLVED.
+
+## CI final (run 48824235205, commit 3fe98fe) — GREEN
+
+All steps passed. Seat 079: self_test ok; dates/datetimes/ids/obvious/
+affixed families 29,225 unique scalars + small range [1,200000]
+200,000 checked; total checked 229,225, hits 0. Seat 080: generated
+19,751, checked_unique 14,869 HASH160 relations, hits 0, best prefix
+2 bytes / 4 nibbles (chance), relation_hits 0, sanity
+HASH160(pubkey)==witness true.
+
+Batch 08 oracle-checked total: 30,049 + 229,225 = **259,274**
+(+5,320 shuffled control +14,869 HASH160 checks). Hits 0. NOT SOLVED.
+Batch-08 CI steps removed from push workflow after this green run
+(scripts remain in tools/ci/, counts recorded here) so later batch
+pushes do not re-run the 12-minute sweep.
