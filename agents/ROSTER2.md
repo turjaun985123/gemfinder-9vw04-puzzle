@@ -138,16 +138,16 @@ Canonical semantics (fixed here, before any run):
 
 ## Batch 18 — Shanks reinterpretations + BSGS interval (seats 171-180)
 
-- [ ] Agent 171: Tonelli-Shanks: sqrt of pubkey x / hash values as scalar lanes (gates first)
-- [ ] Agent 172: SQUFOF / factorisation of grid-derived integers; Shanks class-group reading audit
-- [ ] Agent 173: BSGS interval from grey extraction: contiguous constraint derivation attempts
-- [ ] Agent 174: Kangaroo with distinguished points: cost if interval 2^90/2^100/2^110 (paper only)
-- [ ] Agent 175: Baby-step = small grey steps, giant-step = chunk steps: two-level map semantics
-- [ ] Agent 176: Shanks meme image re-analysis: face/overlook/obvious parameter hunt
-- [ ] Agent 177: Interval from token+middle: combined constraint bits accounting v2
-- [ ] Agent 178: Pubkey arithmetic: point additions of grid-derived scalars vs target (relation hunt, cap 20k)
-- [ ] Agent 179: BSGS on negated/related points; x-only match implications
-- [ ] Agent 180: Shanks synthesis: GO/NO-GO checklist v2 with exact missing bits
+- [x] Agent 171: Tonelli-Shanks: sqrt of pubkey x / hash values as scalar lanes (gates first)
+- [x] Agent 172: SQUFOF / factorisation of grid-derived integers; Shanks class-group reading audit
+- [x] Agent 173: BSGS interval from grey extraction: contiguous constraint derivation attempts
+- [x] Agent 174: Kangaroo with distinguished points: cost if interval 2^90/2^100/2^110 (paper only)
+- [x] Agent 175: Baby-step = small grey steps, giant-step = chunk steps: two-level map semantics
+- [x] Agent 176: Shanks meme image re-analysis: face/overlook/obvious parameter hunt
+- [x] Agent 177: Interval from token+middle: combined constraint bits accounting v2
+- [x] Agent 178: Pubkey arithmetic: point additions of grid-derived scalars vs target (relation hunt, cap 20k)
+- [x] Agent 179: BSGS on negated/related points; x-only match implications
+- [x] Agent 180: Shanks synthesis: GO/NO-GO checklist v2 with exact missing bits
 
 ## Batch 19 — Adversarial fresh eyes (seats 181-190)
 

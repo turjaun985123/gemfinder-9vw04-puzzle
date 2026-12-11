@@ -16,4 +16,4 @@ rank >~4e12, surviving shapes only puzzle-structured or high-entropy
 vocabulary not mechanism; all-zero CI => demote to vocabulary-only,
 no further rainbow seats; revival exhaustive.
 
-Status before CI: NOT SOLVED, hits 0 pending CI verdict.
+CI: first run 48832495488 RED (seat166 systems 30 not 31); fix; run 48832907757 GREEN oracle checked 53247, truncated 0, hits 0. Rainbow demotes vocabulary-only per agent-170.

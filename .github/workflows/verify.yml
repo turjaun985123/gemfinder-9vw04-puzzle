@@ -10,24 +10,24 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch17 seat 161
-        run: python3 tools/ci/check_161_rainbow.py
-      - name: Batch17 seat 162
-        run: python3 tools/ci/check_162_rainbow.py
-      - name: Batch17 seat 163
-        run: python3 tools/ci/check_163_rainbow.py
-      - name: Batch17 seat 164
-        run: python3 tools/ci/check_164_rainbow.py
-      - name: Batch17 seat 165
-        run: python3 tools/ci/check_165_rainbow.py
-      - name: Batch17 seat 166
-        run: python3 tools/ci/check_166_rainbow.py
-      - name: Batch17 seat 167
-        run: python3 tools/ci/check_167_rainbow.py
-      - name: Install Pillow (seat 169 pixel census)
+      - name: Batch18 seat 171
+        run: python3 tools/ci/check_171_shanks.py
+      - name: Batch18 seat 172
+        run: python3 tools/ci/check_172_shanks.py
+      - name: Batch18 seat 173
+        run: python3 tools/ci/check_173_shanks.py
+      - name: Batch18 seat 174
+        run: python3 tools/ci/check_174_shanks.py
+      - name: Batch18 seat 175
+        run: python3 tools/ci/check_175_shanks.py
+      - name: Batch18 seat 178
+        run: python3 tools/ci/check_178_shanks.py
+      - name: Batch18 seat 179
+        run: python3 tools/ci/check_179_shanks.py
+      - name: Install Pillow (seat 176 pixel census)
         run: pip install pillow
-      - name: Batch17 seat 169
-        run: python3 tools/ci/check_169_rainbow.py
+      - name: Batch18 seat 176
+        run: python3 tools/ci/check_176_shanks.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

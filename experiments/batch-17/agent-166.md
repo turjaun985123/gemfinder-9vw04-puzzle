@@ -98,7 +98,7 @@ digits, keeping grey anchors/source letter, seat-128 convention).
 Accounting, asserted in code before any check counts as valid:
 per source 30×3 + 6 = **96 extracts**, ×8 shaped = 768, ×3
 encodings = **2,304 offers**; five sources = 480 extracts,
-**11,880 offers ≤ cap 20,000** (harness-enforced, real + controls),
+**11,520 offers ≤ cap 20,000** (harness-enforced, real + controls),
 so **truncated must be 0** by arithmetic. Known in-run degeneracies
 counted as duplicates, not signal: T3 = T2 on letter-only extracts;
 E2 depends only on the first 20 chars. Output is counts/hits only;
@@ -109,7 +109,7 @@ the script header. No candidate string is printed anywhere.
 ## Candidates checked / Hits
 
 0 / 0 at write time. CI verdict pending; nothing here is evidence
-until CI reports. Expected CI shape if null: checked ≤ 11,880
+until CI reports. Expected CI shape if null: checked ≤ 11,520
 (duplicates/invalid subtracted by harness counters), truncated 0,
 hits 0, exit 0.
 
