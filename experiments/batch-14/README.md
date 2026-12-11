@@ -19,4 +19,4 @@ canonical-frame sha256 repeats batches 11-13 E2 on some middles; seat 131
 seeds harness seen-set with seat 092 frame scalars. Gross CI offers must
 not be summed as unique candidates.
 
-Status before CI: NOT SOLVED, hits 0 pending CI verdict.
+CI run 48829504424 GREEN: real checked 9304, controls 36848, truncated 0, hits 0. NOT SOLVED. Mask-middle demotes to weak per agent-140 reading.

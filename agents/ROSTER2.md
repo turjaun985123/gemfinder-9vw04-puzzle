@@ -99,16 +99,16 @@ Canonical semantics (fixed here, before any run):
 
 ## Batch 15 — Digit-generator fingerprint (seats 141-150)
 
-- [ ] Agent 141: Fingerprint metric suite v2: exact metrics + null distributions (CI sim, counts only)
-- [ ] Agent 142: Rejection sampler with lag1-3 equality bans: can it reproduce +1 suppression + P-arc?
-- [ ] Agent 143: Step-kernel Markov models: fit transition matrix, simulate, fingerprint score
-- [ ] Agent 144: Shuffle-bag / permutation-block generators (blocks of 10/20/25/26/50)
-- [ ] Agent 145: Letter-conditioned digit generation: P-arc and other letter arcs census
-- [ ] Agent 146: Human-typing / manual generation hypothesis: digit biases vs known human RNG data
-- [ ] Agent 147: PRNG candidates: LCG/xorshift/Mersenne digit extraction modes, seed-space feasibility
-- [ ] Agent 148: Low-discrepancy / van der Corput / golden-ratio digit sequences vs fingerprint
-- [ ] Agent 149: Generator = encrypted/encoded payload? entropy + structure tests on digit stream
-- [ ] Agent 150: If generator identified: seed search design + cap; else exact residual fingerprint gap
+- [x] Agent 141: Fingerprint metric suite v2: exact metrics + null distributions (CI sim, counts only)
+- [x] Agent 142: Rejection sampler with lag1-3 equality bans: can it reproduce +1 suppression + P-arc?
+- [x] Agent 143: Step-kernel Markov models: fit transition matrix, simulate, fingerprint score
+- [x] Agent 144: Shuffle-bag / permutation-block generators (blocks of 10/20/25/26/50)
+- [x] Agent 145: Letter-conditioned digit generation: P-arc and other letter arcs census
+- [x] Agent 146: Human-typing / manual generation hypothesis: digit biases vs known human RNG data
+- [x] Agent 147: PRNG candidates: LCG/xorshift/Mersenne digit extraction modes, seed-space feasibility
+- [x] Agent 148: Low-discrepancy / van der Corput / golden-ratio digit sequences vs fingerprint
+- [x] Agent 149: Generator = encrypted/encoded payload? entropy + structure tests on digit stream
+- [x] Agent 150: If generator identified: seed search design + cap; else exact residual fingerprint gap
 
 ## Batch 16 — Mirror mechanisms (seats 151-160)
 
