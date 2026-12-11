@@ -60,16 +60,16 @@ Canonical semantics (fixed here, before any run):
 
 ## Batch 12 — Grey-map cross-product II (seats 111-120)
 
-- [ ] Agent 111: cross-product slice pool=post-text-alnum, base=1, granularity=digit; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
-- [ ] Agent 112: cross-product slice pool=post-text-alnum, base=1, granularity=pair; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
-- [ ] Agent 113: cross-product slice pool=alphabet-cycle(26), base=0, granularity=digit; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
-- [ ] Agent 114: cross-product slice pool=alphabet-cycle(26), base=0, granularity=pair; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
-- [ ] Agent 115: cross-product slice pool=alphabet-cycle(26), base=1, granularity=digit; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
-- [ ] Agent 116: cross-product slice pool=alphabet-cycle(26), base=1, granularity=pair; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
-- [ ] Agent 117: cross-product slice pool=digit-stream(525), base=0, granularity=digit; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
-- [ ] Agent 118: cross-product slice pool=digit-stream(525), base=0, granularity=pair; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
-- [ ] Agent 119: cross-product slice pool=digit-stream(525), base=1, granularity=digit; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
-- [ ] Agent 120: cross-product slice pool=digit-stream(525), base=1, granularity=pair; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
+- [x] Agent 111: cross-product slice pool=post-text-alnum, base=1, granularity=digit; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
+- [x] Agent 112: cross-product slice pool=post-text-alnum, base=1, granularity=pair; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
+- [x] Agent 113: cross-product slice pool=alphabet-cycle(26), base=0, granularity=digit; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
+- [x] Agent 114: cross-product slice pool=alphabet-cycle(26), base=0, granularity=pair; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
+- [x] Agent 115: cross-product slice pool=alphabet-cycle(26), base=1, granularity=digit; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
+- [x] Agent 116: cross-product slice pool=alphabet-cycle(26), base=1, granularity=pair; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
+- [x] Agent 117: cross-product slice pool=digit-stream(525), base=0, granularity=digit; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
+- [x] Agent 118: cross-product slice pool=digit-stream(525), base=0, granularity=pair; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
+- [x] Agent 119: cross-product slice pool=digit-stream(525), base=1, granularity=digit; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
+- [x] Agent 120: cross-product slice pool=digit-stream(525), base=1, granularity=pair; all 48 order/transform/mirror/encoding combos + M/G/N/shuffled controls; cap 20,000
 
 ## Batch 13 — Next-matching-digit scan + scan/selection semantics (seats 121-130)
 
