@@ -10,24 +10,20 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch18 seat 171
-        run: python3 tools/ci/check_171_shanks.py
-      - name: Batch18 seat 172
-        run: python3 tools/ci/check_172_shanks.py
-      - name: Batch18 seat 173
-        run: python3 tools/ci/check_173_shanks.py
-      - name: Batch18 seat 174
-        run: python3 tools/ci/check_174_shanks.py
-      - name: Batch18 seat 175
-        run: python3 tools/ci/check_175_shanks.py
-      - name: Batch18 seat 178
-        run: python3 tools/ci/check_178_shanks.py
-      - name: Batch18 seat 179
-        run: python3 tools/ci/check_179_shanks.py
-      - name: Install Pillow (seat 176 pixel census)
+      - name: Batch19 seat 181
+        run: python3 tools/ci/check_181_adv.py
+      - name: Batch19 seat 182
+        run: python3 tools/ci/check_182_adv.py
+      - name: Batch19 seat 183
+        run: python3 tools/ci/check_183_adv.py
+      - name: Batch19 seat 184
+        run: python3 tools/ci/check_184_adv.py
+      - name: Install Pillow (seat 188 pixel census)
         run: pip install pillow
-      - name: Batch18 seat 176
-        run: python3 tools/ci/check_176_shanks.py
+      - name: Batch19 seat 188
+        run: python3 tools/ci/check_188_gridgen.py
+      - name: Batch19 seat 190
+        run: python3 tools/ci/check_190_adv.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

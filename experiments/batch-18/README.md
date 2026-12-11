@@ -19,4 +19,8 @@ arithmetic progression, 36-char suffix BSGS 2^41.556 not dead;
 Seat 180: Shanks NO-GO, missing ~117 bits vs best constraint;
 all-zero CI => demote Shanks to pointer-only.
 
-Status before CI: NOT SOLVED, hits 0 pending CI verdict.
+CI: commit eecf830, run 48833726343 GREEN first try. Oracle checked
+171:824, 175:6,031; relations 178:15,283, 179:19,500; truncated 0,
+hits 0. Shanks demoted to pointer-only (seat 180). NOTE seat 190
+(batch 19) later corrected fragment pricing quoted here/180: quote
+173+190 on fragments, not 180.

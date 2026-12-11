@@ -151,16 +151,16 @@ Canonical semantics (fixed here, before any run):
 
 ## Batch 19 — Adversarial fresh eyes (seats 181-190)
 
-- [ ] Agent 181: Re-derive from raw post+grid only (no round-1 docs): independent mechanism proposal
-- [ ] Agent 182: Re-derive from hints only: what pipeline would a non-expert author actually build?
-- [ ] Agent 183: Assume grey-map hint is misdirection: strongest non-grey mechanism
-- [ ] Agent 184: Assume token is misdirection: strongest token-free mechanism
-- [ ] Agent 185: Community close-call mining update: public sources since round 1 (web search, cited)
-- [ ] Agent 186: Author-behaviour model v2: hint timing vs solver theories, falsifiability audit
-- [ ] Agent 187: Solvability audit v2: is there a no-software by-hand pipeline? construct it or prove gap
-- [ ] Agent 188: Grid generation by author: how was grid probably made? tool/process reconstruction
-- [ ] Agent 189: Wallet/key generation reconstruction: how was the key probably created in 2021?
-- [ ] Agent 190: Red-team round-1 conclusions: find one wrong kill or overstated bound
+- [x] Agent 181: Re-derive from raw post+grid only (no round-1 docs): independent mechanism proposal
+- [x] Agent 182: Re-derive from hints only: what pipeline would a non-expert author actually build?
+- [x] Agent 183: Assume grey-map hint is misdirection: strongest non-grey mechanism
+- [x] Agent 184: Assume token is misdirection: strongest token-free mechanism
+- [x] Agent 185: Community close-call mining update: public sources since round 1 (web search, cited)
+- [x] Agent 186: Author-behaviour model v2: hint timing vs solver theories, falsifiability audit
+- [x] Agent 187: Solvability audit v2: is there a no-software by-hand pipeline? construct it or prove gap
+- [x] Agent 188: Grid generation by author: how was grid probably made? tool/process reconstruction
+- [x] Agent 189: Wallet/key generation reconstruction: how was the key probably created in 2021?
+- [x] Agent 190: Red-team round-1 conclusions: find one wrong kill or overstated bound
 
 ## Batch 20 — Synthesis v2 (seats 191-200)
 
