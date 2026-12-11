@@ -89,16 +89,16 @@ verdict (promising / dead / inconclusive), next step.
 
 ## Batch 07 — Grey map II + WIF construction (re-aimed)
 
-- [ ] Agent 061: 20 grey digits -> 52-char WIF: length arithmetic options
-- [ ] Agent 062: Other colours as maps too? blue/lavender digit maps
-- [ ] Agent 063: Grey map on post text / address / token strings
-- [ ] Agent 064: Colour -> case mapping under grey-map extraction
-- [ ] Agent 065: Pair -> single WIF char under map selection
-- [ ] Agent 066: Map selection rules ranked by author-plausibility
-- [ ] Agent 067: Checksum-first: which map outputs can be valid WIF
-- [ ] Agent 068: Compressed vs uncompressed under map lengths
-- [ ] Agent 069: Mask 36 vs grey 20+16 / mirror 40 / token positions
-- [ ] Agent 070: Repeated 9vwo4 in map outputs: filter design
+- [x] Agent 061: 20 grey digits -> 52-char WIF: length arithmetic options
+- [x] Agent 062: Other colours as maps too? blue/lavender digit maps
+- [x] Agent 063: Grey map on post text / address / token strings
+- [x] Agent 064: Colour -> case mapping under grey-map extraction
+- [x] Agent 065: Pair -> single WIF char under map selection
+- [x] Agent 066: Map selection rules ranked by author-plausibility
+- [x] Agent 067: Checksum-first: which map outputs can be valid WIF
+- [x] Agent 068: Compressed vs uncompressed under map lengths
+- [x] Agent 069: Mask 36 vs grey 20+16 / mirror 40 / token positions
+- [x] Agent 070: Repeated 9vwo4 in map outputs: filter design
 
 ## Batch 08 — CI candidate checks (re-aimed)
 
