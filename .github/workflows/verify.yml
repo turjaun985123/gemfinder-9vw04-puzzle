@@ -1,0 +1,18 @@
+name: verify
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Oracle + data tests
+        run: python -m unittest discover -s tests -v
+      - name: Census
+        run: |
+          echo "assets: $(find assets -type f | wc -l)"
+          echo "sources: $(find sources -type f | wc -l)"
+          echo "experiments: $(find experiments -type f | wc -l)"
+          grep -R "HIT" experiments/ || echo "hits: 0"
