@@ -128,13 +128,13 @@ verdict (promising / dead / inconclusive), next step.
 
 ## Batch 10 — Synthesis + grind
 
-- [ ] Agent 091: Rank all batch 1-9 hypotheses by evidence
-- [ ] Agent 092: Build candidate generator v1 (top hypothesis) for CI
-- [ ] Agent 093: Build candidate generator v2 (runner-up) for CI
-- [ ] Agent 094: CI grind harness: candidate -> oracle, hits only
-- [ ] Agent 095: Rainbow-table verdict / build plan if space shrinks
-- [ ] Agent 096: BSGS run plan if range hypothesis survives
-- [ ] Agent 097: Negative-results ledger: ruled-out space census
-- [ ] Agent 098: Cross-check every hint against top hypothesis
-- [ ] Agent 099: Final report draft: solved or exact remaining gap
-- [ ] Agent 100: Owner decision pack: next grind / stop / ask author
+- [x] Agent 091: Rank all batch 1-9 hypotheses by evidence
+- [x] Agent 092: Build candidate generator v1 (top hypothesis) for CI
+- [x] Agent 093: Build candidate generator v2 (runner-up) for CI
+- [x] Agent 094: CI grind harness: candidate -> oracle, hits only
+- [x] Agent 095: Rainbow-table verdict / build plan if space shrinks
+- [x] Agent 096: BSGS run plan if range hypothesis survives
+- [x] Agent 097: Negative-results ledger: ruled-out space census
+- [x] Agent 098: Cross-check every hint against top hypothesis
+- [x] Agent 099: Final report draft: solved or exact remaining gap
+- [x] Agent 100: Owner decision pack: next grind / stop / ask author
