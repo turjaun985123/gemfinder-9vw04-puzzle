@@ -32,3 +32,4 @@ posted ("Brian", "hit", "imagine" are the author's).
 | 2026-12-08 | Rainbow-table chain diagram image (H, R1–R3), no text |
 | 2026-12-09 | "Wouldn't be much of a puzzle if I said so, you got it a few people are so so close" |
 | 2026-12-09 | "This is a good starting place if you are attempting my puzzle!" + https://privatekeys.pw/puzzles/9vw04 |
+| 2026-12-11 | Image-only (wikiHow mirror cartoon, grid over both faces, identical both sides): "Those grey numbers aren't shift instructions — they're a map. They tell you which characters to take, and in what order." See `sources/gemfinderofx-2026-12-11.md` |
