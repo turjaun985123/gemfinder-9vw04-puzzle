@@ -10,8 +10,8 @@ extract (the M1 axis of batches 11-12, deliberately not re-run).
 Reversed pools, in generation order (each is forward[::-1]):
   rev_post267       post-text-alnum pool of seats 109-112 reversed
   rev_token5        "40wv9"   (token "9vw04" reversed)
-  rev_token_rep5    "4ovw9"   (repaired token "9vwo4" reversed;
-                    note seat 072 hashed "4owv9", a different string)
+  rev_token_rep5    "4owv9"   (repaired token "9vwo4" reversed;
+                    plain form spent by seat 072, excluded in passphrase lane)
   rev_address42     prize address reversed
   rev_grid_flat1050 grid rows joined, whole string reversed
   rev_grid_pairs1050 grid pairs in reverse order, pair intact
@@ -341,7 +341,7 @@ def forms_of(base):
 
 
 SPENT_FORMS = frozenset([
-    "40wv9", ADDRESS[::-1], GRID_FLAT[::-1],
+    "40wv9", "4owv9", ADDRESS[::-1], GRID_FLAT[::-1],
 ])
 
 
@@ -371,7 +371,7 @@ def main():
         "pool projection"
     assert len(POOL) == 267 and POOL.isalnum(), "pool shape"
     assert TOKEN[::-1] == "40wv9", "reversed token"
-    assert TOKEN_REPAIRED[::-1] == "4ovw9", "reversed repaired token"
+    assert TOKEN_REPAIRED[::-1] == "4owv9", "reversed repaired token"
     assert len(ADDRESS) == 42, "address length"
     assert GRID_PAIRS == GRID_FLAT, "pair string is flat grid"
     assert len(GRID_FLAT) == 1050, "grid flat length"

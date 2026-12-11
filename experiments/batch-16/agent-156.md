@@ -19,15 +19,17 @@ extract (the M1 axis batches 11–12 already ran on forward pools).
 |---|---|---|
 | `rev_post267` | post-text-alnum pool of seats 109–112, reversed | 267 |
 | `rev_token5` | `40wv9` (token `9vw04` reversed) | 5 |
-| `rev_token_rep5` | `4ovw9` (repaired token `9vwo4` reversed) | 5 |
+| `rev_token_rep5` | `4owv9` (repaired token `9vwo4` reversed) | 5 |
 | `rev_address42` | prize address reversed | 42 |
 | `rev_grid_flat1050` | grid rows joined, whole string reversed | 1050 |
 | `rev_grid_pairs1050` | grid pairs in reverse order, pair intact | 1050 |
 | `rev_grid_letters525` | pair letters reversed | 525 |
 | `rev_grid_digits525` | pair digits reversed | 525 |
 
-Note: seat 072 hashed `4owv9`, which is **not** the reversal of
-the repaired token; `4ovw9` here is a different string.
+Note: seat 072 hashed plain `4owv9` under both lanes; that exact
+form is excluded as spent in the passphrase lane (coordinator fix
+round after CI red run 48831452877: original assert/docs had the
+reversal misspelled `4ovw9`; pool itself was computed by reversal).
 
 ## (a) Grey-map lane
 
