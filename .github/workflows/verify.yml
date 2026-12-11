@@ -10,22 +10,24 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch16 seat 151
-        run: python3 tools/ci/check_151_mirror.py
-      - name: Batch16 seat 152
-        run: python3 tools/ci/check_152_mirror.py
-      - name: Batch16 seat 153
-        run: python3 tools/ci/check_153_mirror.py
-      - name: Batch16 seat 155
-        run: python3 tools/ci/check_155_mirror.py
-      - name: Batch16 seat 156
-        run: python3 tools/ci/check_156_mirror.py
-      - name: Batch16 seat 157
-        run: python3 tools/ci/check_157_mirror.py
-      - name: Batch16 seat 158
-        run: python3 tools/ci/check_158_mirror.py
-      - name: Batch16 seat 159
-        run: python3 tools/ci/check_159_mirror.py
+      - name: Batch17 seat 161
+        run: python3 tools/ci/check_161_rainbow.py
+      - name: Batch17 seat 162
+        run: python3 tools/ci/check_162_rainbow.py
+      - name: Batch17 seat 163
+        run: python3 tools/ci/check_163_rainbow.py
+      - name: Batch17 seat 164
+        run: python3 tools/ci/check_164_rainbow.py
+      - name: Batch17 seat 165
+        run: python3 tools/ci/check_165_rainbow.py
+      - name: Batch17 seat 166
+        run: python3 tools/ci/check_166_rainbow.py
+      - name: Batch17 seat 167
+        run: python3 tools/ci/check_167_rainbow.py
+      - name: Install Pillow (seat 169 pixel census)
+        run: pip install pillow
+      - name: Batch17 seat 169
+        run: python3 tools/ci/check_169_rainbow.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

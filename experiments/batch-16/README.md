@@ -21,4 +21,4 @@ identical-blocks claim is transcription-level only. Script runs census
 status 2131392651085906022 as sources/gemfinderofx-2026-12-11.png,
 then add Pillow to workflow and re-run seat 159.
 
-Status before CI: NOT SOLVED, hits 0 pending CI verdict.
+CI: first run 48831452877 RED (seat156 assert 4ovw9 vs correct 4owv9); fix e3a5db3; run 48831647112 GREEN total checked 37565 (real ~20429 gross, controls ~17136), truncated 0, hits 0. Mirror demotes imagery-only per agent-160. Seat159 NOT_RUN image missing.

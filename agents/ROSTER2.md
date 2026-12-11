@@ -125,16 +125,16 @@ Canonical semantics (fixed here, before any run):
 
 ## Batch 17 — Rainbow-table metaphor reinterpretations (seats 161-170)
 
-- [ ] Agent 161: Reduction function as grey map: R(digit) formalisation, chain H->R iterations on extracts
-- [ ] Agent 162: Rainbow chains over passphrase space: chain length / table size feasibility recount
-- [ ] Agent 163: Colour-order = reduction order: spectrum/colour-class sequencing as R1-R3
-- [ ] Agent 164: 'I don't like rainbows' = use grey only: non-rainbow extraction exhaustive lanes
-- [ ] Agent 165: Hash-chain lanes: iterated sha256 2..1000 on best extracts, cap 20k
-- [ ] Agent 166: Rainbow table as lookup of grey digits in grid (index table reading)
-- [ ] Agent 167: TMTO with distinguished points over mask-frame space: cost model
-- [ ] Agent 168: Brainwallet rainbow: known rainbow-table corpora coverage argument update
-- [ ] Agent 169: Plate '#' image re-analysis: hash symbol placements / hidden parameters
-- [ ] Agent 170: Rainbow synthesis: metaphor vs mechanism verdict v2
+- [x] Agent 161: Reduction function as grey map: R(digit) formalisation, chain H->R iterations on extracts
+- [x] Agent 162: Rainbow chains over passphrase space: chain length / table size feasibility recount
+- [x] Agent 163: Colour-order = reduction order: spectrum/colour-class sequencing as R1-R3
+- [x] Agent 164: 'I don't like rainbows' = use grey only: non-rainbow extraction exhaustive lanes
+- [x] Agent 165: Hash-chain lanes: iterated sha256 2..1000 on best extracts, cap 20k
+- [x] Agent 166: Rainbow table as lookup of grey digits in grid (index table reading)
+- [x] Agent 167: TMTO with distinguished points over mask-frame space: cost model
+- [x] Agent 168: Brainwallet rainbow: known rainbow-table corpora coverage argument update
+- [x] Agent 169: Plate '#' image re-analysis: hash symbol placements / hidden parameters
+- [x] Agent 170: Rainbow synthesis: metaphor vs mechanism verdict v2
 
 ## Batch 18 — Shanks reinterpretations + BSGS interval (seats 171-180)
 
