@@ -11,16 +11,16 @@
 # batch sized to the mechanism first, then resume.
 
 ## Batch 31 — Breakdown-post intake (trigger-gated; agent-300 §4)
-- [ ] 301 Intake protocol pre-registration: capture, archive, dedupe, prize re-verify, claimed-solve stop rule
-- [ ] 302 Statement classification taxonomy pre-registration (operational / rival-killing / theme / timeline / tool / grey-semantics)
-- [ ] 303 LR + routing rules pre-registration (trigger, thresholds, one bounded follow-up, capped Δ)
-- [ ] 304 Breakdown grey/map statements: sourced parameter or theme (watch/dedupe if not landed)
-- [ ] 305 Breakdown token/WIF/mask statements vs PUZZLE.md contradictions
-- [ ] 306 Breakdown rainbow/BSGS/skip statements: operation named or theme repeated
-- [ ] 307 Breakdown construction/timeline statements: direction LR with sensitivity
-- [ ] 308 Breakdown close-call statements: reconstructible method or closeness (LR = 1)
-- [ ] 309 Breakdown tool/generator/hint-cadence statements: seat-240 trigger check
-- [ ] 310 Batch31 synthesis: one intake verdict state + per-statement class table + HINTS.md update draft
+- [x] 301 Intake protocol pre-registration: capture, archive, dedupe, prize re-verify, claimed-solve stop rule
+- [x] 302 Statement classification taxonomy pre-registration (operational / rival-killing / theme / timeline / tool / grey-semantics)
+- [x] 303 LR + routing rules pre-registration (trigger, thresholds, one bounded follow-up, capped Δ)
+- [x] 304 Breakdown grey/map statements: sourced parameter or theme (watch/dedupe if not landed)
+- [x] 305 Breakdown token/WIF/mask statements vs PUZZLE.md contradictions
+- [x] 306 Breakdown rainbow/BSGS/skip statements: operation named or theme repeated
+- [x] 307 Breakdown construction/timeline statements: direction LR with sensitivity
+- [x] 308 Breakdown close-call statements: reconstructible method or closeness (LR = 1)
+- [x] 309 Breakdown tool/generator/hint-cadence statements: seat-240 trigger check
+- [x] 310 Batch31 synthesis: one intake verdict state + per-statement class table + HINTS.md update draft
 
 ## Batch 32 — MITM Run A/B readiness re-evidence + owner session pack
 - [ ] 311 Seat-210 §3 gate re-evidence vs artefacts (CI commit, RELATION_HIT fix, census assertion F = 169)
