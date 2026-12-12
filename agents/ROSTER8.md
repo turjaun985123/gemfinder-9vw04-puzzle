@@ -91,16 +91,16 @@
 - [x] 710 Batch71 synthesis: execution-ready or blocker named per control, Batch 76 gate named
 
 ## Batch 72 — Breakdown-post preparation (LEDGER/design; no flip path, nothing published)
-- [ ] 711 Purpose audit: what a breakdown post would ask for (parameter slots per seat-538), what it must not ask, relation to Gate A A1-A5
-- [ ] 712 Draft post text v1: counts/facts only from PUZZLE.md/HINTS.md, contradictions named honestly, no fragment/scalar/key material
-- [ ] 713 Parameter request list: mirror/skip-N/rainbow-table/BSGS slots phrased so an answer is classifiable parameter vs theme on arrival
-- [ ] 714 Venue/timing options: where it could be posted, promised-breakdown window + index-lag timing, anti-spam/duplicate-post rules; options only
-- [ ] 715 Intake readiness: reply classification pipeline (seat-302/538) pointed at post replies, dedupe vs HINTS.md, sealed-hit rule
-- [ ] 716 Risk review: author-relations, copycat/scam replies, false-parameter handling, LR caps per seat-386 unchanged
-- [ ] 717 Moderation/maintenance cost estimate: reply volume handling, detector cadence if posted, stop rules
-- [ ] 718 Owner one-line options: approve-to-post / edit / decline / defer wording; draft only, publication is a Gate A owner line
-- [ ] 719 Fallback if never posted: draft archived as decision-pack annex, no weight movement, no re-draft on a calendar
-- [ ] 720 Batch72 synthesis: POST-READY-DRAFT or blocker named, gate named, authorises no publication
+- [x] 711 Purpose audit: what a breakdown post would ask for (parameter slots per seat-538), what it must not ask, relation to Gate A A1-A5
+- [x] 712 Draft post text v1: counts/facts only from PUZZLE.md/HINTS.md, contradictions named honestly, no fragment/scalar/key material
+- [x] 713 Parameter request list: mirror/skip-N/rainbow-table/BSGS slots phrased so an answer is classifiable parameter vs theme on arrival
+- [x] 714 Venue/timing options: where it could be posted, promised-breakdown window + index-lag timing, anti-spam/duplicate-post rules; options only
+- [x] 715 Intake readiness: reply classification pipeline (seat-302/538) pointed at post replies, dedupe vs HINTS.md, sealed-hit rule
+- [x] 716 Risk review: author-relations, copycat/scam replies, false-parameter handling, LR caps per seat-386 unchanged
+- [x] 717 Moderation/maintenance cost estimate: reply volume handling, detector cadence if posted, stop rules
+- [x] 718 Owner one-line options: approve-to-post / edit / decline / defer wording; draft only, publication is a Gate A owner line
+- [x] 719 Fallback if never posted: draft archived as decision-pack annex, no weight movement, no re-draft on a calendar
+- [x] 720 Batch72 synthesis: POST-READY-DRAFT or blocker named, gate named, authorises no publication
 
 ## Batch 73 — Mechanism skeletons for landed parameters (LEDGER/design; no flip path, no mechanism run)
 - [ ] 721 Parameter-slot census re-asserted: mirror, skip-N, rainbow-table lookup target, BSGS bound/range, token/mask reading — each slot's landed-parameter shape defined
