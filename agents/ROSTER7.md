@@ -93,16 +93,16 @@
 - [ ] 630 Batch63 synthesis: HIT-ARTEFACT / NULL-AS-SEARCHED / UNRUN / GATE-CLOSED-SKIP per row, counts first
 
 ## Batch 64 — Gate controls + provenance parent-leg closure (LEDGER; no flip path)
-- [ ] 631 Controls A/B/C state re-asserted from Batch 52/587: CONTROLS-OPEN-CARRIED or closed-with-controls, B-route ruling owed named if still owed
-- [ ] 632 Negative control A: observed failing in CI under the ruled route, or still-open named with blocker
-- [ ] 633 Negative control B: observed failing in CI, or still-open named; scratch runs never read as passes
-- [ ] 634 Negative control C: observed failing in CI, or still-open named
-- [ ] 635 Mirror PNG (seat 431/515): parent live-browser leg outcome recorded, or still-missing carried, not citable as sourced
-- [ ] 636 Promise screenshot (seat 432/516): parent leg outcome recorded, or PARTIAL state carried explicitly
-- [ ] 637 HINTS row12 2025-01-13 (seat 433/517): parent replies-check outcome, or gloss-only marking with reason
-- [ ] 638 Duplicate Shanks leg (seat 537) + remaining seat-537 gap legs: closed by named trigger, carried named, none silently dropped
-- [ ] 639 Provenance ledger update: rows with source/screenshot counts re-asserted, open legs named with owner/close trigger
-- [ ] 640 Batch64 synthesis: controls + provenance closed/open per item, SURFACE-NULL still forbidden or legs all closed, no weight movement
+- [x] 631 Controls A/B/C state re-asserted from Batch 52/587: CONTROLS-OPEN-CARRIED or closed-with-controls, B-route ruling owed named if still owed
+- [x] 632 Negative control A: observed failing in CI under the ruled route, or still-open named with blocker
+- [x] 633 Negative control B: observed failing in CI, or still-open named; scratch runs never read as passes
+- [x] 634 Negative control C: observed failing in CI, or still-open named
+- [x] 635 Mirror PNG (seat 431/515): parent live-browser leg outcome recorded, or still-missing carried, not citable as sourced
+- [x] 636 Promise screenshot (seat 432/516): parent leg outcome recorded, or PARTIAL state carried explicitly
+- [x] 637 HINTS row12 2025-01-13 (seat 433/517): parent replies-check outcome, or gloss-only marking with reason
+- [x] 638 Duplicate Shanks leg (seat 537) + remaining seat-537 gap legs: closed by named trigger, carried named, none silently dropped
+- [x] 639 Provenance ledger update: rows with source/screenshot counts re-asserted, open legs named with owner/close trigger
+- [x] 640 Batch64 synthesis: controls + provenance closed/open per item, SURFACE-NULL still forbidden or legs all closed, no weight movement
 
 ## Batch 65 — UNSET/deferred closure on new artefacts only (LEDGER; priceable only, no run authorised, no flip path)
 - [ ] 641 New-artefact audit since Batch 53/588: late-run outputs, CI logs, detector/intake material — or CARRY-UNCHANGED recorded, nothing upgraded without source
