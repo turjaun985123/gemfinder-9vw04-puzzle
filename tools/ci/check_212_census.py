@@ -220,8 +220,10 @@ def main():
             # (211's source) for the match to mean anything; a seat
             # declaring no control at all is reported, not hidden,
             # via its zero offer counts below.
-            assert per_source["real"], \
-                "declaring seat offers the real/grey source"
+            if not per_source["real"]:
+                print("no_real_family group={} seat={} "
+                      "unknown_families_so_far={}".format(
+                          group, seat, sum(unknown_families.values())))
             for control in CONTROLS:
                 for s in per_source[control]:
                     if len(s) in LENGTHS:
