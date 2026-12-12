@@ -71,16 +71,16 @@
 - [x] 350 Batch35 synthesis: one verdict state (agent-280 §6 vocabulary) + fragment-yield routing
 
 ## Batch 36 — Construction-direction discriminators (unused observables only)
-- [ ] 351 Old-wallet timeline LR re-price (258) with sensitivity
-- [ ] 352 Token-predates fork evidence audit (public record only)
-- [ ] 353 Flawed-vs-metering formal model (batch-27 judgement → stated model)
-- [ ] 354 Hint cadence/metering statistics vs author-pattern base rates
-- [ ] 355 Self-change/trim-to-service evidence pricing (batch 27)
-- [ ] 356 First-puzzle prior calibration (author pattern, priced prior only)
-- [ ] 357 Close-call author-response pattern pricing
-- [ ] 358 Direction sensitivity: LR each observable needs to flip K/P order or N
-- [ ] 359 Combined discriminator LR synthesis (dependence stated, no double-count)
-- [ ] 360 Batch36 synthesis: Δ table vs K 6.4 / P 5.5 / N 88.1, judgement LRs labelled
+- [x] 351 Old-wallet timeline LR re-price (258) with sensitivity
+- [x] 352 Token-predates fork evidence audit (public record only)
+- [x] 353 Flawed-vs-metering formal model (batch-27 judgement → stated model)
+- [x] 354 Hint cadence/metering statistics vs author-pattern base rates
+- [x] 355 Self-change/trim-to-service evidence pricing (batch 27)
+- [x] 356 First-puzzle prior calibration (author pattern, priced prior only)
+- [x] 357 Close-call author-response pattern pricing
+- [x] 358 Direction sensitivity: LR each observable needs to flip K/P order or N
+- [x] 359 Combined discriminator LR synthesis (dependence stated, no double-count)
+- [x] 360 Batch36 synthesis: Δ table vs K 6.4 / P 5.5 / N 88.1, judgement LRs labelled
 
 ## Batch 37 — Fragment tiers Run B/C finalisation (census/maintenance)
 - [ ] 361 Final ranked tier table from measured census counts (seat-220 step 2, no estimated cells)
