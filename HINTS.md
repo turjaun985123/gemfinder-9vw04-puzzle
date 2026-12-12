@@ -16,7 +16,7 @@ posted ("Brian", "hit", "imagine" are the author's).
 | 2025-01-06 | Daniel Shanks meme: "THE FACE YOU MAKE WHEN PPL OVERLOOK THE OBVIOUS" |
 | 2025-01-09 | "Nope just your Brian and everything in the post" (no software needed) |
 | 2025-01-13 | "Yes it is a WIF and it may not seem possible but I can assure you that it is 100% possible. I don't like rainbows is a hit. And another hit was a imagine of Daniel shanks the creator of 'baby step giant step' and trust me that's very important here" |
-| 2025-01-13 | "He's close ngl 😂" (re: Portuguese YouTube overview) |
+| 2025-01-13 | "He's close ngl 😂" (re: Portuguese YouTube overview) — **[GLOSS-ONLY / OPEN: no source `.md`/`.png`, status ID, reply parent, or video link in repo; gloss provenance not recorded; public-search recovery 0/10 queries (batch-44 agent-433) — do not re-search; pending parent live-browser replies-check c. 2025-01-13]** |
 | 2025-01-13 | "Also the last hint. the spelling is incorrect on purpose 😉" |
 | 2026-02-13 | "The Bitcoin is still there. All the clues are too. Grind" |
 | 2026-03-01 | "Every Nth character has something to say there could be a fixed interval skip cipher hidden in the sequence" |

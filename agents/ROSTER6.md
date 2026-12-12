@@ -43,16 +43,16 @@
 - [x] 510 Batch51 synthesis: INTAKE-LANDED / INTAKE-NOT-LANDED verdict + HINTS.md update draft or watch record
 
 ## Batch 52 — Gate negative controls + provenance parent legs (LEDGER; no flip path)
-- [ ] 511 Census/relation gate negative control A (seat-434 §4): observed failing in CI or still-open named
-- [ ] 512 Gate negative control B: observed failing in CI or still-open named
-- [ ] 513 Gate negative control C: observed failing in CI or still-open named
-- [ ] 514 Gate verdict: census/relation/inventory gates closed-with-controls or OPEN per control, floors re-asserted
-- [ ] 515 Mirror PNG (seat 431): parent live-browser leg outcome recorded, or still-missing carried, not citable as sourced
-- [ ] 516 Promise screenshot (seat 432): parent live-browser leg outcome recorded, or PARTIAL state carried explicitly
-- [ ] 517 HINTS row12 2025-01-13 (seat 433): parent replies-check outcome, or gloss-only marking applied with reason
-- [ ] 518 Provenance ledger update: rows with source/screenshot counts re-asserted, open legs named, none silently dropped
-- [ ] 519 Count discrepancies D2-D8/D10 disposition audit: corrected, carried named, or owner-ruling-owed per item
-- [ ] 520 Batch52 synthesis: controls + provenance closed/open per item, no weight movement
+- [x] 511 Census/relation gate negative control A (seat-434 §4): observed failing in CI or still-open named
+- [x] 512 Gate negative control B: observed failing in CI or still-open named
+- [x] 513 Gate negative control C: observed failing in CI or still-open named
+- [x] 514 Gate verdict: census/relation/inventory gates closed-with-controls or OPEN per control, floors re-asserted
+- [x] 515 Mirror PNG (seat 431): parent live-browser leg outcome recorded, or still-missing carried, not citable as sourced
+- [x] 516 Promise screenshot (seat 432): parent live-browser leg outcome recorded, or PARTIAL state carried explicitly
+- [x] 517 HINTS row12 2025-01-13 (seat 433): parent replies-check outcome, or gloss-only marking applied with reason
+- [x] 518 Provenance ledger update: rows with source/screenshot counts re-asserted, open legs named, none silently dropped
+- [x] 519 Count discrepancies D2-D8/D10 disposition audit: corrected, carried named, or owner-ruling-owed per item
+- [x] 520 Batch52 synthesis: controls + provenance closed/open per item, no weight movement
 
 ## Batch 53 — UNSET cells + deferred-tier pricing closure (LEDGER; priceable only, no run authorised, no flip path)
 - [ ] 521 UNSET-cell inventory freeze from seat 448 list; recovery from existing artefacts/CI logs only, no new enumeration or oracle contact
