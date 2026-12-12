@@ -555,7 +555,7 @@ def self_test():
     mt = MTGenrand(5489)
     assert mt.word() == 3499211612, "mt vector 1"
     assert mt.word() == 581869302, "mt vector 2"
-    assert Java48(0).next32() == 3139682720, "java vector"
+    assert Java48(0).next32() == 3139482720, "java vector"
     assert Glibc(1).word() == 1804289383, "glibc vector"
     assert Msvc(1).word() == 41, "msvc vector"
     assert Xorshift32(1).word() == 270369, "xorshift vector"
