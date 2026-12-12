@@ -61,7 +61,7 @@ def arithmetic_table():
         checks += 3
     # Same non-binding condition at the latest scalar-zone placement
     # p = 45-L for every fragment length.
-    for length in range(1, 45):
+    for length in range(1, 44):  # L<=43 so M=2^(256-L*log2 58) > 1
         p_latest = 45 - length
         log2_m = 256.0 - length * LOG2_58
         assert max(0, p_latest - 12) <= 0.5 * log2_m, "latest placement"
