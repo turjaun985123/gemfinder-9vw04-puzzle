@@ -45,16 +45,16 @@
 - [x] 420 Batch42 synthesis: S1-CLOSED / S1-STILL-OPEN verdict, fixture provenance one line
 
 ## Batch 43 — Public-surface + prize watch repeat (TRIGGER-WATCH; no flip path without new material)
-- [ ] 421 Prize wallet on-chain re-verify (counts/amounts only; moved = stop-and-report)
-- [ ] 422 New author posts watch beyond breakdown (public record, dedupe vs HINTS.md)
-- [ ] 423 X replies surface delta (live-browser leg flagged to parent; no contact)
-- [ ] 424 Video metadata / close-claim method delta: reconstructible or LR = 1
-- [ ] 425 Alliance/bitcoinpuzzles + aggregator delta since batch 33 (dedupe vs repo)
-- [ ] 426 Reddit/Bitcointalk new-material census (stated sources/windows, dedupe)
-- [ ] 427 privatekeys.pw / agntn delta since batch 33 (dedupe vs repo)
-- [ ] 428 Solver-theory census delta: methods outside dead families as pre-registration candidates only
-- [ ] 429 Surface-gap ledger update: unindexed/gated/unreachable legs named, none silently dropped
-- [ ] 430 Batch43 synthesis: one surface verdict state (agent-270 §3 vocabulary)
+- [x] 421 Prize wallet on-chain re-verify (counts/amounts only; moved = stop-and-report)
+- [x] 422 New author posts watch beyond breakdown (public record, dedupe vs HINTS.md)
+- [x] 423 X replies surface delta (live-browser leg flagged to parent; no contact)
+- [x] 424 Video metadata / close-claim method delta: reconstructible or LR = 1
+- [x] 425 Alliance/bitcoinpuzzles + aggregator delta since batch 33 (dedupe vs repo)
+- [x] 426 Reddit/Bitcointalk new-material census (stated sources/windows, dedupe)
+- [x] 427 privatekeys.pw / agntn delta since batch 33 (dedupe vs repo)
+- [x] 428 Solver-theory census delta: methods outside dead families as pre-registration candidates only
+- [x] 429 Surface-gap ledger update: unindexed/gated/unreachable legs named, none silently dropped
+- [x] 430 Batch43 synthesis: one surface verdict state (agent-270 §3 vocabulary)
 
 ## Batch 44 — Maintenance + provenance closure round 2 (LEDGER; no flip path)
 - [ ] 431 Mirror PNG source recovery or still-missing record (seat-377 open item)
