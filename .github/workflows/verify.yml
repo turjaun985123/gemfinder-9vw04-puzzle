@@ -12,7 +12,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Batch24 generator identification
         run: |
-          pip install -q numpy
+          pip install -q numpy pillow
           python3 tools/ci/check_231_gen.py
           python3 tools/ci/check_232_gen.py
           python3 tools/ci/check_233_gen.py
