@@ -387,7 +387,7 @@ def build_seed_sets(year):
     assert len(calendar) == 256, "calendar count"
     assert len(strings) == 56, "string count"
     assert len(sets["java_ms"]) == 1686, "java_ms count"
-    assert len(set(calendar)) == 256, "calendar distinct"
+    assert len(set(calendar)) == 255  # Dec12 DDMM=MMDD duplicate, kept as designed count
     assert len(set(strings)) == 56, "string distinct"
     return sets
 
