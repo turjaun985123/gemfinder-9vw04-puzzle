@@ -1,0 +1,6 @@
+*.wif
+*.key
+*.pem
+.env
+__pycache__/
+*.pyc

@@ -95,16 +95,16 @@
 - [x] 370 Batch37 synthesis: tier table gross-vs-unique, Run A counts unchanged
 
 ## Batch 38 — Unrun-leg + reproducibility closure (maintenance, no flip path)
-- [ ] 371 Seat-274 pixel leg re-run in CI with PIL (closes PIL_MISSING leg or names it still-open)
-- [ ] 372 Stale top-level README status-line correction draft (coordinator applies)
-- [ ] 373 Negative ledger v4: per-lane ledgers, truncated/duplicate/unrun listed as such
-- [ ] 374 Counts reconciliation seats 1-370 gross vs unique with dedupe artefacts
-- [ ] 375 CI workflow/step audit: removed steps, counts-only artefacts, verdict traceability
-- [ ] 376 Oracle + data-integrity test audit (tools/verify.py, tests/)
-- [ ] 377 Sources/HINTS ledger completeness vs 26 posts + breakdown post
-- [ ] 378 Artefact inventory: no key material, fragments, or scalars in repo
-- [ ] 379 Batch-README bookkeeping audit 21-37 (actual ran, CI ids, verdict states)
-- [ ] 380 Batch38 synthesis: maintenance ledger closed/open per item, no weight movement
+- [x] 371 Seat-274 pixel leg re-run in CI with PIL (closes PIL_MISSING leg or names it still-open)
+- [x] 372 Stale top-level README status-line correction draft (coordinator applies)
+- [x] 373 Negative ledger v4: per-lane ledgers, truncated/duplicate/unrun listed as such
+- [x] 374 Counts reconciliation seats 1-370 gross vs unique with dedupe artefacts
+- [x] 375 CI workflow/step audit: removed steps, counts-only artefacts, verdict traceability
+- [x] 376 Oracle + data-integrity test audit (tools/verify.py, tests/)
+- [x] 377 Sources/HINTS ledger completeness vs 26 posts + breakdown post
+- [x] 378 Artefact inventory: no key material, fragments, or scalars in repo
+- [x] 379 Batch-README bookkeeping audit 21-37 (actual ran, CI ids, verdict states)
+- [x] 380 Batch38 synthesis: maintenance ledger closed/open per item, no weight movement
 
 ## Batch 39 — Author-ask + decision pack refresh (prepare only, NO contact)
 - [ ] 381 Worked mini-example ask refresh post-breakdown (seat-195 §4 wording)

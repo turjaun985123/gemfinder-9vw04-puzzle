@@ -1,6 +1,6 @@
-# HINTS.md — all author posts (26 posts, 31 hint records)
+# HINTS.md — all author posts (29 dated rows, 2024-12-21 to 2026-12-12)
 
-Full reading copies + screenshots in `sources/`. Wording/spelling as
+Reading copies + screenshots in `sources/` (3 rows incomplete: see batch-38 agent-377). Wording/spelling as
 posted ("Brian", "hit", "imagine" are the author's).
 
 | Date | Hint |
