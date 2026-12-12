@@ -39,16 +39,16 @@
 - [x] 230 Batch23 synthesis: grey residual verdict with controls
 
 ## Batch 24 — Digit generator identification round 2
-- [ ] 231 RNG family: Python random / Mersenne fingerprints
-- [ ] 232 RNG family: JS Math.random / V8 xorshift128+
-- [ ] 233 RNG family: numpy / PCG / legacy RandomState
-- [ ] 234 Author-tool reconstruction: spreadsheet generation fingerprints
-- [ ] 235 Author-tool: image-editor/manual placement fingerprints
-- [ ] 236 Seed-space: date/time seeds around 2024-12-21
-- [ ] 237 Seed-space: small integer seeds, capped CI scan
-- [ ] 238 Digit constraints: no-equal-lag structure generative models
-- [ ] 239 Letter-cycle order provenance (TUV... permutation source?)
-- [ ] 240 Batch24 synthesis: generator verdict
+- [x] 231 RNG family: Python random / Mersenne fingerprints
+- [x] 232 RNG family: JS Math.random / V8 xorshift128+
+- [x] 233 RNG family: numpy / PCG / legacy RandomState
+- [x] 234 Author-tool reconstruction: spreadsheet generation fingerprints
+- [x] 235 Author-tool: image-editor/manual placement fingerprints
+- [x] 236 Seed-space: date/time seeds around 2024-12-21
+- [x] 237 Seed-space: small integer seeds, capped CI scan
+- [x] 238 Digit constraints: no-equal-lag structure generative models
+- [x] 239 Letter-cycle order provenance (TUV... permutation source?)
+- [x] 240 Batch24 synthesis: generator verdict
 
 ## Batch 25 — Key-first retrofit simulation
 - [ ] 241 Simulate random WIF -> grid embedding A, fingerprint compare
