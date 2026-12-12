@@ -1,6 +1,6 @@
 # Batch 40 — Synthesis v4 + Round 5 design (seats 391–400)
 
-**Status: 10/10 seats ran. Cumulative 400 agents. Candidates checked 0, hits 0, NOT SOLVED. CI pending. Round 4 (301–400) complete.**
+**Status: 10/10 seats ran. Cumulative 400 agents. Candidates checked 0, hits 0, NOT SOLVED. CI 48934716409 GREEN. Round 4 (301–400) complete.**
 
 Verdict: **SYNTHESIS-V4 / GATE-A-UNAPPROVED / GATE-B-NO-GO**. Weights K 6.4/P 5.5/N 88.1 verbatim, Δ=0/0/0 in Round 4 synthesis seats; seat-259 discrepancy carried unresolved. Batch-39 verdict commit ba532f2 CI 48934599836 GREEN (retro-recorded per seat 399).
 
