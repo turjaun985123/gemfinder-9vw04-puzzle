@@ -107,16 +107,16 @@
 - [x] 380 Batch38 synthesis: maintenance ledger closed/open per item, no weight movement
 
 ## Batch 39 — Author-ask + decision pack refresh (prepare only, NO contact)
-- [ ] 381 Worked mini-example ask refresh post-breakdown (seat-195 §4 wording)
-- [ ] 382 Pool-identity fallback parameter question
-- [ ] 383 Breakdown-derived clarification questions (only named ambiguous parameters)
-- [ ] 384 Token-fork question (predates key or constructed for puzzle)
-- [ ] 385 Generator/tool question (informed by Batch 34 provenance)
-- [ ] 386 Response-classification pre-registration: answer → trigger → LR; silence = no update
-- [ ] 387 Decision A brief: exact approval wording, channel, non-response handling
-- [ ] 388 Decision B brief: MITM session approval wording from Batch-32 gate table
-- [ ] 389 Sequencing pack: A/B alongside Round 4, doing-neither recorded as decision
-- [ ] 390 Batch39 synthesis: decision pack leading with both gate states
+- [x] 381 Worked mini-example ask refresh post-breakdown (seat-195 §4 wording)
+- [x] 382 Pool-identity fallback parameter question
+- [x] 383 Breakdown-derived clarification questions (only named ambiguous parameters)
+- [x] 384 Token-fork question (predates key or constructed for puzzle)
+- [x] 385 Generator/tool question (informed by Batch 34 provenance)
+- [x] 386 Response-classification pre-registration: answer → trigger → LR; silence = no update
+- [x] 387 Decision A brief: exact approval wording, channel, non-response handling
+- [x] 388 Decision B brief: MITM session approval wording from Batch-32 gate table
+- [x] 389 Sequencing pack: A/B alongside Round 4, doing-neither recorded as decision
+- [x] 390 Batch39 synthesis: decision pack leading with both gate states
 
 ## Batch 40 — Synthesis v4 + Round 5 design
 - [ ] 391 Ranking v4 (batch verdicts + named triggers only)
