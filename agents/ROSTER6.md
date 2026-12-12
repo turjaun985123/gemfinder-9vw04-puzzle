@@ -67,18 +67,18 @@
 - [x] 530 Batch53 synthesis: tier states one line each, PRICEABLE or PRICEABLE-WITH-UNSET-CELLS, authorises no run
 
 ## Batch 54 — Public-surface delta repeat (TRIGGER-WATCH; no flip path without new material, landed parameter pre-empts)
-- [ ] 531 X replies surface delta since batch 43 (parent live-browser leg flagged; no contact, no seat claim)
-- [ ] 532 Video metadata / close-claim method delta: reconstructible or LR = 1
-- [ ] 533 Alliance/bitcoinpuzzles + aggregator delta since batch 43 (dedupe vs repo)
-- [ ] 534 Reddit/Bitcointalk new-material census (stated sources/windows, dedupe)
-- [ ] 535 privatekeys.pw / agntn delta since batch 43 (dedupe vs repo)
-- [ ] 536 Solver-theory census delta: methods outside dead families as pre-registration candidates only, none run
-- [ ] 537 Surface-gap ledger update: unindexed/gated/unreachable legs named, none silently dropped
-- [ ] 538 New-material classification: parameter vs theme per seat-302/386 discipline, theme LR = 1
-- [ ] 539 Routing: trigger fired for late-run 48 / Batch 58 / pre-emption, or none; one bounded follow-up sized or none
-- [ ] 540 Batch54 synthesis: one surface verdict state (agent-270 §3 vocabulary)
+- [x] 531 X replies surface delta since batch 43 (parent live-browser leg flagged; no contact, no seat claim)
+- [x] 532 Video metadata / close-claim method delta: reconstructible or LR = 1
+- [x] 533 Alliance/bitcoinpuzzles + aggregator delta since batch 43 (dedupe vs repo)
+- [x] 534 Reddit/Bitcointalk new-material census (stated sources/windows, dedupe)
+- [x] 535 privatekeys.pw / agntn delta since batch 43 (dedupe vs repo)
+- [x] 536 Solver-theory census delta: methods outside dead families as pre-registration candidates only, none run
+- [x] 537 Surface-gap ledger update: unindexed/gated/unreachable legs named, none silently dropped
+- [x] 538 New-material classification: parameter vs theme per seat-302/386 discipline, theme LR = 1
+- [x] 539 Routing: trigger fired for late-run 48 / Batch 58 / pre-emption, or none; one bounded follow-up sized or none
+- [x] 540 Batch54 synthesis: one surface verdict state (agent-270 §3 vocabulary)
 
-## Batch 55 — H2 hash-lane execution (DECISION-GATED, owner line naming H2 execution; flip path: hit inside capped cells, null closes H2 as searched)
+## Batch 55 — H2 hash-lane execution (DECISION-GATED) — GATE-CLOSED-SKIP at batch-54 close: no owner H2 line on record; seats 541-550 uncounted, late-run eligible
 - [ ] 541 Pre-session gate re-assertion: owner H2 line on record, seat-445 design/caps frozen (20,000 real + 20,000 control + 100,000 enum), design not re-spent
 - [ ] 542 Phase-0 census before oracle contact: MIRROR/POST/PREFIX cell counts asserted, caps enforced, counts only
 - [ ] 543 H2 checker implementation per frozen design, synthetic inputs only
@@ -90,7 +90,7 @@
 - [ ] 549 Sealed-hit / null accounting: hit handling per pre-registration, never commit key material; null = searched vs priced space
 - [ ] 550 Batch55 synthesis: HIT / NULL-AS-SEARCHED / SESSION-INCOMPLETE verdict, counts first
 
-## Batch 56 — Tail extension p=10 or p=11 (DECISION-GATED, owner line naming exactly one p, after Gate B2 A+R1 verdict; flip path: hit in the named tail row, null closes that row as searched)
+## Batch 56 — Tail extension p=10 or p=11 (DECISION-GATED) — GATE-CLOSED-SKIP: no owner p line, no A+R1 verdict; seats 551-560 uncounted, late-run eligible
 - [ ] 551 Pre-session gate re-assertion: A+R1 verdict on record (a hit pre-empts instead), owner line names p=10 or p=11; admissible is not approved, p=11 is declared-decision only
 - [ ] 552 Scope freeze: the one named p only, other p not run, p>=12 excluded as dead (triggers T1/T2/T3 route to Batch 58, never here)
 - [ ] 553 Solver tail-gate extension per frozen scope, synthetic inputs only
@@ -102,7 +102,7 @@
 - [ ] 559 Sealed-hit / null accounting per pre-registration; subset null carries the unsearched remainder named
 - [ ] 560 Batch56 synthesis: HIT / NULL-AS-SEARCHED / SESSION-INCOMPLETE verdict for the named p, counts first
 
-## Batch 57 — Run C deferred-tier session (DECISION-GATED, owner line naming R3-subset or R4-qualifier scope, after A+R1 verdict; flip path: hit in the named scope, null closes that scope as searched)
+## Batch 57 — Run C deferred-tier session (DECISION-GATED) — GATE-CLOSED-SKIP: no owner scope line, no A+R1 verdict; seats 561-570 uncounted, late-run eligible
 - [ ] 561 Pre-session gate re-assertion: A+R1 verdict + measured rate on record, owner line names the exact scope; whole R3 ~46x / R4 qualifiers ~889x Run A stated, not softened
 - [ ] 562 Scope freeze: band-fitting R3 subset only, or R4 qualifiers as floored; R3 composition tension (seat 527) settled or scope excludes the unsettled part
 - [ ] 563 Re-pricing at measured rate: session cost vs closure value for the frozen scope, deferred remainder priced separately
@@ -114,7 +114,7 @@
 - [ ] 569 Null-result accounting: searched vs priced vs deferred remainder, deferred rows carried, never read as closed
 - [ ] 570 Batch57 synthesis: HIT / NULL-AS-SEARCHED / SESSION-INCOMPLETE verdict, counts first, remainder states refreshed
 
-## Batch 58 — Dead-lane reopening on named trigger only (TRIGGER-GATED; flip path only if a sourced parameter/mechanism actually lands)
+## Batch 58 — Dead-lane reopening on named trigger only (TRIGGER-GATED) — GATE-CLOSED-SKIP: seat 539 audit NO TRIGGER FIRED; seats 571-580 uncounted, late-run eligible
 - [ ] 571 Trigger audit: named trigger per lane (sourced parameter, author/breakdown statement, bar-passing separation) — or batch does not launch, GATE-CLOSED-SKIP
 - [ ] 572 Mechanism freeze from the sourced parameter only; mirror/skip-N yield to late-run Batch 48 precedence, enumerated/simulated forms not re-run
 - [ ] 573 Pre-registration: caps, controls, multiplicity pricing, pass bar, stop rules frozen before any test
