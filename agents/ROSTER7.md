@@ -165,13 +165,13 @@
 - [x] 690 Batch69 synthesis: one surface verdict state (agent-270 §3 vocabulary), delta counts only
 
 ## Batch 70 — Synthesis v7 + Round 8 design (LEDGER; no flip path)
-- [ ] 691 Ranking v7 (batch verdicts + named triggers only)
-- [ ] 692 Negative ledger v7 final (unique vs gross, per-lane, never summed)
-- [ ] 693 Hint cross-check v7 (breakdown state included, theme = LR 1)
-- [ ] 694 Generator/construction verdict v7 (Δ table vs K 6.4 / P 5.5 / N 88.1)
-- [ ] 695 Grey/fragment verdict v7 (demoted state + tier states, triggers only)
-- [ ] 696 Readiness final gate v7 (Run A/B/C, H2, tail, solver-build, T/S adoption status one line each)
-- [ ] 697 Gap v7 (unknowns from verdict states; author/Run-A-only gaps labelled)
-- [ ] 698 Decision pack v7 (gate states first paragraph, Batch 68 table or Batch 59 table carried)
-- [ ] 699 Reproducibility v7 (CI ids/verdicts batches 61-69, counts traceable, skipped gated batches listed)
-- [ ] 700 Round 8 roster design (seats 701-800) from ranked gaps, flip path per batch named honestly
+- [x] 691 Ranking v7 (batch verdicts + named triggers only)
+- [x] 692 Negative ledger v7 final (unique vs gross, per-lane, never summed)
+- [x] 693 Hint cross-check v7 (breakdown state included, theme = LR 1)
+- [x] 694 Generator/construction verdict v7 (Δ table vs K 6.4 / P 5.5 / N 88.1)
+- [x] 695 Grey/fragment verdict v7 (demoted state + tier states, triggers only)
+- [x] 696 Readiness final gate v7 (Run A/B/C, H2, tail, solver-build, T/S adoption status one line each)
+- [x] 697 Gap v7 (unknowns from verdict states; author/Run-A-only gaps labelled)
+- [x] 698 Decision pack v7 (gate states first paragraph, Batch 68 table or Batch 59 table carried)
+- [x] 699 Reproducibility v7 (CI ids/verdicts batches 61-69, counts traceable, skipped gated batches listed)
+- [x] 700 Round 8 roster design (seats 701-800) from ranked gaps, flip path per batch named honestly
