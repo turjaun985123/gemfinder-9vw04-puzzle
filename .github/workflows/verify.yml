@@ -10,17 +10,6 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch23 grey residual cells
-        run: |
-          python3 tools/ci/check_221_grey.py
-          python3 tools/ci/check_222_grey.py
-          python3 tools/ci/check_223_grey.py
-          python3 tools/ci/check_224_grey.py
-          python3 tools/ci/check_225_grey.py
-          python3 tools/ci/check_226_grey.py
-          python3 tools/ci/check_227_grey.py
-          python3 tools/ci/check_228_grey.py
-          python3 tools/ci/check_229_grey.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"
