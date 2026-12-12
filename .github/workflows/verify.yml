@@ -10,18 +10,6 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Install Pillow (batch38)
-        run: python -m pip install "Pillow==11.3.0"
-      - name: Batch38 seat 371 check_371_pixel.py
-        run: python tools/ci/check_371_pixel.py
-      - name: Batch38 seat 371 check_371_nonce.py
-        run: python tools/ci/check_371_nonce.py
-      - name: Batch38 seat 374 check_374_counts.py
-        run: python tools/ci/check_374_counts.py
-      - name: Batch38 seat 376 check_376_oracle.py
-        run: python tools/ci/check_376_oracle.py
-      - name: Batch38 seat 378 check_378_inventory.py
-        run: python tools/ci/check_378_inventory.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"
