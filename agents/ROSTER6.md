@@ -139,13 +139,13 @@
 - [x] 590 Batch59 synthesis: gate table one line per gate, decision pack ready for Batch 60
 
 ## Batch 60 — Synthesis v6 + Round 7 design (LEDGER; no flip path)
-- [ ] 591 Ranking v6 (batch verdicts + named triggers only)
-- [ ] 592 Negative ledger v6 final (unique vs gross, per-lane, never summed)
-- [ ] 593 Hint cross-check v6 (breakdown state included, theme = LR 1)
-- [ ] 594 Generator/construction verdict v6 (Δ table vs K 6.4 / P 5.5 / N 88.1)
-- [ ] 595 Grey/fragment verdict v6 (demoted state + tier states, triggers only)
-- [ ] 596 Readiness final gate v6 (Run A/B/C, H2, tail, solver-build status one line each)
-- [ ] 597 Gap v6 (unknowns from verdict states; author/Run-A-only gaps labelled)
-- [ ] 598 Decision pack v6 (gate states first paragraph, Batch 59 table carried)
-- [ ] 599 Reproducibility v6 (CI ids/verdicts batches 51-59, counts traceable, skipped gated batches listed)
-- [ ] 600 Round 7 roster design (seats 601-700) from ranked gaps, flip path per batch named honestly
+- [x] 591 Ranking v6 (batch verdicts + named triggers only)
+- [x] 592 Negative ledger v6 final (unique vs gross, per-lane, never summed)
+- [x] 593 Hint cross-check v6 (breakdown state included, theme = LR 1)
+- [x] 594 Generator/construction verdict v6 (Δ table vs K 6.4 / P 5.5 / N 88.1)
+- [x] 595 Grey/fragment verdict v6 (demoted state + tier states, triggers only)
+- [x] 596 Readiness final gate v6 (Run A/B/C, H2, tail, solver-build status one line each)
+- [x] 597 Gap v6 (unknowns from verdict states; author/Run-A-only gaps labelled)
+- [x] 598 Decision pack v6 (gate states first paragraph, Batch 59 table carried)
+- [x] 599 Reproducibility v6 (CI ids/verdicts batches 51-59, counts traceable, skipped gated batches listed)
+- [x] 600 Round 7 roster design (seats 601-700) from ranked gaps, flip path per batch named honestly
