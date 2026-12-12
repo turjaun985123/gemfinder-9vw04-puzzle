@@ -111,13 +111,13 @@
 - [x] 290 Batch29 synthesis: algebra verdict
 
 ## Batch 30 — Synthesis v3 + Round 4 design
-- [ ] 291 Ranking v3
-- [ ] 292 Negative ledger v3 (unique vs gross honesty)
-- [ ] 293 Hint cross-check v3
-- [ ] 294 Generator/construction verdict v3
-- [ ] 295 Grey/fragment verdict v3
-- [ ] 296 MITM readiness final gate
-- [ ] 297 Gap v3 (unknowns update)
-- [ ] 298 Decision pack v3
-- [ ] 299 Reproducibility v3
-- [ ] 300 Round 4 roster design (seats 301-400) from ranked gaps
+- [x] 291 Ranking v3
+- [x] 292 Negative ledger v3 (unique vs gross honesty)
+- [x] 293 Hint cross-check v3
+- [x] 294 Generator/construction verdict v3
+- [x] 295 Grey/fragment verdict v3
+- [x] 296 MITM readiness final gate
+- [x] 297 Gap v3 (unknowns update)
+- [x] 298 Decision pack v3
+- [x] 299 Reproducibility v3
+- [x] 300 Round 4 roster design (seats 301-400) from ranked gaps
