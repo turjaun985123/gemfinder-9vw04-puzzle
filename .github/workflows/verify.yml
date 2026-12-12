@@ -10,6 +10,22 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
+      - name: Batch37 seat 361
+        run: python tools/ci/check_361_tiers.py
+      - name: Batch37 seat 362
+        run: python tools/ci/check_362_r1_dedupe.py
+      - name: Batch37 seat 363
+        run: python tools/ci/check_363_r1b.py
+      - name: Batch37 seat 364
+        run: python tools/ci/check_364_r2.py
+      - name: Batch37 seat 365
+        run: python tools/ci/check_365_r3.py
+      - name: Batch37 seat 366
+        run: python tools/ci/check_366_r4.py
+      - name: Batch37 seat 367
+        run: python tools/ci/check_367_hash.py
+      - name: Batch37 seat 368
+        run: python tools/ci/check_368_tail.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

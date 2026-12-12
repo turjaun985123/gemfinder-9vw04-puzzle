@@ -83,16 +83,16 @@
 - [x] 360 Batch36 synthesis: Δ table vs K 6.4 / P 5.5 / N 88.1, judgement LRs labelled
 
 ## Batch 37 — Fragment tiers Run B/C finalisation (census/maintenance)
-- [ ] 361 Final ranked tier table from measured census counts (seat-220 step 2, no estimated cells)
-- [ ] 362 R1 (L37-40) dedupe + overlap/subsumption accounting (220 D6)
-- [ ] 363 R1b (new L36 families) dedupe vs R0, counts only
-- [ ] 364 R2 (L41-44 gate-passers) final pricing + direct-enumeration crossover
-- [ ] 365 R3 (L35 subset) admission at measured F_unique, deferred count recorded
-- [ ] 366 R4 (L34) admission routes: multiplicity / control-excess, or empty-as-result
-- [ ] 367 Complementary hash lanes (228) integration into tier pricing
-- [ ] 368 Tail-attainability gates p = 10..16 final pricing (205)
-- [ ] 369 Deferred-row ledger: deferred ≠ closed, per-row counts
-- [ ] 370 Batch37 synthesis: tier table gross-vs-unique, Run A counts unchanged
+- [x] 361 Final ranked tier table from measured census counts (seat-220 step 2, no estimated cells)
+- [x] 362 R1 (L37-40) dedupe + overlap/subsumption accounting (220 D6)
+- [x] 363 R1b (new L36 families) dedupe vs R0, counts only
+- [x] 364 R2 (L41-44 gate-passers) final pricing + direct-enumeration crossover
+- [x] 365 R3 (L35 subset) admission at measured F_unique, deferred count recorded
+- [x] 366 R4 (L34) admission routes: multiplicity / control-excess, or empty-as-result
+- [x] 367 Complementary hash lanes (228) integration into tier pricing
+- [x] 368 Tail-attainability gates p = 10..16 final pricing (205)
+- [x] 369 Deferred-row ledger: deferred ≠ closed, per-row counts
+- [x] 370 Batch37 synthesis: tier table gross-vs-unique, Run A counts unchanged
 
 ## Batch 38 — Unrun-leg + reproducibility closure (maintenance, no flip path)
 - [ ] 371 Seat-274 pixel leg re-run in CI with PIL (closes PIL_MISSING leg or names it still-open)
