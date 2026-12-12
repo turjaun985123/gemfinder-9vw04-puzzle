@@ -1,6 +1,6 @@
 # Batch 43 — Public-surface + prize watch repeat (seats 421–430)
 
-**Status: 10/10 seats ran. Cumulative 430 agents. Candidates checked 0, hits 0, NOT SOLVED. CI pending.**
+**Status: 10/10 seats ran. Cumulative 430 agents. Candidates checked 0, hits 0, NOT SOLVED. CI 48935256475 GREEN.**
 
 Verdict: **SURFACE-INCONCLUSIVE** (indexed surface null, unrun legs named; SURFACE-NULL forbidden per seat 430 precedence).
 
