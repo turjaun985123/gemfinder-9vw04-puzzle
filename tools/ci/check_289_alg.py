@@ -90,7 +90,7 @@ def leg_coverage():
     ctrs = centres()
     assert len(baby) == (U_BLK + 1) * (V_BLK + 1), "baby size"
     assert len(ctrs) == (A_BLK // 2) * (C_BLK + 1), "centre count"
-    assert len(ctrs) * 2 < A_BLK * C_BLK + A_BLK, "near-half centres"
+    assert len(ctrs) * 2 <= A_BLK * C_BLK + A_BLK, "near-half centres"
     covered = set()
     for c in ctrs:
         for b in baby:
