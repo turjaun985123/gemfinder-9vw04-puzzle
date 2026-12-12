@@ -5,7 +5,7 @@ NOT SOLVED. Verdict (seat 510 template): **INTAKE-NOT-LANDED**
 on public index, LR=1, weights K 6.4 / P 5.5 / N 88.1 verbatim.
 Checks 2026-12-12 ~11:27 +06, ~11h after the 00:16 promise;
 "sometime next week" window may not have opened, absence
-expected. CI: pending (filled in verdict commit).
+expected. CI: 48936338223 GREEN.
 
 - 501 Breakdown re-check: 8 searches + 2 aggregator fetches,
   no breakdown/new post; promise + grey-map posts unindexed,
