@@ -103,16 +103,16 @@
 - [x] 720 Batch72 synthesis: POST-READY-DRAFT or blocker named, gate named, authorises no publication
 
 ## Batch 73 — Mechanism skeletons for landed parameters (LEDGER/design; no flip path, no mechanism run)
-- [ ] 721 Parameter-slot census re-asserted: mirror, skip-N, rainbow-table lookup target, BSGS bound/range, token/mask reading — each slot's landed-parameter shape defined
-- [ ] 722 Mirror skeleton: pre-registration template (scope/caps/controls/stop) ready to instantiate if a mirror parameter lands; late-run Batch 48 precedence noted
-- [ ] 723 Skip-N skeleton: template for a landed N/sequence pair, dedupe vs enumerated zoo/algebra dead lanes
-- [ ] 724 Rainbow-table skeleton: template for a landed lookup target, chain/reduction parameters required before any build is priceable
-- [ ] 725 BSGS skeleton: template for a landed bound/range, relation to solver-build Gate B1, no build authorised
-- [ ] 726 Token/mask skeleton: template for a landed 9vw04/mask reading resolving PUZZLE.md contradictions 1/2/4, parameter vs theme test
-- [ ] 727 Shared instantiation rules: one bounded batch sized to the mechanism, controls first, sealed-hit/stop, counts only
-- [ ] 728 Dead-lane screen: no skeleton re-spends grey/generator/zoo/algebra/simulations or a seat-536 §2 rename without its trigger
-- [ ] 729 Instantiation cost table: seats/hours-class per skeleton (no hours until measured rate where a run is involved)
-- [ ] 730 Batch73 synthesis: skeletons ready per slot or gap named, none instantiated, no weight movement
+- [x] 721 Parameter-slot census re-asserted: mirror, skip-N, rainbow-table lookup target, BSGS bound/range, token/mask reading — each slot's landed-parameter shape defined
+- [x] 722 Mirror skeleton: pre-registration template (scope/caps/controls/stop) ready to instantiate if a mirror parameter lands; late-run Batch 48 precedence noted
+- [x] 723 Skip-N skeleton: template for a landed N/sequence pair, dedupe vs enumerated zoo/algebra dead lanes
+- [x] 724 Rainbow-table skeleton: template for a landed lookup target, chain/reduction parameters required before any build is priceable
+- [x] 725 BSGS skeleton: template for a landed bound/range, relation to solver-build Gate B1, no build authorised
+- [x] 726 Token/mask skeleton: template for a landed 9vw04/mask reading resolving PUZZLE.md contradictions 1/2/4, parameter vs theme test
+- [x] 727 Shared instantiation rules: one bounded batch sized to the mechanism, controls first, sealed-hit/stop, counts only
+- [x] 728 Dead-lane screen: no skeleton re-spends grey/generator/zoo/algebra/simulations or a seat-536 §2 rename without its trigger
+- [x] 729 Instantiation cost table: seats/hours-class per skeleton (no hours until measured rate where a run is involved)
+- [x] 730 Batch73 synthesis: skeletons ready per slot or gap named, none instantiated, no weight movement
 
 ## Batch 74 — Boundary-detector protocol design (TRIGGER-WATCH design; no flip path, no sweep)
 - [ ] 731 Detector census: prize two-source recheck (owed since seat 686), breakdown/index search, parent X leg, video 429, Reddit-native — owner/cadence/trigger per detector
