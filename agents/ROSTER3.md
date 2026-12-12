@@ -99,16 +99,16 @@
 - [x] 280 Batch28 synthesis: encoding verdict
 
 ## Batch 29 — Algebraic lanes
-- [ ] 281 Pubkey relation hunt round 2
-- [ ] 282 Fragment algebra: checksum constraints
-- [ ] 283 BSGS interval derivation attempt A
-- [ ] 284 BSGS interval derivation attempt B
-- [ ] 285 Kangaroo distinguished-point plan (conditional)
-- [ ] 286 Scalar structure: small factors / smooth parts test
-- [ ] 287 WIF prefix/suffix constraint algebra
-- [ ] 288 Hash160 preimage structure lanes
-- [ ] 289 Algebraic MITM variants (split-scalar)
-- [ ] 290 Batch29 synthesis: algebra verdict
+- [x] 281 Pubkey relation hunt round 2
+- [x] 282 Fragment algebra: checksum constraints
+- [x] 283 BSGS interval derivation attempt A
+- [x] 284 BSGS interval derivation attempt B
+- [x] 285 Kangaroo distinguished-point plan (conditional)
+- [x] 286 Scalar structure: small factors / smooth parts test
+- [x] 287 WIF prefix/suffix constraint algebra
+- [x] 288 Hash160 preimage structure lanes
+- [x] 289 Algebraic MITM variants (split-scalar)
+- [x] 290 Batch29 synthesis: algebra verdict
 
 ## Batch 30 — Synthesis v3 + Round 4 design
 - [ ] 291 Ranking v3
