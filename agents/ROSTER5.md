@@ -129,13 +129,13 @@
 - [ ] 490 Batch49 synthesis: ANSWER-PARAMETER / ANSWER-THEME / SILENCE-PARKED verdict, gate state first
 
 ## Batch 50 — Synthesis v5 + Round 6 design (LEDGER; no flip path)
-- [ ] 491 Ranking v5 (batch verdicts + named triggers only)
-- [ ] 492 Negative ledger v5 final (unique vs gross, per-lane, never summed)
-- [ ] 493 Hint cross-check v5 (breakdown state included, theme = LR 1)
-- [ ] 494 Generator/construction verdict v5 (Δ table vs K 6.4 / P 5.5 / N 88.1)
-- [ ] 495 Grey/fragment verdict v5 (demoted state + tier states, triggers only)
-- [ ] 496 MITM readiness final gate v5 (Run A/B/C + solver-build status one line each)
-- [ ] 497 Gap v5 (unknowns from verdict states; author/Run-A-only gaps labelled)
-- [ ] 498 Decision pack v5 (Decisions A/B gate states first paragraph)
-- [ ] 499 Reproducibility v5 (CI ids/verdicts batches 41-49, counts traceable, skipped gated batches listed)
-- [ ] 500 Round 6 roster design (seats 501-600) from ranked gaps, flip path per batch named honestly
+- [x] 491 Ranking v5 (batch verdicts + named triggers only)
+- [x] 492 Negative ledger v5 final (unique vs gross, per-lane, never summed)
+- [x] 493 Hint cross-check v5 (breakdown state included, theme = LR 1)
+- [x] 494 Generator/construction verdict v5 (Δ table vs K 6.4 / P 5.5 / N 88.1)
+- [x] 495 Grey/fragment verdict v5 (demoted state + tier states, triggers only)
+- [x] 496 MITM readiness final gate v5 (Run A/B/C + solver-build status one line each)
+- [x] 497 Gap v5 (unknowns from verdict states; author/Run-A-only gaps labelled)
+- [x] 498 Decision pack v5 (Decisions A/B gate states first paragraph)
+- [x] 499 Reproducibility v5 (CI ids/verdicts batches 41-49, counts traceable, skipped gated batches listed)
+- [x] 500 Round 6 roster design (seats 501-600) from ranked gaps, flip path per batch named honestly
