@@ -1,6 +1,6 @@
 # Batch 39 — Author-ask + decision pack refresh (seats 381–390)
 
-**Status: 10/10 seats ran. Cumulative 390 agents. Candidates checked 0, hits 0, NOT SOLVED. CI pending. NO author contact made or authorised.**
+**Status: 10/10 seats ran. Cumulative 390 agents. Candidates checked 0, hits 0, NOT SOLVED. CI 48934563641 GREEN. NO author contact made or authorised.**
 
 Verdict: **DECISION-PACK-READY**. Gate A author ask = GATE-A-UNAPPROVED. Gate B MITM = GATE-B-NO-GO (NOT STARTED, solver UNBUILT, priceable only). Weights K 6.4/P 5.5/N 88.1 verbatim.
 
