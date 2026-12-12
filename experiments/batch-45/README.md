@@ -5,7 +5,8 @@ NOT SOLVED. Verdict (seat 450 template):
 **PRICEABLE-WITH-UNSET-CELLS** — priceable only, authorises no
 run. Weights K 6.4 / P 5.5 / N 88.1 verbatim, no movement.
 Gross oracle-lane workload unchanged 660,133, no unique total.
-CI: pending (filled in verdict commit).
+CI: 48935921385 GREEN (permanent gates + seat-448 tier
+script PASS). Temporary 448 step removed in verdict commit.
 
 ## Tier states, one line each (seat 450 fill)
 

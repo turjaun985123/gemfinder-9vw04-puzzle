@@ -80,7 +80,7 @@
 - [x] 449 Deferred-row reopening-trigger audit: triggers vs non-triggers per seat-369 format
 - [x] 450 Batch45 synthesis: tier states one line each, priceable only, authorises no run
 
-## Batch 46 — Solver-build commission (DECISION-GATED Gate B1; flip-enabling, itself checks 0 real candidates)
+## Batch 46 — Solver-build commission (DECISION-GATED Gate B1) — GATE-CLOSED-SKIP 2026-12-12: no owner build approval on record; seats 451-460 not counted, may run late if Gate B1 opens
 - [ ] 451 Commission spec freeze: Option 2 scope A+R1 (seat-388), gates G8/G9/G11 closure criteria
 - [ ] 452 Solver implementation seat 1: MITM core per frozen spec, synthetic inputs only
 - [ ] 453 Solver implementation seat 2: checksum/tail gate + negation tiling per seats 312-313
@@ -92,7 +92,7 @@
 - [ ] 459 Build audit: no key material, no real candidates checked, counts-only artefacts
 - [ ] 460 Batch46 synthesis: SOLVER-BUILT / BUILD-BLOCKED verdict + exact Gate B2 session spec
 
-## Batch 47 — MITM Run A+R1 execution support (DECISION-GATED Gate B2; DIRECT flip path if run)
+## Batch 47 — MITM Run A+R1 execution support (DECISION-GATED Gate B2) — GATE-CLOSED-SKIP 2026-12-12: no solver/benchmark/session approval; seats 461-470 not counted, may run late if Gate B2 opens
 - [ ] 461 Pre-session gate re-assertion: solver built, benchmark passed, owner session approval on record
 - [ ] 462 Session pack finalisation: A+R1 counts, sequencing, checkpoint cadence, stop rules
 - [ ] 463 Run A session support: counts-only progress ledger, no fragment/scalar in repo
@@ -104,7 +104,7 @@
 - [ ] 469 Run B/C remainder pricing update post-session (R1b/R3/R4 states refreshed)
 - [ ] 470 Batch47 synthesis: HIT / NULL-AS-SEARCHED / SESSION-INCOMPLETE verdict, counts first
 
-## Batch 48 — Mirror residual + skip-N (TRIGGER-GATED; launches only on a sourced parameter, else GATE-CLOSED-SKIP)
+## Batch 48 — Mirror residual + skip-N (TRIGGER-GATED) — GATE-CLOSED-SKIP 2026-12-12: no sourced mirror/skip parameter (seat 449 audit); seats 471-480 not counted, may run late if trigger fires
 - [ ] 471 Trigger audit: sourced mirror/skip parameter from breakdown, author answer, or provenance — or batch does not launch
 - [ ] 472 Mirror formal classes from the sourced parameter only (seat-345); dihedral census not re-run
 - [ ] 473 Mirror controls: shuffled/wrong-parameter classes return null, multiplicity priced
@@ -116,7 +116,7 @@
 - [ ] 479 Trigger provenance record: parameter source quoted, LR capped per seat-386 discipline
 - [ ] 480 Batch48 synthesis: TRIGGER-FIRED verdict state or GATE-CLOSED-SKIP record
 
-## Batch 49 — Author-ask execution support (DECISION-GATED Gate A; flip only via parameter-bearing answer)
+## Batch 49 — Author-ask execution support (DECISION-GATED Gate A) — GATE-CLOSED-SKIP 2026-12-12: no owner approval lines A1-A5 on record; seats 481-490 not counted, may run late if Gate A opens
 - [ ] 481 Pre-send gate re-assertion: owner approval lines A1-A5 on record (seat-387), bundle-of-3 wording frozen
 - [ ] 482 Send-support seat: exact approved text/channel only; no seat improvises wording or channel
 - [ ] 483 Response capture + archive protocol: verbatim record, dedupe, prize re-verify
