@@ -47,16 +47,16 @@
 - [x] 330 Batch33 synthesis: one surface verdict state (agent-270 §3 vocabulary)
 
 ## Batch 34 — Artefact provenance / tool fingerprint
-- [ ] 331 Grid font identification vs candidate tool defaults (null stated first)
-- [ ] 332 JPEG quantisation/encoder fingerprint of puzzle.jpg
-- [ ] 333 Exact palette values vs tool-default palettes (M/G/N/O + pink/white)
-- [ ] 334 Pair-unit layout geometry vs seat-235 machine: crop/continuation evidence
-- [ ] 335 Hint-media provenance: GIF/MP4/JPG metadata + encoder fingerprints
-- [ ] 336 Post-text typography + token placement provenance
-- [ ] 337 Letter-cycle two-block provenance: source-order tool/text fingerprint (239 follow-up)
-- [ ] 338 Colour-assignment provenance: why M/G/N/O, tool-palette vs author choice
-- [ ] 339 Tool-class prior synthesis: named tool / narrowed class / provenance null, LR priced
-- [ ] 340 Batch34 synthesis: seat-240 trigger (i) verdict + construction-prior update table
+- [x] 331 Grid font identification vs candidate tool defaults (null stated first)
+- [x] 332 JPEG quantisation/encoder fingerprint of puzzle.jpg
+- [x] 333 Exact palette values vs tool-default palettes (M/G/N/O + pink/white)
+- [x] 334 Pair-unit layout geometry vs seat-235 machine: crop/continuation evidence
+- [x] 335 Hint-media provenance: GIF/MP4/JPG metadata + encoder fingerprints
+- [x] 336 Post-text typography + token placement provenance
+- [x] 337 Letter-cycle two-block provenance: source-order tool/text fingerprint (239 follow-up)
+- [x] 338 Colour-assignment provenance: why M/G/N/O, tool-palette vs author choice
+- [x] 339 Tool-class prior synthesis: named tool / narrowed class / provenance null, LR priced
+- [x] 340 Batch34 synthesis: seat-240 trigger (i) verdict + construction-prior update table
 
 ## Batch 35 — Hint-contradiction formalisation (design-default, controls mandatory)
 - [ ] 341 36-char mask arithmetic formal classes (mask vs 51/52-char WIF)
