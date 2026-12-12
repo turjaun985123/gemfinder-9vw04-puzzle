@@ -226,13 +226,13 @@ def gen(rng, model):
     if model == "forward":
         return fill(rng, {})
     pos = payload_positions(rng, model)
-    while True:
-        vals = [rng.randrange(10) for _ in pos]
-        fixed = dict(zip(pos, vals))
-        ok = all(fixed[p] != fixed[p + lag]
-                 for p in pos for lag in (1, 2, 3) if p + lag in fixed)
-        if ok:
-            return fill(rng, fixed)
+    # Sequential conditioning (coordinator fix: whole-vector rejection
+    # acceptance ~0.9^147 for contig52 hung CI 48928215617, cancelled).
+    fixed = {}
+    for p in pos:
+        banned = {fixed[p - lag] for lag in (1, 2, 3) if p - lag in fixed}
+        fixed[p] = rng.choice([v for v in range(10) if v not in banned])
+    return fill(rng, fixed)
 
 
 def auc(pos_vals, neg_vals):
