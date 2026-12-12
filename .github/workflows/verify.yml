@@ -64,5 +64,3 @@ jobs:
         run: python tools/ci/check_378_inventory.py
       - name: MITM protocol synthetic proof (seat 317, exit table seat 435)
         run: python tools/ci/check_317_mitm.py
-      - name: Batch 44 counts reconciliation (seat 438, temporary)
-        run: python tools/ci/check_438_counts.py

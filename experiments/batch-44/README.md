@@ -5,7 +5,12 @@ NOT SOLVED. Verdict: **MAINTENANCE-CARRIED** (seat 440 template:
 all seats seat-complete, open items named below, none dropped).
 Weights K 6.4 / P 5.5 / N 88.1 verbatim, no movement (LEDGER,
 no flip path). Gross oracle-lane workload unchanged 660,133,
-no unique total exists. CI: pending (filled in verdict commit).
+no unique total exists. CI: 48935520090 GREEN (all steps:
+unit, relation behavioural + static, census assets 6 /
+sources 55 / experiments 484, inventory PASS, seat-317
+proof, seat-438 reconciliation gross_seats_1_430=660133,
+D1 state=corrected). Temporary 438 step removed in verdict
+commit; permanent gates stay.
 
 ## Ledger (seat-complete vs item-closed, per seat 440)
 
@@ -31,8 +36,8 @@ no unique total exists. CI: pending (filled in verdict commit).
   census gate (floors assets 6 / sources 55 / experiments 474,
   anchored hit-marker scan, filenames only). Negative controls
   A/B/C not run; gate items stay OPEN per seat 434 §4.
-- 435 Exit codes: seat-complete, item amended-unverified until
-  CI green on this commit. Ruling 210 table + 209's 5 applied:
+- 435 Exit codes: seat-complete, item CLOSED (CI 48935520090
+  GREEN on the amendment commit, seat-317 proof step green). Ruling 210 table + 209's 5 applied:
   209 banner + numerals corrected, 210 banner, 320 G8 now
   0/2/3/4/5 + §5 amendment, check_317_mitm.py EXIT refused 3 /
   paused 4, wired permanently in CI. G8 henceforth reads
@@ -52,9 +57,9 @@ no unique total exists. CI: pending (filled in verdict commit).
   D1 regex in check_438_counts.py to accept the corrected
   headline); D2-D8, D10 carried; D9 root README stale fixed
   this commit (440 agents). Script wired temporarily, removed
-  in verdict commit; figures CI-pending until green.
-- 439 Artefact inventory: seat-complete, item CLOSED pending
-  CI. Violations 0; fixtures file classified public chain data
+  in verdict commit; figures CI-verified 48935520090.
+- 439 Artefact inventory: seat-complete, item CLOSED
+  (inventory_gate PASS in CI 48935520090). Violations 0; fixtures file classified public chain data
   (txid match 2/2); seat-378 findings both closed. Coordinator
   wired check_378_inventory.py as permanent CI gate this commit.
 - 440 Synthesis template: seat-complete, closes no item.
