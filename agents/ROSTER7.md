@@ -69,18 +69,18 @@
 - [ ] 610 Batch61 synthesis: INTAKE-LANDED / GATE-CLOSED-SKIP verdict, HINTS.md update draft or watch record, weights Δ table or verbatim
 
 ## Batch 62 — T1/T2/T3 pre-registration pack + T2 step-0 paper-kill (LEDGER/design; no flip path, no lookup run)
-- [ ] 611 Adoption pack assembly: seat-536 T1/T2/T3 as unadopted candidates, provisional insertion (T2/T3 with S2, T1 below S4) stated, adoption named as coordinator/owner decision
-- [ ] 612 T2 step-0 ordering declared before any leg runs: sequence class from in-tree fixtures first, counts only, paper-kill/promotion rule frozen
-- [ ] 613 T2 step-0 executed on in-tree fixtures only (no archive query, no oracle): RBF-signalling counts, prior revised or T2 killed on paper per frozen rule
-- [ ] 614 T2 archive leg pre-registration draft: frozen archive list (<=3), queries keyed only on the two known spends (<=6), positive/negative controls, sealed-signature rule
-- [ ] 615 T1 pre-registration draft: frozen derivations x archives (<=3 x <=2, <=6 lookups), test-vector + present/absent fixture controls, no graph expansion from a hit
-- [ ] 616 T3 pre-registration draft: exact query strings/indices, result cap <=200, dedupe vs seats 323-327/422-427, CI verification controls, message text not reproduced
-- [ ] 617 Shared stop/sealed-hit rules: extra signature or identity hit is archived/sealed, use needs its own pre-registration; null with controls passing kills the row as stated
-- [ ] 618 Dead-family screen re-asserted vs seat-536 §2 renames; no candidate is a re-spend of S2/S4/S5 or a dead lane
-- [ ] 619 Owner/coordinator one-line adoption options per row (adopt/decline/defer wording); draft only, authorises no lookup
-- [ ] 620 Batch62 synthesis: pack ready or T2 paper-killed, per-row state one line each, Batch 63 gate named
+- [x] 611 Adoption pack assembly: seat-536 T1/T2/T3 as unadopted candidates, provisional insertion (T2/T3 with S2, T1 below S4) stated, adoption named as coordinator/owner decision
+- [x] 612 T2 step-0 ordering declared before any leg runs: sequence class from in-tree fixtures first, counts only, paper-kill/promotion rule frozen
+- [x] 613 T2 step-0 executed on in-tree fixtures only (no archive query, no oracle): RBF-signalling counts, prior revised or T2 killed on paper per frozen rule
+- [x] 614 T2 archive leg pre-registration draft: frozen archive list (<=3), queries keyed only on the two known spends (<=6), positive/negative controls, sealed-signature rule
+- [x] 615 T1 pre-registration draft: frozen derivations x archives (<=3 x <=2, <=6 lookups), test-vector + present/absent fixture controls, no graph expansion from a hit
+- [x] 616 T3 pre-registration draft: exact query strings/indices, result cap <=200, dedupe vs seats 323-327/422-427, CI verification controls, message text not reproduced
+- [x] 617 Shared stop/sealed-hit rules: extra signature or identity hit is archived/sealed, use needs its own pre-registration; null with controls passing kills the row as stated
+- [x] 618 Dead-family screen re-asserted vs seat-536 §2 renames; no candidate is a re-spend of S2/S4/S5 or a dead lane
+- [x] 619 Owner/coordinator one-line adoption options per row (adopt/decline/defer wording); draft only, authorises no lookup
+- [x] 620 Batch62 synthesis: pack ready or T2 paper-killed, per-row state one line each, Batch 63 gate named
 
-## Batch 63 — T1/T2/T3 bounded execution (DECISION-GATED) — launches only on an adoption line naming the row(s); unadopted rows are not run
+## Batch 63 — T1/T2/T3 bounded execution (DECISION-GATED) — GATE-CLOSED-SKIP at batch-62 close: no adoption line naming T1/T3 (T2 paper-killed seat 613); seats 621-630 uncounted, late-run eligible for T1/T3 only
 - [ ] 621 Pre-session gate re-assertion: adoption line on record naming row(s), frozen lists/caps/controls from Batch 62 unchanged, T2 not paper-killed if T2 named
 - [ ] 622 Control proof first: derivation vectors / known-replaced fixture / planted signed-message fixture pass in CI, or leg is UNRUN not null
 - [ ] 623 T2 archive queries at frozen cap (counts only: versions per spend, distinct-signature count); archive silence without positive control = UNRUN
