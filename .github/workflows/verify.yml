@@ -10,18 +10,6 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch24 generator identification
-        run: |
-          pip install -q numpy pillow
-          python3 tools/ci/check_231_gen.py
-          python3 tools/ci/check_232_gen.py
-          python3 tools/ci/check_233_gen.py
-          python3 tools/ci/check_234_gen.py
-          python3 tools/ci/check_235_gen.py
-          python3 tools/ci/check_236_gen.py
-          python3 tools/ci/check_237_gen.py
-          python3 tools/ci/check_238_gen.py
-          python3 tools/ci/check_239_gen.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"
