@@ -482,7 +482,7 @@ def main():
     rotated = CYCLE[CYCLE.index("A"):] + CYCLE[:CYCLE.index("A")]
     assert rotated[:14] == "ACDEFGISTUVWYZ", "alpha block"
     assert rotated[14:] == "ROBMJKHLXQNP", "scrambled block"
-    assert BLUE <= ALPHA and len(SPECIAL) == 4
+    assert BLUE <= set(ALPHA) and len(SPECIAL) == 4
 
     # Exact null combinatorics (counts, no floats).
     partitions = math.comb(26, 2) * 24 * 23
