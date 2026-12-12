@@ -117,18 +117,18 @@
 - [x] 650 Batch65 synthesis: tier states one line each, PRICEABLE or PRICEABLE-WITH-UNSET-CELLS, authorises no run
 
 ## Batch 66 — S-row pre-registration refresh S2/S5/S4 (LEDGER/design; no flip path, none run)
-- [ ] 651 Census state re-asserted: agent-428 ranking S2 > S5 > S4 > S6 > S3 (gated) > S7 > S8, no S-row executed since, T-row outcomes from Batch 63 folded in or absent named
-- [ ] 652 S2 pre-registration refresh: frozen sibling list/caps/controls as censused, dedupe vs T1/T3 artefact classes, no cluster hop beyond cap
-- [ ] 653 S5 pre-registration refresh: field-inventory scope/caps/controls, absorption channels without stated prior excluded (seat-536 §2)
-- [ ] 654 S4 pre-registration refresh: leak-corpus scope/caps/stop rules, dedupe gate stated up front, key-shaped material never sought beyond census terms
-- [ ] 655 S3 threshold state: signature count on record after T2/T3, gated until count threshold met, no bias estimate from two signatures
-- [ ] 656 S6/S7/S8 states carried: revisit triggers named or none, no trigger invented to promote a row
-- [ ] 657 Shared controls/sealed-hit/stop rules across S-rows, consistent with Batch 62 pack; null kills row as stated
-- [ ] 658 Dead-family screen: no refreshed row re-spends grey/generator/zoo/algebra/simulations or a seat-536 §2 rename
-- [ ] 659 Owner/coordinator one-line adoption options per row (adopt/decline/defer); draft only, authorises no run
-- [ ] 660 Batch66 synthesis: per-row adoptable/not-adoptable one line each, Batch 67 gate named, ranking Δ or verbatim
+- [x] 651 Census state re-asserted: agent-428 ranking S2 > S5 > S4 > S6 > S3 (gated) > S7 > S8, no S-row executed since, T-row outcomes from Batch 63 folded in or absent named
+- [x] 652 S2 pre-registration refresh: frozen sibling list/caps/controls as censused, dedupe vs T1/T3 artefact classes, no cluster hop beyond cap
+- [x] 653 S5 pre-registration refresh: field-inventory scope/caps/controls, absorption channels without stated prior excluded (seat-536 §2)
+- [x] 654 S4 pre-registration refresh: leak-corpus scope/caps/stop rules, dedupe gate stated up front, key-shaped material never sought beyond census terms
+- [x] 655 S3 threshold state: signature count on record after T2/T3, gated until count threshold met, no bias estimate from two signatures
+- [x] 656 S6/S7/S8 states carried: revisit triggers named or none, no trigger invented to promote a row
+- [x] 657 Shared controls/sealed-hit/stop rules across S-rows, consistent with Batch 62 pack; null kills row as stated
+- [x] 658 Dead-family screen: no refreshed row re-spends grey/generator/zoo/algebra/simulations or a seat-536 §2 rename
+- [x] 659 Owner/coordinator one-line adoption options per row (adopt/decline/defer); draft only, authorises no run
+- [x] 660 Batch66 synthesis: per-row adoptable/not-adoptable one line each, Batch 67 gate named, ranking Δ or verbatim
 
-## Batch 67 — S-row bounded execution (DECISION-GATED) — launches only on an adoption line naming the row(s); unadopted rows are not run
+## Batch 67 — S-row bounded execution (DECISION-GATED) — GATE-CLOSED-SKIP at batch-66 close: no adoption line naming any S-row; seats 661-670 uncounted, late-run eligible
 - [ ] 661 Pre-session gate re-assertion: adoption line on record naming row(s), frozen scope/caps/controls from Batch 66 unchanged
 - [ ] 662 Control proof first per named row in CI (planted/known fixtures pass), or leg is UNRUN not null
 - [ ] 663 Named-row execution part 1 at frozen cap, counts only, no cap extension mid-batch
