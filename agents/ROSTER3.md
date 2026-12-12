@@ -27,16 +27,16 @@
 - [x] 220 Batch22 synthesis: ranked fragment list for MITM (counts only)
 
 ## Batch 23 — Grey residual 9 cells (seat 195)
-- [ ] 221 Residual cell 1 (per agent-195 ranking)
-- [ ] 222 Residual cell 2
-- [ ] 223 Residual cell 3
-- [ ] 224 Residual cell 4
-- [ ] 225 Residual cell 5
-- [ ] 226 Residual cell 6
-- [ ] 227 Residual cell 7
-- [ ] 228 Residual cell 8
-- [ ] 229 Residual cell 9
-- [ ] 230 Batch23 synthesis: grey residual verdict with controls
+- [x] 221 Residual cell 1 (per agent-195 ranking)
+- [x] 222 Residual cell 2
+- [x] 223 Residual cell 3
+- [x] 224 Residual cell 4
+- [x] 225 Residual cell 5
+- [x] 226 Residual cell 6
+- [x] 227 Residual cell 7
+- [x] 228 Residual cell 8
+- [x] 229 Residual cell 9
+- [x] 230 Batch23 synthesis: grey residual verdict with controls
 
 ## Batch 24 — Digit generator identification round 2
 - [ ] 231 RNG family: Python random / Mersenne fingerprints
