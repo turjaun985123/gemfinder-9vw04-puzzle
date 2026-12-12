@@ -33,16 +33,16 @@
 - [x] 410 Batch41 synthesis: INTAKE-LANDED / INTAKE-NOT-LANDED verdict + HINTS.md update draft or watch record
 
 ## Batch 42 — S1 fixtures + nonce closure (LEDGER; narrow flip only via a relation hit, none expected)
-- [ ] 411 Fixture spec freeze: data/tx_spend_fixtures.json schema, fields, provenance requirements (fetch outside CI)
-- [ ] 412 Fixture acquisition record: public chain data only, source + retrieval date, no key material
-- [ ] 413 Fixture integrity verification: txids/amounts/scripts cross-checked, counts only
-- [ ] 414 S1 relation checks on full (r,s,z): same-k / k2=-k1 re-asserted on real fixtures (seat-371 follow-up)
-- [ ] 415 Residual nonce relations beyond 414: pre-registered list only, controls mandatory, counts only
-- [ ] 416 Negative controls for 414-415: shuffled/unrelated spends return null
-- [ ] 417 Fixture CI wiring: FIXTURES_MISSING path retired or still-open named, counts-only artefacts
-- [ ] 418 Oracle relation-blindness follow-up (seat-376): S1 checkers added to permanent gate or waived with reason
-- [ ] 419 S1 ledger entry: closed relations vs still-open, no weight movement claimed
-- [ ] 420 Batch42 synthesis: S1-CLOSED / S1-STILL-OPEN verdict, fixture provenance one line
+- [x] 411 Fixture spec freeze: data/tx_spend_fixtures.json schema, fields, provenance requirements (fetch outside CI)
+- [x] 412 Fixture acquisition record: public chain data only, source + retrieval date, no key material
+- [x] 413 Fixture integrity verification: txids/amounts/scripts cross-checked, counts only
+- [x] 414 S1 relation checks on full (r,s,z): same-k / k2=-k1 re-asserted on real fixtures (seat-371 follow-up)
+- [x] 415 Residual nonce relations beyond 414: pre-registered list only, controls mandatory, counts only
+- [x] 416 Negative controls for 414-415: shuffled/unrelated spends return null
+- [x] 417 Fixture CI wiring: FIXTURES_MISSING path retired or still-open named, counts-only artefacts
+- [x] 418 Oracle relation-blindness follow-up (seat-376): S1 checkers added to permanent gate or waived with reason
+- [x] 419 S1 ledger entry: closed relations vs still-open, no weight movement claimed
+- [x] 420 Batch42 synthesis: S1-CLOSED / S1-STILL-OPEN verdict, fixture provenance one line
 
 ## Batch 43 — Public-surface + prize watch repeat (TRIGGER-WATCH; no flip path without new material)
 - [ ] 421 Prize wallet on-chain re-verify (counts/amounts only; moved = stop-and-report)
