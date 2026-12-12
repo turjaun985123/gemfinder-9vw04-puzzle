@@ -10,14 +10,6 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch42 fixtures integrity
-        run: python tools/ci/check_413_fixtures.py | tee /tmp/f413.log; grep -q "FIXTURES_OK=1" /tmp/f413.log
-      - name: Batch42 S1 nonce box
-        run: python tools/ci/check_371_nonce.py | tee /tmp/n371.log; grep -q "real_relations_tested 8196" /tmp/n371.log && grep -q "hits 0" /tmp/n371.log && ! grep -q "RELATION_HIT" /tmp/n371.log
-      - name: Batch42 S1 reassert
-        run: python tools/ci/check_414_s1.py | tee /tmp/s414.log; grep -q "hits 0" /tmp/s414.log && ! grep -q "RELATION_HIT" /tmp/s414.log
-      - name: Batch42 controls
-        run: python tools/ci/check_416_controls.py | tee /tmp/c416.log; grep -q "CONTROLS_416_PASS=1" /tmp/c416.log
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

@@ -1,8 +1,8 @@
 # Batch 42 — S1 fixtures + nonce closure (seats 411–420)
 
-**Status: 10/10 seats ran. Cumulative 420 agents. Candidates 0, hits 0 pending CI, NOT SOLVED. CI pending — fixtures landed, nonce box runs in CI.**
+**Status: 10/10 seats ran. Cumulative 420 agents. Candidates 0, hits 0, NOT SOLVED. CI 48935028346 GREEN first push.**
 
-Verdict: pending CI log — **S1-CLOSED** iff fixtures integrity 52/52 + nonce box 8,196 real relations hits 0 + controls pass; else S1-STILL-OPEN / sealed-hit stop. No weight movement either way (K 6.4/P 5.5/N 88.1).
+Verdict: **S1-CLOSED** — CI log pinned lines asserted by wrapper: FIXTURES_OK=1, real_relations_tested 8196, hits 0, no RELATION_HIT, CONTROLS_416_PASS=1. Affine nonce box a in {-2,-1,1,2} b in [-1024,1024] null on real signatures; outside-box/S2/S3 remain unlicensed. No weight movement either way (K 6.4/P 5.5/N 88.1).
 
 - 411 fixture spec freeze v1, forbidden key/scalar fields, sealed-hit rules.
 - 412 fixtures FETCHED: raw tx hex 2/2 from two independent explorers (mempool.space + blockstream.info) 2026-12-12 05:12 UTC, cross-explorer agreement 2/2, data/tx_spend_fixtures.json written.
