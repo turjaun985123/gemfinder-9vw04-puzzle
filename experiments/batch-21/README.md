@@ -10,4 +10,4 @@ Actual 10/10 ran (cumulative 210 programme seats: prior 200 + batch21 10). Hits 
 - 208 negative control deterministic nulls + FP taxonomy
 - 209 checkpoint/resume + sealed hit protocol
 - 210 readiness: design READY, real run NO-GO until CI gates; owner-PC command spec frozen
-CI: pending coordinator push.
+CI: first run 48925855755 RED (seat204 assert L=44 M<1), fix commit, run 48925898510 GREEN. Synthetic checks: 201:10657, 202:3, 203:16409, 204:1318, 205:14279, 206:15670, 207:0 oracle, 208:11895; real candidates 0, hits 0. Steps removed from push workflow after green (scripts remain).
