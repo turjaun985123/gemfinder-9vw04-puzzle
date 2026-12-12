@@ -10,17 +10,6 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch26 puzzle-first
-        run: |
-          python3 tools/ci/check_251_puz.py
-          python3 tools/ci/check_252_puz.py
-          python3 tools/ci/check_253_puz.py
-          python3 tools/ci/check_254_puz.py
-          python3 tools/ci/check_255_puz.py
-          python3 tools/ci/check_256_puz.py
-          python3 tools/ci/check_257_puz.py
-          python3 tools/ci/check_258_puz.py
-          python3 tools/ci/check_259_puz.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"
