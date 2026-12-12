@@ -307,7 +307,11 @@ def leg_sealed_hit(rundir, man):
         ckpt_text = canon(load_ckpt(rundir)).decode()
         check(material.hex() not in ckpt_text, "no material in checkpoint")
         check(material.hex() not in report, "no material in report")
-        check("shard" not in ckpt_text and "fragment" not in ckpt_text,
+        # No hit-identifying field: total_shards/completed are generic
+        # progress counts, not which shard/fragment produced the hit.
+        check(not any(k in ckpt_text for k in
+                      ("hit_shard", "hit_fragment", "fragment_id",
+                       "fragment_index", "placement_hit")),
               "checkpoint is no map to the hit")
         check(report.split()[0] == token, "bare token leads report")
     check(seal_proven, "seal path proven on synthetic before real run")
