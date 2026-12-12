@@ -69,16 +69,16 @@
 - [x] 440 Batch44 synthesis: maintenance ledger closed/open per item, no weight movement
 
 ## Batch 45 — Deferred tiers + hash/tail pricing closure (LEDGER; priceable only, no run authorised)
-- [ ] 441 R3 deferred ledger refresh: 465 frozen-deferred / 261 tiled-deferred carried, deferred ≠ closed
-- [ ] 442 R4 qualifiers refresh: 143 D4-flagged lower bound, multiplicity route 0, empty-as-result discipline
-- [ ] 443 R1/R1b price refresh on measured F_unique (R1 L37-40, R1b novel L36=311), Run A counts unchanged
-- [ ] 444 Hash lane H1 per-cell counts recovery from CI log or carried unpublished, no estimates (seat-367)
-- [ ] 445 Hash lane H2 design + pricing only: cells, caps, controls pre-registered; execution decision-gated, not run
-- [ ] 446 Tail gate p=10 admissible / p=11 declared-decision pricing refresh (seat-368); p≥12 dead, not re-spent
-- [ ] 447 Run C (R3/R4) decision pricing refresh: session cost vs closure value, owner decision brief
-- [ ] 448 Tier-table gross-vs-unique re-assertion, truncated=0 everywhere or cells named UNSET
-- [ ] 449 Deferred-row reopening-trigger audit: triggers vs non-triggers per seat-369 format
-- [ ] 450 Batch45 synthesis: tier states one line each, priceable only, authorises no run
+- [x] 441 R3 deferred ledger refresh: 465 frozen-deferred / 261 tiled-deferred carried, deferred ≠ closed
+- [x] 442 R4 qualifiers refresh: 143 D4-flagged lower bound, multiplicity route 0, empty-as-result discipline
+- [x] 443 R1/R1b price refresh on measured F_unique (R1 L37-40, R1b novel L36=311), Run A counts unchanged
+- [x] 444 Hash lane H1 per-cell counts recovery from CI log or carried unpublished, no estimates (seat-367)
+- [x] 445 Hash lane H2 design + pricing only: cells, caps, controls pre-registered; execution decision-gated, not run
+- [x] 446 Tail gate p=10 admissible / p=11 declared-decision pricing refresh (seat-368); p≥12 dead, not re-spent
+- [x] 447 Run C (R3/R4) decision pricing refresh: session cost vs closure value, owner decision brief
+- [x] 448 Tier-table gross-vs-unique re-assertion, truncated=0 everywhere or cells named UNSET
+- [x] 449 Deferred-row reopening-trigger audit: triggers vs non-triggers per seat-369 format
+- [x] 450 Batch45 synthesis: tier states one line each, priceable only, authorises no run
 
 ## Batch 46 — Solver-build commission (DECISION-GATED Gate B1; flip-enabling, itself checks 0 real candidates)
 - [ ] 451 Commission spec freeze: Option 2 scope A+R1 (seat-388), gates G8/G9/G11 closure criteria
