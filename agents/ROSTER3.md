@@ -87,16 +87,16 @@
 - [x] 270 Batch27 synthesis: surface verdict
 
 ## Batch 28 — Encoding zoo round 2
-- [ ] 271 Base conversions of digit stream (capped, controls)
-- [ ] 272 Pair->byte encodings (capped, controls)
-- [ ] 273 Colour-as-data retest with controls
-- [ ] 274 Stego round 2: image LSB/palette/metadata
-- [ ] 275 Grid as QR/barcode-like matrix readings
-- [ ] 276 Phonetic/word encodings of pairs
-- [ ] 277 Coordinate encodings (row,col) streams
-- [ ] 278 Musical/keyboard encodings (author-plausible?)
-- [ ] 279 Encoding likelihood ranking (author-plausibility prior)
-- [ ] 280 Batch28 synthesis: encoding verdict
+- [x] 271 Base conversions of digit stream (capped, controls)
+- [x] 272 Pair->byte encodings (capped, controls)
+- [x] 273 Colour-as-data retest with controls
+- [x] 274 Stego round 2: image LSB/palette/metadata
+- [x] 275 Grid as QR/barcode-like matrix readings
+- [x] 276 Phonetic/word encodings of pairs
+- [x] 277 Coordinate encodings (row,col) streams
+- [x] 278 Musical/keyboard encodings (author-plausible?)
+- [x] 279 Encoding likelihood ranking (author-plausibility prior)
+- [x] 280 Batch28 synthesis: encoding verdict
 
 ## Batch 29 — Algebraic lanes
 - [ ] 281 Pubkey relation hunt round 2
