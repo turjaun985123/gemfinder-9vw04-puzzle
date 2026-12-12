@@ -105,16 +105,16 @@
 # performed or claimed by a seat. Synthesis batch is last.
 
 ## Batch 81 — Boundary-detector execution + monitored-silence ledger (MILESTONE/PARENT-GATED TRIGGER-WATCH; no flip path unless delta != 0, then pre-emption)
-- [ ] 801 Launch audit: a Batch 74 milestone reached (~2026-12-16 breakdown-search floor, ~2026-12-22 narrow / ~2026-12-27 loose silence points) OR a parent leg landed (prize two-source return, X replies, mirror PNG, promise screenshot, row12) — else GATE-CLOSED-SKIP, protocol stands, silence stays unmonitored and is recorded as such
-- [ ] 802 Prize detector outcome recorded per seat 732: fresh two-source UNMOVED discharges the seat-686 recheck, MOVED = stop-and-report first, disagreement = SUSPECTED; parent fetch flagged, never claimed by a seat; counts/amounts only
-- [ ] 803 Breakdown/index search seat (≤1 this boundary, milestone-capped ≤3 in December, frozen query set per seat 733) or UNRUN named with subreason; silence = "no detector fired" under named narrow/loose reading
-- [ ] 804 Parent-leg outcomes recorded per seat 734 codes (LANDED/NOT-RUN/WAIVED etc.): capture before classification, verbatim provenance, delta routed per seat 735
-- [ ] 805 Video-429 / Reddit-native detector state: UNRUN with subreason unless instrument/trigger condition changed; index-blind null-by-construction flagged, never null
-- [ ] 806 Escalation audit per seat-586 §3 / seat 735: any delta != 0 queues trigger-audit or stop-and-report, routes to late-run 61/48/58, opens no gate directly
-- [ ] 807 Monitored-silence ledger rows appended per seat 736 (append-only, scope/time/capability per completed run; 9 anti-upgrade rules applied)
-- [ ] 808 Cap accounting per seat 737: detector-execution seats this round ≤4, ≤1/boundary, ≤2/detector, no banking; cap never blocks a firing
-- [ ] 809 Failure-mode audit per seat 738: FIRED / RUN-NULL / UNRUN only, UNRUN delta blank never 0, valid-null five conditions checked
-- [ ] 810 Batch81 synthesis: detector state one line each, SURFACE-INCONCLUSIVE stands, SURFACE-NULL still forbidden, or GATE-CLOSED-SKIP record
+- [x] 801 Launch audit: a Batch 74 milestone reached (~2026-12-16 breakdown-search floor, ~2026-12-22 narrow / ~2026-12-27 loose silence points) OR a parent leg landed (prize two-source return, X replies, mirror PNG, promise screenshot, row12) — else GATE-CLOSED-SKIP, protocol stands, silence stays unmonitored and is recorded as such
+- [x] 802 Prize detector outcome recorded per seat 732: fresh two-source UNMOVED discharges the seat-686 recheck, MOVED = stop-and-report first, disagreement = SUSPECTED; parent fetch flagged, never claimed by a seat; counts/amounts only
+- [x] 803 Breakdown/index search seat (≤1 this boundary, milestone-capped ≤3 in December, frozen query set per seat 733) or UNRUN named with subreason; silence = "no detector fired" under named narrow/loose reading
+- [x] 804 Parent-leg outcomes recorded per seat 734 codes (LANDED/NOT-RUN/WAIVED etc.): capture before classification, verbatim provenance, delta routed per seat 735
+- [x] 805 Video-429 / Reddit-native detector state: UNRUN with subreason unless instrument/trigger condition changed; index-blind null-by-construction flagged, never null
+- [x] 806 Escalation audit per seat-586 §3 / seat 735: any delta != 0 queues trigger-audit or stop-and-report, routes to late-run 61/48/58, opens no gate directly
+- [x] 807 Monitored-silence ledger rows appended per seat 736 (append-only, scope/time/capability per completed run; 9 anti-upgrade rules applied)
+- [x] 808 Cap accounting per seat 737: detector-execution seats this round ≤4, ≤1/boundary, ≤2/detector, no banking; cap never blocks a firing
+- [x] 809 Failure-mode audit per seat 738: FIRED / RUN-NULL / UNRUN only, UNRUN delta blank never 0, valid-null five conditions checked
+- [x] 810 Batch81 synthesis: detector state one line each, SURFACE-INCONCLUSIVE stands, SURFACE-NULL still forbidden, or GATE-CLOSED-SKIP record
 
 ## Batch 82 — Residual controls execution (COORDINATOR/RULING-GATED; readiness flip only, no puzzle flip)
 - [ ] 811 Launch audit: late-run 76 already ran with a residual (C-only leaving A/B open, or A/B partial) OR a B-route/A-decoupling ruling landed after 76 skipped — else GATE-CLOSED-SKIP (first execution belongs to late-run 76, not here)
@@ -223,3 +223,7 @@
 - [ ] 898 Decision pack v9 (gate states first paragraph, Batch 89 table or Batch 68 table carried)
 - [ ] 899 Reproducibility v9 (CI ids/verdicts batches 81-89, counts traceable, skipped gated batches listed)
 - [ ] 900 Round 10 roster design (seats 901-1000) from ranked gaps, flip path per batch named honestly
+
+# Batch 81 RAN 2026-12-12 (parent legs landed, delta 0, 650 cumulative, hits 0).
+# Batches 82-88 GATE-CLOSED-SKIP 2026-12-12 (seats 811-880 uncounted, late-run
+# eligible). Batches 89/90 held to next trigger/milestone (~2026-12-16 floor).
