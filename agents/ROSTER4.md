@@ -35,16 +35,16 @@
 - [x] 320 Batch32 synthesis: gate table + Run A status one line + exact owner session spec
 
 ## Batch 33 — Public-surface gaps closure (public only, NO contacting author)
-- [ ] 321 X replies target list + classification prep (live-browser leg flagged to parent)
-- [ ] 322 Video metadata retry (429 leg): public sources, close-claim method extraction
-- [ ] 323 Alliance/bitcoinpuzzles public surface delta since 2026-12-12
-- [ ] 324 privatekeys.pw / agntn / aggregator delta since 2026-12-12 (dedupe vs repo)
-- [ ] 325 Reddit/Bitcointalk new-material census (stated sources/windows, dedupe)
-- [ ] 326 Close-call method reconstruction round 2 (reconstructible or LR = 1)
-- [ ] 327 New author posts watch beyond breakdown (public record, dedupe vs HINTS.md)
-- [ ] 328 Solver-theory census: methods outside dead families as pre-registration candidates only
-- [ ] 329 Prize wallet on-chain re-verify (counts/amounts only; moved = stop-and-report)
-- [ ] 330 Batch33 synthesis: one surface verdict state (agent-270 §3 vocabulary)
+- [x] 321 X replies target list + classification prep (live-browser leg flagged to parent)
+- [x] 322 Video metadata retry (429 leg): public sources, close-claim method extraction
+- [x] 323 Alliance/bitcoinpuzzles public surface delta since 2026-12-12
+- [x] 324 privatekeys.pw / agntn / aggregator delta since 2026-12-12 (dedupe vs repo)
+- [x] 325 Reddit/Bitcointalk new-material census (stated sources/windows, dedupe)
+- [x] 326 Close-call method reconstruction round 2 (reconstructible or LR = 1)
+- [x] 327 New author posts watch beyond breakdown (public record, dedupe vs HINTS.md)
+- [x] 328 Solver-theory census: methods outside dead families as pre-registration candidates only
+- [x] 329 Prize wallet on-chain re-verify (counts/amounts only; moved = stop-and-report)
+- [x] 330 Batch33 synthesis: one surface verdict state (agent-270 §3 vocabulary)
 
 ## Batch 34 — Artefact provenance / tool fingerprint
 - [ ] 331 Grid font identification vs candidate tool defaults (null stated first)
