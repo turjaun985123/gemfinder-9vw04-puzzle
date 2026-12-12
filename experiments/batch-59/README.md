@@ -3,7 +3,7 @@
 Actual 10/10 ran (cumulative 510). Candidates checked 0, hits 0,
 NOT SOLVED. Verdict: **DECISION-PACK-READY / ALL GATES CLOSED**
 by absence of owner lines, not by evidence. Weights K 6.4 /
-P 5.5 / N 88.1 verbatim, LR=1. Authorises nothing. CI: pending.
+P 5.5 / N 88.1 verbatim, LR=1. Authorises nothing. CI: 48937156791 GREEN.
 
 Gate table (one line per gate):
 - Gate A author ask: UNAPPROVED, A1-A5 all absent; late-run
