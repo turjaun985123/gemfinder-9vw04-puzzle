@@ -1,6 +1,6 @@
 # Batch 41 — Breakdown intake repeat (seats 401–410)
 
-**Status: 10/10 seats ran. Cumulative 410 agents. Candidates checked 0, hits 0, NOT SOLVED. CI pending.**
+**Status: 10/10 seats ran. Cumulative 410 agents. Candidates checked 0, hits 0, NOT SOLVED. CI 48934857451 GREEN.**
 
 Verdict: **INTAKE-NOT-LANDED** on public index (LR=1 schedule fact; promised next-week window not yet open at check 2026-12-12 ~11:10 +06). Weights K 6.4/P 5.5/N 88.1 verbatim. HINTS unchanged at 29 rows.
 
