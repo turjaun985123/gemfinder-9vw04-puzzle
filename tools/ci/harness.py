@@ -14,16 +14,23 @@ Output discipline (the whole point):
     (no family, no candidate), and run() returns 2. The candidate is
     reproduced privately from the deterministic generation order plus
     the printed counters, never from CI output.
-  * Exit codes: 0 = exhausted, hits 0. 2 = hit. Anything else (an
-    assertion, a generator bug) propagates and turns CI red; it is
-    never disguised as a hit or a pass.
+  * An x-match without parity is a relation hit: the candidate is
+    the negated key, a complete solve after one negation. It is
+    reported the same way with a bare line "RELATION_HIT" and
+    run() returns 2; the token, not the exit code, distinguishes it
+    from a direct hit. It is never silently counted as checked.
+  * Exit codes: 0 = exhausted, hits 0. 2 = hit or relation hit.
+    Anything else (an assertion, a generator bug) propagates and
+    turns CI red; it is never disguised as a hit or a pass.
 
 Checking: Jacobian double-and-add with an x-only match against the
 target (cross-multiplied, no modular inversion per candidate). An
 x-match alone also fires for the negated key, so a match is confirmed
-against tools/verify.py parity before it counts as a hit; that oracle
-call happens at most once in practice. Contiguous ranges use
-incremental mixed addition of G (one point add per step).
+against tools/verify.py parity: parity match is a hit, parity
+mismatch is a relation hit (negated key = solve), reported as bare
+RELATION_HIT with exit 2. That oracle call happens at most once in
+practice. Contiguous ranges use incremental mixed addition of G
+(one point add per step).
 
 Pure stdlib. Not run locally by its author (workspace law: CI is the
 judge); the self-test below is the contract CI enforces before any
@@ -48,11 +55,20 @@ TARGET_X = int(TARGET_PUB[2:], 16)
 DEFAULT_CAP = 20000
 
 _COUNTERS = ("generated", "invalid", "duplicates", "truncated",
-             "checked", "hits")
+             "checked", "hits", "relation_hits")
 
 
 class HitFound(Exception):
-    """Internal control flow: stop generation the moment a hit lands."""
+    """Internal control flow: stop generation the moment a hit lands.
+
+    kind is "hit" (parity match) or "relation" (x-match without
+    parity: the negated key). Carries no candidate material.
+    """
+
+    def __init__(self, kind):
+        assert kind in ("hit", "relation"), "hit kind"
+        super().__init__(kind)
+        self.kind = kind
 
 
 # --- Jacobian EC (a=0). Point (X, Y, Z); affine x=X/Z^2, y=Y/Z^3. ---
@@ -159,19 +175,40 @@ def x_matches(pt):
     return x == TARGET_X * (z * z % P) % P
 
 
+def classify_point(pt, k, target_x=TARGET_X, target_pub=TARGET_PUB):
+    """'hit' | 'relation' | None for point pt = k*G.
+
+    'relation' = x matches, parity does not: k is the negated key.
+    Parameterised so the self-test can exercise it against a
+    synthetic target, since the real negated key is unknown.
+    """
+    x, _y, z = pt
+    if x != target_x * (z * z % P) % P:
+        return None
+    return "hit" if verify.pubkey_compressed(k) == target_pub \
+        else "relation"
+
+
+def classify_scalar(k):
+    return classify_point(jac_mul_g(k), k)
+
+
 def is_hit_scalar(k):
-    """x-match first (cheap); parity confirmed by the oracle."""
-    return x_matches(jac_mul_g(k)) and \
-        verify.pubkey_compressed(k) == TARGET_PUB
+    """Deprecated: True only for a direct hit; a relation hit
+    (negated key) returns False here. Prefer classify_scalar()."""
+    return classify_scalar(k) == "hit"
 
 
 def self_test():
     """Tie every EC path to the oracle before any candidate is trusted.
 
     Covers: full multiplication vs oracle (incl. N-1, the negated
-    generator), general addition, mixed/incremental addition, and the
-    x-only match firing for both a point and its negation (the reason
-    is_hit_scalar must confirm parity). Prints a verdict only.
+    generator), general addition, mixed/incremental addition, the
+    x-only match firing for both a point and its negation, and
+    classify_point/classify_scalar against a synthetic target
+    (generator): hit, relation, and None -- proving the relation
+    path fires before any real candidate is trusted. Prints a
+    verdict only.
     """
     for k in (1, 2, 3, 5, 0x12345, N - 2, N - 1):
         assert pubkey_fast(k) == verify.pubkey_compressed(k), "mul parity"
@@ -184,6 +221,14 @@ def self_test():
         assert _affine(pt) == _affine(jac_mul_g(k)), "incremental parity"
     gx, gy = _affine(jac_mul_g(N - 1))        # -G: same x, flipped y
     assert (gx, gy) == (G[0], P - G[1]), "negated generator"
+    # Synthetic target = generator: hit / relation / None.
+    assert classify_point(jac_mul_g(1), 1, G[0],
+                          verify.pubkey_compressed(1)) == "hit", \
+        "classify hit"
+    assert classify_point(jac_mul_g(N - 1), N - 1, G[0],
+                          verify.pubkey_compressed(1)) == "relation", \
+        "classify relation"
+    assert classify_scalar(2) is None, "classify none"
     print("self_test=ok")
 
 
@@ -288,16 +333,19 @@ class Harness:
         st["checked"] += 1
         return scalar
 
-    def _record_hit(self, family):
-        self._family(family)["hits"] += 1
+    def _record_hit(self, family, kind):
+        counter = "hits" if kind == "hit" else "relation_hits"
+        self._family(family)[counter] += 1
         self.hit = True
-        raise HitFound
+        raise HitFound(kind)
 
     def check_scalar(self, scalar, family):
-        """Offer one scalar. Raises HitFound on a hit."""
+        """Offer one scalar. Raises HitFound on a hit/relation hit."""
         k = self._offer(scalar, family)
-        if k is not None and is_hit_scalar(k):
-            self._record_hit(family)
+        if k is not None:
+            kind = classify_scalar(k)
+            if kind is not None:
+                self._record_hit(family, kind)
 
     def check_scalars(self, scalars, family):
         for scalar in scalars:
@@ -343,9 +391,9 @@ class Harness:
                     continue
                 self.checked_total += 1
                 st["checked"] += 1
-            if x_matches(pt) and \
-                    verify.pubkey_compressed(k) == TARGET_PUB:
-                self._record_hit(family)
+            kind = classify_point(pt, k)
+            if kind is not None:
+                self._record_hit(family, kind)
 
     def report(self):
         """Counters only: per family, then total with cap and timing.
@@ -356,22 +404,23 @@ class Harness:
         total = dict.fromkeys(_COUNTERS, 0)
         for name, st in self.stats.items():
             print("family={} generated={} invalid={} duplicates={} "
-                  "truncated={} checked={} hits={}".format(
+                  "truncated={} checked={} hits={} "
+                  "relation_hits={}".format(
                       name, st["generated"], st["invalid"],
                       st["duplicates"], st["truncated"], st["checked"],
-                      st["hits"]))
+                      st["hits"], st["relation_hits"]))
             for key in _COUNTERS:
                 total[key] += st[key]
         elapsed = time.monotonic() - self._started \
             if self._started is not None else 0.0
         rate = total["checked"] / elapsed if elapsed > 0 else 0.0
         print("total generated={} invalid={} duplicates={} truncated={} "
-              "checked={} hits={} cap={} elapsed_s={:.3f} "
-              "checks_per_s={:.1f}".format(
+              "checked={} hits={} relation_hits={} cap={} "
+              "elapsed_s={:.3f} checks_per_s={:.1f}".format(
                   total["generated"], total["invalid"],
                   total["duplicates"], total["truncated"],
-                  total["checked"], total["hits"], self.cap,
-                  elapsed, rate))
+                  total["checked"], total["hits"],
+                  total["relation_hits"], self.cap, elapsed, rate))
 
     def run(self, families):
         """Self-test, grind each family, report. Return 0 or 2.
@@ -389,9 +438,9 @@ class Harness:
                     source(self)
                 else:
                     self.check_scalars(source, name)
-        except HitFound:
+        except HitFound as e:
             self.report()
-            print("HIT")
+            print("HIT" if e.kind == "hit" else "RELATION_HIT")
             return 2
         self.report()
         return 0

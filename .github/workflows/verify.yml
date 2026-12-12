@@ -10,8 +10,16 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch20 seat 196 census
-        run: python3 tools/ci/check_196_synth.py
+      - name: Batch21 MITM synthetic proofs
+        run: |
+          python3 tools/ci/check_201_mitm.py
+          python3 tools/ci/check_202_relation.py
+          python3 tools/ci/check_203_baby.py
+          python3 tools/ci/check_204_giant.py
+          python3 tools/ci/check_205_interval.py
+          python3 tools/ci/check_206_e2e.py
+          python3 tools/ci/check_207_perf.py
+          python3 tools/ci/check_208_neg.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"
