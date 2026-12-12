@@ -10,6 +10,17 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
+      - name: Batch25 key-first retrofit
+        run: |
+          python3 tools/ci/check_241_retro.py
+          python3 tools/ci/check_242_retro.py
+          python3 tools/ci/check_243_retro.py
+          python3 tools/ci/check_244_retro.py
+          python3 tools/ci/check_245_retro.py
+          python3 tools/ci/check_246_retro.py
+          python3 tools/ci/check_247_retro.py
+          python3 tools/ci/check_248_retro.py
+          python3 tools/ci/check_249_retro.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

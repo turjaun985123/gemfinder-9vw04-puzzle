@@ -51,16 +51,16 @@
 - [x] 240 Batch24 synthesis: generator verdict
 
 ## Batch 25 — Key-first retrofit simulation
-- [ ] 241 Simulate random WIF -> grid embedding A, fingerprint compare
-- [ ] 242 Simulate embedding B (token twice forced)
-- [ ] 243 Simulate embedding C (grey map retrofit)
-- [ ] 244 Fingerprint metrics: real vs simulated distributions
-- [ ] 245 Colour assignment simulation (why M/G/N/O?)
-- [ ] 246 Grid size/crop simulation (21 rows choice)
-- [ ] 247 Digit distribution under retrofit vs real
-- [ ] 248 Letter-cycle under retrofit vs real
-- [ ] 249 Retrofit likelihood ratio synthesis (simulation only)
-- [ ] 250 Batch25 synthesis: key-first verdict
+- [x] 241 Simulate random WIF -> grid embedding A, fingerprint compare
+- [x] 242 Simulate embedding B (token twice forced)
+- [x] 243 Simulate embedding C (grey map retrofit)
+- [x] 244 Fingerprint metrics: real vs simulated distributions
+- [x] 245 Colour assignment simulation (why M/G/N/O?)
+- [x] 246 Grid size/crop simulation (21 rows choice)
+- [x] 247 Digit distribution under retrofit vs real
+- [x] 248 Letter-cycle under retrofit vs real
+- [x] 249 Retrofit likelihood ratio synthesis (simulation only)
+- [x] 250 Batch25 synthesis: key-first verdict
 
 ## Batch 26 — Puzzle-first construction simulation
 - [ ] 251 Passphrase->grid simulation A
