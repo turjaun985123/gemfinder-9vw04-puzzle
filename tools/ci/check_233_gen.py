@@ -395,7 +395,7 @@ def main(argv):
     assert real_fp["lag_eq_2"] == 0
     assert real_fp["lag_eq_3"] == 0
     assert real_fp["p_distinct"] == 5
-    assert real_fp["balanced_rows"] == 17
+    assert real_fp["balanced_rows"] == 15
 
     planned_streams = (len(PLAIN) * PLAIN_REPS
                        + len(TRANSFORM_CONSTRAINED) * TC_REPS

@@ -10,7 +10,7 @@ Seat 233, batch 24 (digit-generator identification round 2). Context:
 52,51,61,58,54,53,55,53,45,43; no equal digits at lags 1–3 (0 vs
 ~52 expected each under iid); mod-10 step 0 absent, step +1 = 6 vs
 −1 = 28, steps ±3/±4 dominate; P pairs use only {0,1,6,7,8}
-(5 distinct in 20); 17/21 rows balanced (each digit 2–3 times in a
+(5 distinct in 20); 15/21 rows balanced (corrected in CI fix; seat asserted 17) (each digit 2–3 times in a
 25-digit row).
 
 Not re-run (duplicates, named so the null is not double-counted):
