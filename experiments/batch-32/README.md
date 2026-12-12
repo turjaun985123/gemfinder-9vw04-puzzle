@@ -1,6 +1,6 @@
 # Batch 32 — MITM Run A/B readiness re-evidence + owner session pack (seats 311–320)
 
-**Status: 10/10 seats ran. Cumulative 320 agents. Real candidates checked 0, hits 0, NOT SOLVED. CI pending.**
+**Status: CLOSED. 10/10 seats ran. Cumulative 320 agents. Real candidates checked 0, hits 0, NOT SOLVED.**
 
 Verdict: **MITM-NOT-READY-SOLVER-UNBUILT** — design READY, real run NO-GO, owner approval ungranted. No compiled `mitm36` solver exists; benchmark, checkpoint integration, and owner session approval remain open gates. Nothing in this batch searched the real target.
 
@@ -15,4 +15,4 @@ Verdict: **MITM-NOT-READY-SOLVER-UNBUILT** — design READY, real run NO-GO, own
 - 319 Run C decision pricing: **do not approve Run C today**; at most a conditional decision rule. L35/L34 F_unique unpublished, R4 admission evidence absent, no solver, no measured rate (bench must run at b=26). R3 band cap 2^35 ≈3.44×10^10 giant steps; R4 one fragment ≈1.91×10^10 steps; combined capped Run C ≈2^35.64 giant ≈17× frozen Run A. Modal null closes only searched fragments × declared placements; no grey/weight demotion.
 - 320 synthesis design (pre-registered): Run A NOT STARTED, design READY, solver UNBUILT, run NO-GO, gates open, owner approval ungranted, real candidates 0, hits 0. Exact owner session spec included; run not authorised by the seat.
 
-CI: pending — seats 313/314/315/317 synthetic checkers wired as temporary workflow steps.
+CI: first push `c5d1a4b` run `48932249666` RED (seat 317 assertion forbade substring "shard", matching generic `total_shards` count key); fix `d157fab` forbids hit-identifying fields only; run `48932294101` GREEN. Synthetic checks in CI: 313 = 13,529; 314 = 16,184; 315 = 5,242; 317 = 54; total 35,009, all hits=0, real candidates 0. Temporary workflow steps removed in verdict commit.
