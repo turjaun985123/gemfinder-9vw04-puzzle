@@ -3,7 +3,7 @@
 Actual 10/10 ran (cumulative 520). Candidates checked 0, hits 0,
 NOT SOLVED. Verdict: **SYNTHESIS-V6 / GATE-A-UNAPPROVED /
 GATE-B-NO-GO**. Weights K 6.4 / P 5.5 / N 88.1 verbatim, Δ=0.
-CI: pending.
+CI: 48937363531 GREEN.
 
 - 591 Ranking v6: breakdown intake > author ask > MITM A+R1 >
   H2/tail/RunC > T1/T2/T3 (provisional insertion) > mirror >
