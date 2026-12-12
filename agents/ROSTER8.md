@@ -187,13 +187,13 @@
 - [ ] 790 Batch79 synthesis: gate table one line per gate, decision pack ready for Batch 80, or GATE-CLOSED-SKIP record
 
 ## Batch 80 — Synthesis v8 + Round 9 design (LEDGER; no flip path)
-- [ ] 791 Ranking v8 (batch verdicts + named triggers only)
-- [ ] 792 Negative ledger v8 final (unique vs gross, per-lane, never summed)
-- [ ] 793 Hint cross-check v8 (breakdown/post-draft state included, theme = LR 1)
-- [ ] 794 Generator/construction verdict v8 (Δ table vs K 6.4 / P 5.5 / N 88.1)
-- [ ] 795 Grey/fragment verdict v8 (demoted state + tier states, triggers only)
-- [ ] 796 Readiness final gate v8 (Run A/B/C, H2, tail, solver-build, T/S adoption, controls one line each)
-- [ ] 797 Gap v8 (unknowns from verdict states; author/Run-A-only gaps labelled)
-- [ ] 798 Decision pack v8 (gate states first paragraph, Batch 79 table or Batch 68 table carried)
-- [ ] 799 Reproducibility v8 (CI ids/verdicts batches 71-79, counts traceable, skipped gated batches listed)
-- [ ] 800 Round 9 roster design (seats 801-900) from ranked gaps, flip path per batch named honestly
+- [x] 791 Ranking v8 (batch verdicts + named triggers only)
+- [x] 792 Negative ledger v8 final (unique vs gross, per-lane, never summed)
+- [x] 793 Hint cross-check v8 (breakdown/post-draft state included, theme = LR 1)
+- [x] 794 Generator/construction verdict v8 (Δ table vs K 6.4 / P 5.5 / N 88.1)
+- [x] 795 Grey/fragment verdict v8 (demoted state + tier states, triggers only)
+- [x] 796 Readiness final gate v8 (Run A/B/C, H2, tail, solver-build, T/S adoption, controls one line each)
+- [x] 797 Gap v8 (unknowns from verdict states; author/Run-A-only gaps labelled)
+- [x] 798 Decision pack v8 (gate states first paragraph, Batch 79 table or Batch 68 table carried)
+- [x] 799 Reproducibility v8 (CI ids/verdicts batches 71-79, counts traceable, skipped gated batches listed)
+- [x] 800 Round 9 roster design (seats 801-900) from ranked gaps, flip path per batch named honestly
