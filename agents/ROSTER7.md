@@ -153,16 +153,16 @@
 - [x] 680 Batch68 synthesis: gate table one line per gate, decision pack ready for Batch 70, or GATE-CLOSED-SKIP record
 
 ## Batch 69 — Surface-gap legs closure on unblock triggers only (TRIGGER-WATCH; no calendar sweep, no flip path without new material)
-- [ ] 681 Unblock audit per seat-537 leg: X replies parent leg run, video 429 lifted, Reddit-native run, mirror/promise/row12/Shanks closed — legs without unblock are not re-swept
-- [ ] 682 X replies material if parent leg returned it: capture/dedupe/classify per seat-302/538, else leg carried unrun named
-- [ ] 683 Video metadata if 429 lifted: reconstructible method or LR = 1, else leg carried UNRUN not null
-- [ ] 684 Reddit-native material if leg run: census/dedupe/classify, else index-blindness carried, LR ~1
-- [ ] 685 Aggregator/alliance/privatekeys/agntn delta only if a detector or new-material report fired; cached-crawl null-by-construction flagged, no calendar re-crawl
-- [ ] 686 Prize detector consolidation: boundary rechecks since Batch 61 listed, moved = already stop-and-reported, unmoved counts only
-- [ ] 687 Breakdown detector consolidation: firings/silence listed, silence = no detector fired, absence never upgraded to evidence
-- [ ] 688 New-material classification + routing: parameter vs theme, trigger for late-run 48/58/61 or pre-emption, or none, fail-closed
-- [ ] 689 Surface-gap ledger update: legs closed/carried with owner/close trigger, none dropped, SURFACE-NULL forbidden while any leg unrun
-- [ ] 690 Batch69 synthesis: one surface verdict state (agent-270 §3 vocabulary), delta counts only
+- [x] 681 Unblock audit per seat-537 leg: X replies parent leg run, video 429 lifted, Reddit-native run, mirror/promise/row12/Shanks closed — legs without unblock are not re-swept
+- [x] 682 X replies material if parent leg returned it: capture/dedupe/classify per seat-302/538, else leg carried unrun named
+- [x] 683 Video metadata if 429 lifted: reconstructible method or LR = 1, else leg carried UNRUN not null
+- [x] 684 Reddit-native material if leg run: census/dedupe/classify, else index-blindness carried, LR ~1
+- [x] 685 Aggregator/alliance/privatekeys/agntn delta only if a detector or new-material report fired; cached-crawl null-by-construction flagged, no calendar re-crawl
+- [x] 686 Prize detector consolidation: boundary rechecks since Batch 61 listed, moved = already stop-and-reported, unmoved counts only
+- [x] 687 Breakdown detector consolidation: firings/silence listed, silence = no detector fired, absence never upgraded to evidence
+- [x] 688 New-material classification + routing: parameter vs theme, trigger for late-run 48/58/61 or pre-emption, or none, fail-closed
+- [x] 689 Surface-gap ledger update: legs closed/carried with owner/close trigger, none dropped, SURFACE-NULL forbidden while any leg unrun
+- [x] 690 Batch69 synthesis: one surface verdict state (agent-270 §3 vocabulary), delta counts only
 
 ## Batch 70 — Synthesis v7 + Round 8 design (LEDGER; no flip path)
 - [ ] 691 Ranking v7 (batch verdicts + named triggers only)
