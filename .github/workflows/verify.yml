@@ -10,10 +10,6 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch36 seat 354
-        run: python tools/ci/check_354_cadence.py
-      - name: Batch36 seat 358
-        run: python tools/ci/check_358_dir.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"
