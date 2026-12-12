@@ -292,7 +292,7 @@ def main():
             "quant_ids": sof["quant_ids"],
             "sos_count": len(p["sos_headers"]),
             "sos_script_sha16": hashlib.sha256(
-                b"|".join(p["sos_headers"])).hexdigest()[:16],
+                b"|".join(bytes(h) for h in p["sos_headers"])).hexdigest()[:16],
             "marker_seq_sha16": hashlib.sha256(
                 bytes(p["markers"])).hexdigest()[:16],
             "marker_count": len(p["markers"]),
