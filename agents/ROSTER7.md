@@ -141,16 +141,16 @@
 - [ ] 670 Batch67 synthesis: HIT-ARTEFACT / NULL-AS-SEARCHED / UNRUN / GATE-CLOSED-SKIP per row, counts first
 
 ## Batch 68 — Decision-pack refresh (STATE-CHANGE-GATED LEDGER; no flip path, authorises nothing)
-- [ ] 671 State-change audit since Batch 59: any owner line, detector delta, late run, or T/S outcome — or batch does not launch, GATE-CLOSED-SKIP, Batch 59 pack stands
-- [ ] 672 Gate A state: A1-A5 present/absent, late-run Batch 49 status, silence/theme rules unchanged
-- [ ] 673 Gate B1/B2 states: solver UNBUILT or built, G8/G9/G11, late-run 46/47 status, Run A+R1 price one line, no hours until measured rate
-- [ ] 674 H2 + tail + Run C gate states: owner lines per gate, prerequisites (A+R1 verdict, measured rate) named, late-run 55-57 status
-- [ ] 675 Trigger states: Batch 58/61 triggers fired or not, mirror/skip-N precedence to late-run 48 re-asserted
-- [ ] 676 Skipped-seat audit refresh: gated batches skipped to date, seats uncounted, cumulative verified, precedence rule applied or queue empty named
-- [ ] 677 Watch ledger refresh: detector firings/silence since Batch 59, doing-neither cost restated only if state changed
-- [ ] 678 Provenance/controls + UNSET/deferred carry: Batch 64/65 open items restated, none upgraded without source
-- [ ] 679 Owner one-line options refresh per changed gate (seat-589 wording carried where unchanged); draft only
-- [ ] 680 Batch68 synthesis: gate table one line per gate, decision pack ready for Batch 70, or GATE-CLOSED-SKIP record
+- [x] 671 State-change audit since Batch 59: any owner line, detector delta, late run, or T/S outcome — or batch does not launch, GATE-CLOSED-SKIP, Batch 59 pack stands
+- [x] 672 Gate A state: A1-A5 present/absent, late-run Batch 49 status, silence/theme rules unchanged
+- [x] 673 Gate B1/B2 states: solver UNBUILT or built, G8/G9/G11, late-run 46/47 status, Run A+R1 price one line, no hours until measured rate
+- [x] 674 H2 + tail + Run C gate states: owner lines per gate, prerequisites (A+R1 verdict, measured rate) named, late-run 55-57 status
+- [x] 675 Trigger states: Batch 58/61 triggers fired or not, mirror/skip-N precedence to late-run 48 re-asserted
+- [x] 676 Skipped-seat audit refresh: gated batches skipped to date, seats uncounted, cumulative verified, precedence rule applied or queue empty named
+- [x] 677 Watch ledger refresh: detector firings/silence since Batch 59, doing-neither cost restated only if state changed
+- [x] 678 Provenance/controls + UNSET/deferred carry: Batch 64/65 open items restated, none upgraded without source
+- [x] 679 Owner one-line options refresh per changed gate (seat-589 wording carried where unchanged); draft only
+- [x] 680 Batch68 synthesis: gate table one line per gate, decision pack ready for Batch 70, or GATE-CLOSED-SKIP record
 
 ## Batch 69 — Surface-gap legs closure on unblock triggers only (TRIGGER-WATCH; no calendar sweep, no flip path without new material)
 - [ ] 681 Unblock audit per seat-537 leg: X replies parent leg run, video 429 lifted, Reddit-native run, mirror/promise/row12/Shanks closed — legs without unblock are not re-swept
