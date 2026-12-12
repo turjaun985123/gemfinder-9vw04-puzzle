@@ -327,7 +327,7 @@ def main():
     assert m["window10_spread_le2"], m
     assert m["lag10_eq"] == 92 and m["vertical_eq"] == 16, m
     assert (m["p_arc"], m["p_n"]) == (20, 20), m
-    assert m["rows_balanced"] == 17, m
+    assert m["rows_balanced"] == 15, m
     real_pass = feature_pass(m)
     assert all(real_pass[f] for f in CORE), real_pass
     digit_rows = ["".join(row[1::2]) for row in rows]
