@@ -127,16 +127,16 @@
 - [ ] 580 Batch58 synthesis: TRIGGER-FIRED verdict state or GATE-CLOSED-SKIP record, trigger provenance quoted
 
 ## Batch 59 — Decision-pack + gate-state audit (LEDGER; no flip path, authorises nothing)
-- [ ] 581 Gate A state audit: owner approval lines A1-A5 present or absent, late-run Batch 49 status, silence/theme rules unchanged
-- [ ] 582 Gate B1 state audit: solver-build approval present or absent, late-run Batch 46 status, G8/G9/G11 states
-- [ ] 583 Gate B2 state audit: session approval present or absent, late-run Batch 47 status, Run A+R1 price one line
-- [ ] 584 H2 + tail + Run C gate states: owner lines present or absent per gate, prerequisites (A+R1 verdict, measured rate) named
-- [ ] 585 Skipped-seat audit: gated batches skipped this round listed, seats uncounted, late-run eligibility per batch
-- [ ] 586 Watch-cadence cost ledger: breakdown/surface/prize watch states, doing-neither cost stated honestly
-- [ ] 587 Provenance/controls carry audit: Batch 52 open items restated, parent legs still owed named
-- [ ] 588 UNSET/deferred carry audit: Batch 53 UNSET cells + deferred rows restated, none upgraded without source
-- [ ] 589 Owner one-line options draft per gate (approve/decline/defer wording); draft only, no contact, no run authorised
-- [ ] 590 Batch59 synthesis: gate table one line per gate, decision pack ready for Batch 60
+- [x] 581 Gate A state audit: owner approval lines A1-A5 present or absent, late-run Batch 49 status, silence/theme rules unchanged
+- [x] 582 Gate B1 state audit: solver-build approval present or absent, late-run Batch 46 status, G8/G9/G11 states
+- [x] 583 Gate B2 state audit: session approval present or absent, late-run Batch 47 status, Run A+R1 price one line
+- [x] 584 H2 + tail + Run C gate states: owner lines present or absent per gate, prerequisites (A+R1 verdict, measured rate) named
+- [x] 585 Skipped-seat audit: gated batches skipped this round listed, seats uncounted, late-run eligibility per batch
+- [x] 586 Watch-cadence cost ledger: breakdown/surface/prize watch states, doing-neither cost stated honestly
+- [x] 587 Provenance/controls carry audit: Batch 52 open items restated, parent legs still owed named
+- [x] 588 UNSET/deferred carry audit: Batch 53 UNSET cells + deferred rows restated, none upgraded without source
+- [x] 589 Owner one-line options draft per gate (approve/decline/defer wording); draft only, no contact, no run authorised
+- [x] 590 Batch59 synthesis: gate table one line per gate, decision pack ready for Batch 60
 
 ## Batch 60 — Synthesis v6 + Round 7 design (LEDGER; no flip path)
 - [ ] 591 Ranking v6 (batch verdicts + named triggers only)
