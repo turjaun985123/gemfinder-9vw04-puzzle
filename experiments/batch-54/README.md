@@ -5,7 +5,7 @@ NOT SOLVED. Verdict (seat 540 template, agent-270 vocabulary):
 **SURFACE-INCONCLUSIVE** — delta since batch 43 = 0 on every
 reachable public surface, but X replies, video metadata and
 Reddit-native legs remain unrun, so SURFACE-NULL is forbidden.
-Weights K 6.4 / P 5.5 / N 88.1 verbatim, LR=1. CI: pending.
+Weights K 6.4 / P 5.5 / N 88.1 verbatim, LR=1. CI: 48937017476 GREEN.
 
 - 531 X replies REPLIES-NOT-RUN + INTAKE-NOT-LANDED; 8 searches,
   Dec 11/12 posts still unindexed (lag >=~1.5d), delta 0.
