@@ -63,16 +63,16 @@
 - [x] 250 Batch25 synthesis: key-first verdict
 
 ## Batch 26 — Puzzle-first construction simulation
-- [ ] 251 Passphrase->grid simulation A
-- [ ] 252 Passphrase->grid simulation B (skip cipher native)
-- [ ] 253 Brainwallet-native grid simulation
-- [ ] 254 Fingerprint compare puzzle-first vs real
-- [ ] 255 Author by-eye construction simulation (manual map)
-- [ ] 256 Hint-generation simulation: hints a puzzle-first author writes
-- [ ] 257 Token-first construction simulation
-- [ ] 258 Address-first (vanity/proof-of-funds) simulation
-- [ ] 259 Construction-direction likelihood synthesis
-- [ ] 260 Batch26 synthesis: puzzle-first verdict
+- [x] 251 Passphrase->grid simulation A
+- [x] 252 Passphrase->grid simulation B (skip cipher native)
+- [x] 253 Brainwallet-native grid simulation
+- [x] 254 Fingerprint compare puzzle-first vs real
+- [x] 255 Author by-eye construction simulation (manual map)
+- [x] 256 Hint-generation simulation: hints a puzzle-first author writes
+- [x] 257 Token-first construction simulation
+- [x] 258 Address-first (vanity/proof-of-funds) simulation
+- [x] 259 Construction-direction likelihood synthesis
+- [x] 260 Batch26 synthesis: puzzle-first verdict
 
 ## Batch 27 — Community/author surface (public only, NO contacting author)
 - [ ] 261 New author posts since 2026-12-11 check (public record)
