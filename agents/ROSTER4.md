@@ -59,16 +59,16 @@
 - [x] 340 Batch34 synthesis: seat-240 trigger (i) verdict + construction-prior update table
 
 ## Batch 35 — Hint-contradiction formalisation (design-default, controls mandatory)
-- [ ] 341 36-char mask arithmetic formal classes (mask vs 51/52-char WIF)
-- [ ] 342 `0`/lowercase-vs-Base58 formal classes (not zoo re-runs; duplicates = zero coverage)
-- [ ] 343 BINGO reply semantics formalisation
-- [ ] 344 Deliberate-spelling-error positions formalisation ("Brian", "hit", "imagine")
-- [ ] 345 Mirror formal classes beyond dihedral census (sourced parameter required)
-- [ ] 346 Rainbow-table utility formalisation: what is looked up, reduction source
-- [ ] 347 BSGS-vs-"just your Brian" reconciliation: author-plausible computation classes
-- [ ] 348 Skip-cipher N sourcing: hint-derived N candidates with priors, no N sweep
-- [ ] 349 Batch-wide multiplicity + author-plausibility prior audit for 341-348
-- [ ] 350 Batch35 synthesis: one verdict state (agent-280 §6 vocabulary) + fragment-yield routing
+- [x] 341 36-char mask arithmetic formal classes (mask vs 51/52-char WIF)
+- [x] 342 `0`/lowercase-vs-Base58 formal classes (not zoo re-runs; duplicates = zero coverage)
+- [x] 343 BINGO reply semantics formalisation
+- [x] 344 Deliberate-spelling-error positions formalisation ("Brian", "hit", "imagine")
+- [x] 345 Mirror formal classes beyond dihedral census (sourced parameter required)
+- [x] 346 Rainbow-table utility formalisation: what is looked up, reduction source
+- [x] 347 BSGS-vs-"just your Brian" reconciliation: author-plausible computation classes
+- [x] 348 Skip-cipher N sourcing: hint-derived N candidates with priors, no N sweep
+- [x] 349 Batch-wide multiplicity + author-plausibility prior audit for 341-348
+- [x] 350 Batch35 synthesis: one verdict state (agent-280 §6 vocabulary) + fragment-yield routing
 
 ## Batch 36 — Construction-direction discriminators (unused observables only)
 - [ ] 351 Old-wallet timeline LR re-price (258) with sensitivity
