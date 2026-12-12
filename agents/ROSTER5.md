@@ -21,16 +21,16 @@
 # re-spent without their named trigger.
 
 ## Batch 41 — Breakdown intake repeat (TRIGGER-WATCH; flip only if landed with a parameter)
-- [ ] 401 Breakdown landing re-check: stated sources/windows, archive-or-absence record, dedupe vs HINTS.md
-- [ ] 402 If landed: capture/archive/dedupe + prize re-verify per seat-301 protocol; if not, absence ledger entry
-- [ ] 403 If landed: statement classification per seat-302 taxonomy; if not, taxonomy dry-run on known posts (counts only)
-- [ ] 404 Grey/map statements: sourced parameter or theme (LR = 1 if theme); watch entry if not landed
-- [ ] 405 Token/WIF/mask statements vs PUZZLE.md contradictions; watch entry if not landed
-- [ ] 406 Rainbow/BSGS/skip statements: operation named or theme repeated; skip-N trigger check for Batch 48
-- [ ] 407 Construction/timeline + close-call statements: direction LR capped, closeness LR = 1
-- [ ] 408 Tool/generator/hint-cadence statements: seat-240 trigger check; mirror-parameter trigger check for Batch 48
-- [ ] 409 LR + routing per seat-303 rules: trigger fired or not, one bounded follow-up sized or none
-- [ ] 410 Batch41 synthesis: INTAKE-LANDED / INTAKE-NOT-LANDED verdict + HINTS.md update draft or watch record
+- [x] 401 Breakdown landing re-check: stated sources/windows, archive-or-absence record, dedupe vs HINTS.md
+- [x] 402 If landed: capture/archive/dedupe + prize re-verify per seat-301 protocol; if not, absence ledger entry
+- [x] 403 If landed: statement classification per seat-302 taxonomy; if not, taxonomy dry-run on known posts (counts only)
+- [x] 404 Grey/map statements: sourced parameter or theme (LR = 1 if theme); watch entry if not landed
+- [x] 405 Token/WIF/mask statements vs PUZZLE.md contradictions; watch entry if not landed
+- [x] 406 Rainbow/BSGS/skip statements: operation named or theme repeated; skip-N trigger check for Batch 48
+- [x] 407 Construction/timeline + close-call statements: direction LR capped, closeness LR = 1
+- [x] 408 Tool/generator/hint-cadence statements: seat-240 trigger check; mirror-parameter trigger check for Batch 48
+- [x] 409 LR + routing per seat-303 rules: trigger fired or not, one bounded follow-up sized or none
+- [x] 410 Batch41 synthesis: INTAKE-LANDED / INTAKE-NOT-LANDED verdict + HINTS.md update draft or watch record
 
 ## Batch 42 — S1 fixtures + nonce closure (LEDGER; narrow flip only via a relation hit, none expected)
 - [ ] 411 Fixture spec freeze: data/tx_spend_fixtures.json schema, fields, provenance requirements (fetch outside CI)
