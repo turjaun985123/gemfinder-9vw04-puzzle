@@ -209,6 +209,8 @@ def coord_transforms(x, y):
         out.append((v >> 128) ^ (v % (1 << 128)))
     out.append(x ^ y)
     out.append((x + y) % (1 << 256))
+    out.append((x - y) % (1 << 256))
+    out.append((y - x) % (1 << 256))
     for v in (x, y):
         for r in (1, 8, 32, 64, 128):
             out.append(rotl256(v, r))
