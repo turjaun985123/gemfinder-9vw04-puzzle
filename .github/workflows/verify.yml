@@ -10,6 +10,12 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
+      - name: Batch27 public surface
+        run: |
+          python3 tools/ci/check_261_pub.py
+          python3 tools/ci/check_266_pub.py
+          python3 tools/ci/check_267_pub.py
+          python3 tools/ci/check_269_pub.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

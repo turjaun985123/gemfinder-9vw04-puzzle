@@ -75,16 +75,16 @@
 - [x] 260 Batch26 synthesis: puzzle-first verdict
 
 ## Batch 27 — Community/author surface (public only, NO contacting author)
-- [ ] 261 New author posts since 2026-12-11 check (public record)
-- [ ] 262 privatekeys.pw / agntn record updates check
-- [ ] 263 YouTube overview claims re-mining
-- [ ] 264 Alliance/bitcoinpuzzles public surface
-- [ ] 265 X replies to author hints (public solver theories)
-- [ ] 266 Reddit/Bitcointalk threads census
-- [ ] 267 Close-call method reconstruction from public claims
-- [ ] 268 Author other puzzles/posts pattern
-- [ ] 269 Prize wallet on-chain re-verify
-- [ ] 270 Batch27 synthesis: surface verdict
+- [x] 261 New author posts since 2026-12-11 check (public record)
+- [x] 262 privatekeys.pw / agntn record updates check
+- [x] 263 YouTube overview claims re-mining
+- [x] 264 Alliance/bitcoinpuzzles public surface
+- [x] 265 X replies to author hints (public solver theories)
+- [x] 266 Reddit/Bitcointalk threads census
+- [x] 267 Close-call method reconstruction from public claims
+- [x] 268 Author other puzzles/posts pattern
+- [x] 269 Prize wallet on-chain re-verify
+- [x] 270 Batch27 synthesis: surface verdict
 
 ## Batch 28 — Encoding zoo round 2
 - [ ] 271 Base conversions of digit stream (capped, controls)
