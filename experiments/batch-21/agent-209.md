@@ -1,5 +1,11 @@
 # Agent 209 — Checkpoint/resume + hit-handling protocol for the owner-PC union MITM run
 
+> Amendment (2026-12-12, seat 435): exit-code numerals in this file
+> are superseded by seat 435 §2 (seat 210 table + 5 internal,
+> 1 reserved): 3 = precondition/refused, 4 = paused-resumable.
+> Numerals below are corrected in place; protocol substance is
+> unchanged.
+
 **Candidates checked: 0. Hits: 0. NOT SOLVED.**
 Analysis only: no script, no local run, no candidate constructed,
 checked, or printed. This seat writes only this file. No commit, no
@@ -205,7 +211,7 @@ anything:
    recompute `manifest_sha256`; require exact equality, plus
    `f_clean`, placements, `baby_table_log2`, shard plan, and
    solver version all matching the current invocation. Any
-   mismatch → refuse to resume (exit 4, §3.5), state the reason
+   mismatch → refuse to resume (exit 3, §3.5), state the reason
    class only ("manifest mismatch", "solver version mismatch"),
    and leave the checkpoint untouched for owner inspection.
    Silently "fixing" a mismatch converts a bounded closure into an
@@ -231,12 +237,12 @@ outcome (counts only) and exits; it does not scan.
 
 | Event | Behaviour | Space lost |
 |---|---|---|
-| Owner pause (SIGINT / pause command) | Workers stop claiming; in-flight shards are abandoned incomplete (or finished, owner's pre-chosen policy — either is correct if consistent); write `PAUSED` checkpoint; exit 3 | At most in-flight shards |
+| Owner pause (SIGINT / pause command) | Workers stop claiming; in-flight shards are abandoned incomplete (or finished, owner's pre-chosen policy — either is correct if consistent); write `PAUSED` checkpoint; exit 4 | At most in-flight shards |
 | Crash / SIGKILL / power loss | Last durable checkpoint stands; in-flight shards incomplete | At most in-flight shards + shards since last cadence write |
 | Torn/corrupt newest checkpoint | Fall back one generation (§3.2) | Shards since that generation |
 | Both checkpoints corrupt | Restart from zero, same manifest | All progress; correctness intact |
-| Manifest/solver mismatch on resume | Refuse, exit 4, checkpoint preserved | None; owner decides new run |
-| Checkpoint write failure mid-run | Pause search, alert, exit 3 once durable state is confirmed | None beyond in-flight |
+| Manifest/solver mismatch on resume | Refuse, exit 3, checkpoint preserved | None; owner decides new run |
+| Checkpoint write failure mid-run | Pause search, alert; exit 4 once durable state is confirmed, exit 3 if durability is unconfirmable (seat 435 §3) | None beyond in-flight |
 | Baby table corrupt/missing | Rebuild + verify (§2) | Rebuild time only |
 
 The pattern to notice: every failure mode costs time, none costs
@@ -247,9 +253,10 @@ shard.
 ### 3.5 Exit codes and states
 
 `0` complete null · `2` hit or relation hit (bare token
-distinguishes them, per 179/199) · `3` paused/interrupted,
-resumable · `4` resume refused / invalid state · `5` internal
-error. States: `INIT → RUNNING ⇄ PAUSED → COMPLETE_NULL |
+distinguishes them, per 179/199) · `3` precondition failure /
+resume refused / invalid state · `4` paused/interrupted with a
+valid durable checkpoint, resumable · `5` internal error ·
+`1` reserved, never emitted deliberately (seat 435 §2). States: `INIT → RUNNING ⇄ PAUSED → COMPLETE_NULL |
 HIT_STOPPED | RELATION_STOPPED | ABORTED_INVALID`.
 
 ### 3.6 Claiming the null
@@ -402,13 +409,13 @@ owner PC. The real run starts only when every leg passes:
    resume falls back a generation and still completes correctly.
    Both slots corrupt → restart from zero, still correct.
 6. **Manifest tamper:** resume attempted with altered scope/`F`/
-   placements/solver version → refused, exit 4, checkpoint intact.
+   placements/solver version → refused, exit 3, checkpoint intact.
 7. **Seal path:** synthetic hit sealed via §4.1 path; owner opens
    it; stdout/log/checkpoint of the synthetic run grepped to
    confirm no synthetic key material, fragment, index, or offset
    appears anywhere. (This grep is a synthetic-run audit tool, not
    a repo census — cf. 199 §1.3.)
-8. **Pause/resume:** clean pause writes `PAUSED`, exit 3; resume
+8. **Pause/resume:** clean pause writes `PAUSED`, exit 4; resume
    completes; thread count changed between pause and resume with
    identical final counts.
 

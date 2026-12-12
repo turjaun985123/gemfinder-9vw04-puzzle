@@ -10,9 +10,59 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Census
+      - name: Relation gate (behavioural, synthetic classify pins)
+        run: python tools/ci/check_376_oracle.py
+      - name: Relation gate (static, no new bare pubkey compares)
         run: |
-          echo "assets: $(find assets -type f | wc -l)"
-          echo "sources: $(find sources -type f | wc -l)"
-          echo "experiments: $(find experiments -type f | wc -l)"
-          grep -R "HIT" experiments/ || echo "hits: 0"
+          allow="tools/ci/check_071_brainwallet.py tools/ci/check_072_hashes.py tools/ci/check_073_trivial.py tools/ci/check_074_greymap.py tools/ci/check_075_greymap2.py tools/ci/check_077_colours.py tools/ci/check_078_positions.py tools/ci/check_079_dates.py tools/ci/check_092_gen1.py tools/ci/check_093_gen2.py tools/ci/check_172_shanks.py tools/ci/check_181_adv.py"
+          pattern='(pubkey_compressed|pubkey_fast)\([^)]*\)[[:space:]]*==[[:space:]]*([A-Za-z_]+\.)?TARGET|\bpub[[:space:]]*==[[:space:]]*([A-Za-z_]+\.)?TARGET'
+          bad=0
+          for f in tools/ci/check_*.py; do
+            case " $allow " in *" $f "*) continue ;; esac
+            if grep -qE "$pattern" "$f"; then
+              echo "bare-compare: $f"
+              bad=1
+            fi
+          done
+          for f in tools/ci/check_*.py; do
+            [ "$f" = "tools/ci/check_202_relation.py" ] && continue
+            if grep -q 'is_hit_scalar' "$f"; then
+              echo "deprecated-helper: $f"
+              bad=1
+            fi
+          done
+          for f in tools/ci/check_*.py; do
+            [ "$f" = "tools/ci/check_376_oracle.py" ] && continue
+            if grep -qE 'verify\.check\(|oracle\.check\(' "$f"; then
+              echo "bare-check-path: $f"
+              bad=1
+            fi
+          done
+          if [ "$bad" -ne 0 ]; then
+            echo "relation gate: FAIL"
+            exit 1
+          fi
+          echo "relation gate: ok"
+      - name: Census gate
+        run: |
+          assets=$(find assets -type f | wc -l | tr -d ' ')
+          sources=$(find sources -type f | wc -l | tr -d ' ')
+          experiments=$(find experiments -type f | wc -l | tr -d ' ')
+          echo "assets: $assets sources: $sources experiments: $experiments"
+          if [ "$assets" -lt 6 ] || [ "$sources" -lt 55 ] || [ "$experiments" -lt 474 ]; then
+            echo "census floor breached"
+            exit 1
+          fi
+          markers=$(grep -R -l -E '^(HIT|RELATION_HIT)$|Hits?: \*{0,2}[1-9][0-9]*' experiments/ --include='*.md' || true)
+          if [ -n "$markers" ]; then
+            echo "hit markers declared in:"
+            echo "$markers"
+            exit 1
+          fi
+          echo "hits: 0 relation_hits: 0"
+      - name: Artefact inventory gate (counts only)
+        run: python tools/ci/check_378_inventory.py
+      - name: MITM protocol synthetic proof (seat 317, exit table seat 435)
+        run: python tools/ci/check_317_mitm.py
+      - name: Batch 44 counts reconciliation (seat 438, temporary)
+        run: python tools/ci/check_438_counts.py

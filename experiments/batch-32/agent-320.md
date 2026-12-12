@@ -170,7 +170,7 @@ proving, or to record honestly that it did not.
 | G5 | Census regeneration asserted | 311 (CI leg), owner PC (preflight leg) | PASS in CI / OPEN on owner PC | Batch-22 anchor 1586/66/169 truncated 0; owner-PC `--census-only` prints the same counts or aborts exit 3 before search | Mismatch = regenerated set ≠ censused set; stop, reconcile in CI, never adjust `--expect-*` on the owner PC |
 | G6 | Tiling coverage + recovery at toy scale | 312 (cite) | PASS at toy scale (CI 48931520740, 4,518 checks) | 289 legs A/B/D/E counts cited; only relevant if 312 adopts tiling | If tiling adopted without G6, adoption is void — revert to untiled or re-prove |
 | G7 | Chosen variant integrated: solver + e2e recovery (314) + negative control (315) + checkpoint totals (317), CI-green | 312–315, 317 | OPEN (no solver in repo) | One compiled solver implementing §5, synthetic e2e + negative control + classification self-test green in CI on the exact commit the owner would check out, per-leg counts recorded | **The Batch 32 question.** OPEN = NOT-READY verdict (§4); no session ask beyond "build first" |
-| G8 | Compiled loop, flag contract, exit codes 0/2/3/4 | 314–317 | OPEN (spec frozen, unimplemented) | Solver honours/rejects every §5 flag loudly; exit codes as frozen; pure-Python giant loop = FAIL by construction | Delivery not ready; do not ask the owner to benchmark a non-delivery |
+| G8 | Compiled loop, flag contract, exit codes 0/2/3/4/5 | 314–317 | OPEN (spec frozen, unimplemented) | Solver honours/rejects every §5 flag loudly; exit codes as frozen; pure-Python giant loop = FAIL by construction | Delivery not ready; do not ask the owner to benchmark a non-delivery |
 | G9 | Benchmark + RSS gate on owner PC | 316 (spec), owner (measurement) | OPEN | `--bench` measured rate projects the run inside one approved session window under 4096 MiB (§5 step 3 formula) | Projection over window = stop and re-plan as a new declared decision (threads / m / headline-only scope); never silently start a multi-day run |
 | G10 | Hit-handling / sealed-hit protocol embodied | 317 | PASS as design / OPEN as implementation | Solver never prints key material; private checkpoint/report dir outside repo; token + counts only leave the machine | NO-GO regardless of other gates — the hit path is fixed before starting, not improvised on the day |
 | G11 | Owner approval for the PC session (Decision B) | owner | OPEN — not granted here | Explicit owner approval of scope, placements, session window, reading rules (§6) stated in advance | NO-GO. A green G1–G10 table makes the ask exact; it does not grant it |
@@ -328,7 +328,9 @@ all 169 fragments, completed = planned in the declared unit);
 immediately); `3` = precondition failure (census mismatch,
 self-test failure, RSS cap, checkpoint inconsistency, flag
 rejected — no search, or aborted before completion); `4` =
-interrupted with valid checkpoint (resumable, no verdict).
+interrupted with valid checkpoint (resumable, no verdict). `5` =
+internal error; `1` reserved, never emitted deliberately.
+Canonical table: seat 435 §2 (2026-12-12 amendment).
 
 **Run record reported back — exactly these fields, nothing else
 leaves the owner PC:** commit, variant (tiled/untiled), scope,

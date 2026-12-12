@@ -1,6 +1,6 @@
 # Gem Finder 9vw04 puzzle — continuous solve programme
 
-**Status: NOT SOLVED. Hits: 0. 400 agents ran (batches 01-40), Round 5 seats 401-500 in agents/ROSTER5.md, standing order 2026-12-12: don't stop until solved; Round 4 seats 301-400 in agents/ROSTER4.md. Latest: experiments/batch-37/ TIER-TABLE-FINALISED (Run A NOT STARTED/solver UNBUILT/NO-GO; Run B/C priceable only). Weights K 6.4/P 5.5/N 88.1. Breakdown promise 2026-12-12 INTAKE-NOT-LANDED.**
+**Status: NOT SOLVED. Hits: 0. 440 agents ran (batches 01-44), Round 5 seats 401-500 in agents/ROSTER5.md, standing order 2026-12-12: don't stop until solved; Round 4 seats 301-400 in agents/ROSTER4.md. Latest: experiments/batch-44/ MAINTENANCE-CARRIED (census + relation + inventory gates landed in CI; mirror PNG, promise screenshot, HINTS row12 still missing; exit-code table 210+5 applied). S1 nonce box closed null batch 42. Run A NOT STARTED/solver UNBUILT/NO-GO; Gate A author ask UNAPPROVED, Gate B MITM NO-GO. Weights K 6.4/P 5.5/N 88.1. Breakdown promise 2026-12-12 INTAKE-NOT-LANDED; prize unmoved 2026-12-12 (2,020,760 sats).**
 
 Public research repo (owner order 2026-12-11, so CI can run) for the
 Bitcoin WIF puzzle posted by
@@ -19,10 +19,10 @@ on 2024-12-21.
 | Path | What |
 |---|---|
 | `PUZZLE.md` | Every known fact about the puzzle, with sources |
-| `HINTS.md` | All 26 author posts / 31 hint records, dated |
+| `HINTS.md` | 29 dated author-post rows, 2024-12-21 to 2026-12-12 |
 | `data/puzzle.json` | Machine-readable target data |
 | `assets/` | Puzzle grid image + hint media (from agntn/puzzles, MIT) |
-| `sources/` | Reading copies + screenshots of all 26 author posts |
+| `sources/` | Reading copies + screenshots (28/29 rows .md, 26/29 .png; gaps named in batch 44) |
 | `agents/ROSTER.md` | The 100-agent assignment roster (10 batches x 10) |
 | `experiments/` | One folder per batch; every agent leaves a finding file |
 | `tools/verify.py` | Candidate oracle: WIF/hex -> pubkey -> address check |

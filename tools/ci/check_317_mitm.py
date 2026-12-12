@@ -26,10 +26,10 @@ Legs (all deterministic, counts only):
     hit shard/fragment field; seal failure holds (no token emitted,
     no material in report) instead of printing or exiting.
 
-Exit-code note: this script asserts the seat-209 table (0 null,
-2 hit, 3 paused, 4 resume-refused, 5 internal). Seat 210 froze a
-conflicting table (3 precondition, 4 interrupted); seat 320 must
-pick one before the owner session -- see agent-317.md.
+Exit-code note: this script asserts the adopted table (seat 435
+section 2: seat 210's 0 null, 2 hit, 3 precondition/refused,
+4 paused-resumable, plus seat 209's 5 internal; 1 reserved).
+Seat 209's original 3/4 meanings are retired.
 
 Hard cap 20,000 synthetic checks. Pure stdlib. Not run locally --
 CI is the judge.
@@ -43,7 +43,7 @@ import tempfile
 CAP = 20000
 checks = 0
 
-EXIT = {"null": 0, "hit": 2, "paused": 3, "refused": 4, "internal": 5}
+EXIT = {"null": 0, "hit": 2, "refused": 3, "paused": 4, "internal": 5}
 TERMINAL = ("COMPLETE_NULL", "HIT_STOPPED", "RELATION_STOPPED",
             "ABORTED_INVALID")
 

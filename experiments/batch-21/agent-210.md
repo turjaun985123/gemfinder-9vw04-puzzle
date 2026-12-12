@@ -1,5 +1,9 @@
 # Agent 210 — Batch 21 synthesis: solver readiness verdict + exact owner-PC command spec
 
+> Amendment (2026-12-12, seat 435): the §4 exit-code table stands,
+> extended by `5` = internal error and `1` reserved per seat 435
+> §2; event mapping in seat 435 §3. No other change.
+
 **Candidates checked: 0. Hits: 0. NOT SOLVED.**
 Design/synthesis only: no candidate, fragment, or scalar was
 constructed, regenerated, or oracle-checked in this seat; no local

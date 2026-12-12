@@ -57,16 +57,16 @@
 - [x] 430 Batch43 synthesis: one surface verdict state (agent-270 §3 vocabulary)
 
 ## Batch 44 — Maintenance + provenance closure round 2 (LEDGER; no flip path)
-- [ ] 431 Mirror PNG source recovery or still-missing record (seat-377 open item)
-- [ ] 432 Promise-copy source recovery or still-missing record (seat-377)
-- [ ] 433 HINTS row12 (2025-01-13) source recovery or still-missing record (seat-377)
-- [ ] 434 Census-gate fix: grep decoration replaced by a gate that can fail, or waived with reason (seat-375)
-- [ ] 435 Exit-code 209-vs-210 ruling implementation or owner-ruling-owed record (seat-376)
-- [ ] 436 Batch-29 count correction (1,000 gap, seat-374 D-list) applied or discrepancy carried explicitly
-- [ ] 437 Negative ledger v5: per-lane closed/deferred/unrun/conditional, gross workload only, never summed
-- [ ] 438 Counts reconciliation seats 1-430 gross vs unique, dedupe artefacts, discrepancies named
-- [ ] 439 Artefact inventory re-run: no key material, fragments, or scalars in repo (seat-378 repeat)
-- [ ] 440 Batch44 synthesis: maintenance ledger closed/open per item, no weight movement
+- [x] 431 Mirror PNG source recovery or still-missing record (seat-377 open item)
+- [x] 432 Promise-copy source recovery or still-missing record (seat-377)
+- [x] 433 HINTS row12 (2025-01-13) source recovery or still-missing record (seat-377)
+- [x] 434 Census-gate fix: grep decoration replaced by a gate that can fail, or waived with reason (seat-375)
+- [x] 435 Exit-code 209-vs-210 ruling implementation or owner-ruling-owed record (seat-376)
+- [x] 436 Batch-29 count correction (1,000 gap, seat-374 D-list) applied or discrepancy carried explicitly
+- [x] 437 Negative ledger v5: per-lane closed/deferred/unrun/conditional, gross workload only, never summed
+- [x] 438 Counts reconciliation seats 1-430 gross vs unique, dedupe artefacts, discrepancies named
+- [x] 439 Artefact inventory re-run: no key material, fragments, or scalars in repo (seat-378 repeat)
+- [x] 440 Batch44 synthesis: maintenance ledger closed/open per item, no weight movement
 
 ## Batch 45 — Deferred tiers + hash/tail pricing closure (LEDGER; priceable only, no run authorised)
 - [ ] 441 R3 deferred ledger refresh: 465 frozen-deferred / 261 tiled-deferred carried, deferred ≠ closed
