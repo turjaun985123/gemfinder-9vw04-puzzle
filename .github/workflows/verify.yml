@@ -10,6 +10,17 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
+      - name: Batch22 fragment census
+        run: |
+          python3 tools/ci/check_211_census.py
+          python3 tools/ci/check_212_census.py
+          python3 tools/ci/check_213_census.py
+          python3 tools/ci/check_214_census.py
+          python3 tools/ci/check_215_census.py
+          python3 tools/ci/check_216_price.py
+          python3 tools/ci/check_217_frontier.py
+          python3 tools/ci/check_218_long.py
+          python3 tools/ci/check_219_dedupe.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

@@ -15,16 +15,16 @@
 - [x] 210 Batch21 synthesis: solver readiness verdict + exact owner-PC command spec
 
 ## Batch 22 — Fragment census expansion
-- [ ] 211 Census: grey extracts all lengths 29-40, F_clean recount
-- [ ] 212 Census: M/G/N/shuffled control extracts (mandatory controls)
-- [ ] 213 Census: scan-semantics extracts as fragments
-- [ ] 214 Census: mirror/dihedral reading extracts
-- [ ] 215 Census: post-text + token-frame extracts
-- [ ] 216 Placement pricing per extract family (p=0..16)
-- [ ] 217 Shorter fragments 24-28 chars: MITM cost frontier
-- [ ] 218 Longer fragments 37-44 chars: attainability + cost
-- [ ] 219 Fragment dedupe/overlap across all rounds (unique census)
-- [ ] 220 Batch22 synthesis: ranked fragment list for MITM (counts only)
+- [x] 211 Census: grey extracts all lengths 29-40, F_clean recount
+- [x] 212 Census: M/G/N/shuffled control extracts (mandatory controls)
+- [x] 213 Census: scan-semantics extracts as fragments
+- [x] 214 Census: mirror/dihedral reading extracts
+- [x] 215 Census: post-text + token-frame extracts
+- [x] 216 Placement pricing per extract family (p=0..16)
+- [x] 217 Shorter fragments 24-28 chars: MITM cost frontier
+- [x] 218 Longer fragments 37-44 chars: attainability + cost
+- [x] 219 Fragment dedupe/overlap across all rounds (unique census)
+- [x] 220 Batch22 synthesis: ranked fragment list for MITM (counts only)
 
 ## Batch 23 — Grey residual 9 cells (seat 195)
 - [ ] 221 Residual cell 1 (per agent-195 ranking)
