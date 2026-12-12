@@ -115,18 +115,18 @@
 - [x] 730 Batch73 synthesis: skeletons ready per slot or gap named, none instantiated, no weight movement
 
 ## Batch 74 — Boundary-detector protocol design (TRIGGER-WATCH design; no flip path, no sweep)
-- [ ] 731 Detector census: prize two-source recheck (owed since seat 686), breakdown/index search, parent X leg, video 429, Reddit-native — owner/cadence/trigger per detector
-- [ ] 732 Prize detector protocol: two-source rule, parent explorer fetch flagged, moved = stop-and-report, unmoved counts only
-- [ ] 733 Breakdown detector protocol: promised-window + >=~1.5-day index-lag rule, one search seat per boundary at most, silence = no-detector-fired
-- [ ] 734 Parent-leg detectors: X replies / mirror PNG / promise screenshot / row12 — request format to parent, outcome recording, never claimed by a seat
-- [ ] 735 Escalation table per seat-586 §3: delta != 0 routes to late-run 61/48/58 or pre-emption, fail-closed
-- [ ] 736 Monitored-silence ledger format: detector runs/firings/silence recorded per boundary, unmonitored silence never upgraded
-- [ ] 737 Cost cap: detector seats per round bounded, no detector becomes a calendar surface round by accretion
-- [ ] 738 Detector failure modes: 429/index-blindness/cached-crawl null-by-construction flagged UNRUN not null
-- [ ] 739 Coordinator boundary checklist: which detector rides which batch boundary in Round 8, one line each
-- [ ] 740 Batch74 synthesis: protocol ready or gap named, SURFACE-INCONCLUSIVE stands, SURFACE-NULL still forbidden
+- [x] 731 Detector census: prize two-source recheck (owed since seat 686), breakdown/index search, parent X leg, video 429, Reddit-native — owner/cadence/trigger per detector
+- [x] 732 Prize detector protocol: two-source rule, parent explorer fetch flagged, moved = stop-and-report, unmoved counts only
+- [x] 733 Breakdown detector protocol: promised-window + >=~1.5-day index-lag rule, one search seat per boundary at most, silence = no-detector-fired
+- [x] 734 Parent-leg detectors: X replies / mirror PNG / promise screenshot / row12 — request format to parent, outcome recording, never claimed by a seat
+- [x] 735 Escalation table per seat-586 §3: delta != 0 routes to late-run 61/48/58 or pre-emption, fail-closed
+- [x] 736 Monitored-silence ledger format: detector runs/firings/silence recorded per boundary, unmonitored silence never upgraded
+- [x] 737 Cost cap: detector seats per round bounded, no detector becomes a calendar surface round by accretion
+- [x] 738 Detector failure modes: 429/index-blindness/cached-crawl null-by-construction flagged UNRUN not null
+- [x] 739 Coordinator boundary checklist: which detector rides which batch boundary in Round 8, one line each
+- [x] 740 Batch74 synthesis: protocol ready or gap named, SURFACE-INCONCLUSIVE stands, SURFACE-NULL still forbidden
 
-## Batch 75 — T/S adoption-readiness staleness audit (STATE-CHANGE-GATED LEDGER; no flip path, none run)
+## Batch 75 — T/S adoption-readiness staleness audit (STATE-CHANGE-GATED LEDGER; no flip path, none run) — GATE-CLOSED-SKIP at Batch 74 close (no adoption line/late run/drift since Batch 66/68; seats uncounted, late-run eligible; see experiments/batch-74/README.md)
 - [ ] 741 State-change audit since Batch 66/68: any adoption line, late run, or archive-drift report — or batch does not launch, GATE-CLOSED-SKIP, drafts stand
 - [ ] 742 T1/T3 frozen-list staleness: archive/query drift checkable on paper, revalidation need per late-run rule assessed, caps unchanged
 - [ ] 743 S2/S5/S4 frozen-scope staleness: sibling/field/corpus drift on paper, dedupe state, caps unchanged
@@ -138,7 +138,7 @@
 - [ ] 749 Dead-family screen re-asserted vs seat-536 §2 renames and Batch 73 skeletons (no double-counted mechanism)
 - [ ] 750 Batch75 synthesis: per-row adoptable/not-adoptable one line each, or GATE-CLOSED-SKIP record
 
-## Batch 76 — Controls execution (COORDINATOR/RULING-GATED; readiness flip only, no puzzle flip)
+## Batch 76 — Controls execution (COORDINATOR/RULING-GATED; readiness flip only, no puzzle flip) — GATE-CLOSED-SKIP at Batch 74 close (no coordinator line for C, no B-route ruling on record; seats uncounted, late-run eligible; see experiments/batch-74/README.md)
 - [ ] 751 Pre-session gate re-assertion: coordinator line for control C and/or B-route ruling for A/B on record, Batch 71 run-book unchanged
 - [ ] 752 Control C executed per frozen protocol: observed failing in CI or UNRUN named, counts only
 - [ ] 753 Control A executed if ruling landed: observed failing in CI or still-open named with blocker
@@ -150,7 +150,7 @@
 - [ ] 759 Readiness routing: what closed controls unblock (gate readiness only), no run authorised by closure alone
 - [ ] 760 Batch76 synthesis: controls state one line each, counts first, or GATE-CLOSED-SKIP record
 
-## Batch 77 — Second-wave breakdown/author intake (TRIGGER-GATED; flip path via pre-emption only)
+## Batch 77 — Second-wave breakdown/author intake (TRIGGER-GATED; flip path via pre-emption only) — GATE-CLOSED-SKIP at Batch 74 close (Batch 61 not run late, no new material landed; seats uncounted, late-run eligible; see experiments/batch-74/README.md)
 - [ ] 761 Launch audit: Batch 61 already ran late AND new breakdown/author material landed since — else GATE-CLOSED-SKIP (first-wave material belongs to late-run 61, not here)
 - [ ] 762 Capture/archive/dedupe vs HINTS.md and Batch 61 intake: verbatim provenance, index-lag state named
 - [ ] 763 Statement classification per seat-302 taxonomy; parameter slot test per seat-538, theme LR = 1
@@ -162,7 +162,7 @@
 - [ ] 769 Negative-ledger entry for intake outcomes: closed vs conditional, gross only, never summed
 - [ ] 770 Batch77 synthesis: INTAKE-LANDED / GATE-CLOSED-SKIP verdict, weights Δ table or verbatim
 
-## Batch 78 — UNSET/deferred + provenance closure on new artefacts only (STATE-CHANGE-GATED LEDGER; no flip path)
+## Batch 78 — UNSET/deferred + provenance closure on new artefacts only (STATE-CHANGE-GATED LEDGER; no flip path) — GATE-CLOSED-SKIP at Batch 74 close (no new artefacts touching UNSET cells since Batch 65/64; seats uncounted, late-run eligible; see experiments/batch-74/README.md)
 - [ ] 771 New-artefact audit since Batch 65/64: late-run outputs, CI logs, detector/intake material — or batch does not launch, GATE-CLOSED-SKIP, carry-unchanged stands
 - [ ] 772 R1b 311-vs-484 and R3 composition (361 vs 365) tensions: settled from artefacts or carried named, never averaged
 - [ ] 773 Truncated-366 correction re-asserted; truncated=0 lane-qualified, absence never read as a pass
@@ -174,7 +174,7 @@
 - [ ] 779 Readiness cross-check vs Batch 76 controls verdict: priceable vs executable distinguished
 - [ ] 780 Batch78 synthesis: tier/provenance states one line each, or GATE-CLOSED-SKIP record, authorises no run
 
-## Batch 79 — Decision-pack refresh v8 (STATE-CHANGE-GATED LEDGER; no flip path, authorises nothing)
+## Batch 79 — Decision-pack refresh v8 (STATE-CHANGE-GATED LEDGER; no flip path, authorises nothing) — GATE-CLOSED-SKIP at Batch 74 close (no state change since Batch 68 per seat-781 list; Batch 68 pack stands; seats uncounted, late-run eligible; see experiments/batch-74/README.md)
 - [ ] 781 State-change audit since Batch 68: any owner line, detector delta, late run, T/S outcome, controls verdict, post-draft decision — or GATE-CLOSED-SKIP, Batch 68 pack stands
 - [ ] 782 Gate A state: A1-A5, breakdown-post draft (Batch 72) decision state, late-run 49 status, silence/theme rules unchanged
 - [ ] 783 Gate B1/B2 states: solver UNBUILT or built, G8/G9/G11, late-run 46/47 status, Run A+R1 price one line, no hours until measured rate
