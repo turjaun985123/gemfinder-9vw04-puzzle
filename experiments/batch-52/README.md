@@ -4,7 +4,7 @@ Actual 10/10 ran (cumulative 480). Candidates checked 0, hits 0,
 NOT SOLVED. Verdict (seat 520 template):
 **CONTROLS-OPEN-CARRIED** — all seats seat-complete, items
 dispositioned, controls/provenance items open-carried named.
-Weights K 6.4 / P 5.5 / N 88.1 verbatim. CI: pending.
+Weights K 6.4 / P 5.5 / N 88.1 verbatim. CI: 48936555994 GREEN.
 
 - 511 Control A STILL-OPEN: exact scratch-branch protocol
   (bare-compare + deprecated-helper throwaways, expected red
