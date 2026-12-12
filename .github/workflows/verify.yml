@@ -10,6 +10,14 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
+      - name: Batch32 seat 313
+        run: python tools/ci/check_313_mitm.py
+      - name: Batch32 seat 314
+        run: python tools/ci/check_314_mitm.py
+      - name: Batch32 seat 315
+        run: python tools/ci/check_315_mitm.py
+      - name: Batch32 seat 317
+        run: python tools/ci/check_317_mitm.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"

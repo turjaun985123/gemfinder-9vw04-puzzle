@@ -23,16 +23,16 @@
 - [x] 310 Batch31 synthesis: one intake verdict state + per-statement class table + HINTS.md update draft
 
 ## Batch 32 — MITM Run A/B readiness re-evidence + owner session pack
-- [ ] 311 Seat-210 §3 gate re-evidence vs artefacts (CI commit, RELATION_HIT fix, census assertion F = 169)
-- [ ] 312 Negation-tiling pricing integration (289): re-freeze proposal with reasons or frozen spec stands
-- [ ] 313 Checksum/tail gate integration (282/205) into solver spec, synthetic proof in CI
-- [ ] 314 Synthetic planted-fragment recovery re-proof at re-frozen spec (CI, counts only)
-- [ ] 315 Negative-control re-proof: wrong fragment returns null (CI, counts only)
-- [ ] 316 Benchmark gate spec: owner-PC measurement protocol + runtime projection from measured rate
-- [ ] 317 Checkpoint/resume + sealed-hit protocol re-verification
-- [ ] 318 Run B session pack: R1/R1b/R2 counts, own census assertion, sequencing after Run A
-- [ ] 319 Run C decision pricing: R3/R4 session cost vs closure value, owner decision brief
-- [ ] 320 Batch32 synthesis: gate table + Run A status one line + exact owner session spec
+- [x] 311 Seat-210 §3 gate re-evidence vs artefacts (CI commit, RELATION_HIT fix, census assertion F = 169)
+- [x] 312 Negation-tiling pricing integration (289): re-freeze proposal with reasons or frozen spec stands
+- [x] 313 Checksum/tail gate integration (282/205) into solver spec, synthetic proof in CI
+- [x] 314 Synthetic planted-fragment recovery re-proof at re-frozen spec (CI, counts only)
+- [x] 315 Negative-control re-proof: wrong fragment returns null (CI, counts only)
+- [x] 316 Benchmark gate spec: owner-PC measurement protocol + runtime projection from measured rate
+- [x] 317 Checkpoint/resume + sealed-hit protocol re-verification
+- [x] 318 Run B session pack: R1/R1b/R2 counts, own census assertion, sequencing after Run A
+- [x] 319 Run C decision pricing: R3/R4 session cost vs closure value, owner decision brief
+- [x] 320 Batch32 synthesis: gate table + Run A status one line + exact owner session spec
 
 ## Batch 33 — Public-surface gaps closure (public only, NO contacting author)
 - [ ] 321 X replies target list + classification prep (live-browser leg flagged to parent)
