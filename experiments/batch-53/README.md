@@ -5,7 +5,7 @@ NOT SOLVED. Verdict (seat 530 template):
 **PRICEABLE-WITH-UNSET-CELLS** — most 448 UNSET cells recovered by
 transcription from batch-37 CI log 48933814407; remaining UNSET
 cells enumerated below, none zero-filled. Weights K 6.4 / P 5.5 /
-N 88.1 verbatim. No run authorised. CI: pending this commit.
+N 88.1 verbatim. No run authorised. CI: 48936831325 GREEN.
 
 - 521 Freeze: 448 list = 1 ARTEFACT group (H1 recovered batch 45),
   16 CI-LOG groups + 2 caution (batch-24/26 truncated) + R3
@@ -53,7 +53,7 @@ N 88.1 verbatim. No run authorised. CI: pending this commit.
 - 529 Tier-table v6 from 448/369/449 only; UNSET carry superseded
   in part by 522-525 recoveries above (coordinator reconciliation).
   check_529_tiers.py wired temporary this commit, asserts 448
-  published figures/identities; CI-pending until green.
+  published figures/identities; CI 48936831325 GREEN.
 - 530 Synthesis template filled as above; PRICEABLE not claimed
   while UNSET cells listed.
 
