@@ -31,16 +31,16 @@
 # or claimed by a seat. Synthesis batch is last.
 
 ## Batch 51 — Breakdown/author intake + prize watch repeat (TRIGGER-WATCH; no flip path in-batch, landed parameter pre-empts)
-- [ ] 501 Breakdown landing re-check: stated sources/windows, archive-or-absence record, dedupe vs HINTS.md
-- [ ] 502 Prize wallet on-chain re-verify (counts/amounts only; moved = stop-and-report, pre-empts roster)
-- [ ] 503 New author posts watch beyond breakdown (public record, dedupe vs HINTS.md; no contact)
-- [ ] 504 If landed: capture/archive/dedupe + statement classification per seat-302 taxonomy; if not, absence ledger entry
-- [ ] 505 Grey/map statements: sourced parameter or theme (LR = 1 if theme); watch entry if not landed
-- [ ] 506 Token/WIF/mask statements vs PUZZLE.md contradictions; watch entry if not landed
-- [ ] 507 Rainbow/BSGS/skip statements: operation named or theme repeated; skip-N trigger check for late-run Batch 48
-- [ ] 508 Mirror/tool/generator/hint-cadence statements: mirror-parameter trigger check for late-run Batch 48, seat-240 trigger check
-- [ ] 509 LR + routing per seat-303 rules: trigger fired or not, one bounded pre-emptive batch sized or none
-- [ ] 510 Batch51 synthesis: INTAKE-LANDED / INTAKE-NOT-LANDED verdict + HINTS.md update draft or watch record
+- [x] 501 Breakdown landing re-check: stated sources/windows, archive-or-absence record, dedupe vs HINTS.md
+- [x] 502 Prize wallet on-chain re-verify (counts/amounts only; moved = stop-and-report, pre-empts roster)
+- [x] 503 New author posts watch beyond breakdown (public record, dedupe vs HINTS.md; no contact)
+- [x] 504 If landed: capture/archive/dedupe + statement classification per seat-302 taxonomy; if not, absence ledger entry
+- [x] 505 Grey/map statements: sourced parameter or theme (LR = 1 if theme); watch entry if not landed
+- [x] 506 Token/WIF/mask statements vs PUZZLE.md contradictions; watch entry if not landed
+- [x] 507 Rainbow/BSGS/skip statements: operation named or theme repeated; skip-N trigger check for late-run Batch 48
+- [x] 508 Mirror/tool/generator/hint-cadence statements: mirror-parameter trigger check for late-run Batch 48, seat-240 trigger check
+- [x] 509 LR + routing per seat-303 rules: trigger fired or not, one bounded pre-emptive batch sized or none
+- [x] 510 Batch51 synthesis: INTAKE-LANDED / INTAKE-NOT-LANDED verdict + HINTS.md update draft or watch record
 
 ## Batch 52 — Gate negative controls + provenance parent legs (LEDGER; no flip path)
 - [ ] 511 Census/relation gate negative control A (seat-434 §4): observed failing in CI or still-open named
