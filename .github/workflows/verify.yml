@@ -64,3 +64,5 @@ jobs:
         run: python tools/ci/check_378_inventory.py
       - name: MITM protocol synthetic proof (seat 317, exit table seat 435)
         run: python tools/ci/check_317_mitm.py
+      - name: Batch53 seat 529 tier-table v6 (temporary)
+        run: python tools/ci/check_529_tiers.py

@@ -55,16 +55,16 @@
 - [x] 520 Batch52 synthesis: controls + provenance closed/open per item, no weight movement
 
 ## Batch 53 — UNSET cells + deferred-tier pricing closure (LEDGER; priceable only, no run authorised, no flip path)
-- [ ] 521 UNSET-cell inventory freeze from seat 448 list; recovery from existing artefacts/CI logs only, no new enumeration or oracle contact
-- [ ] 522 Gross F_clean for R1/R3/R4/R5/R6 recovered from artefacts or carried UNSET, never zero-filled or estimated
-- [ ] 523 Removal-class splits recovered or carried UNSET per tier
-- [ ] 524 Control rows for R1/R1b/R2/R4/R5/R6 recovered or carried UNSET; absence never read as a pass
-- [ ] 525 Gate-passers per placement recovered or carried UNSET; truncated=0 stays lane-qualified
-- [ ] 526 R6 F_unique + truncated recovered or carried UNSET; R2 closed empty-by-supply re-asserted
-- [ ] 527 R3 admitted-subset composition tension (361 vs 365 scan families, batch 45) settled from artefacts or carried as Run C scope blocker
-- [ ] 528 R3/R4 deferred states re-asserted: deferred is not closed, searched 0, R4 qualifiers 143 is a floor, never an expect value
-- [ ] 529 Tier-table v6: gross vs unique, deferred rows + reopening triggers per seat-369 format, UNSET cells named
-- [ ] 530 Batch53 synthesis: tier states one line each, PRICEABLE or PRICEABLE-WITH-UNSET-CELLS, authorises no run
+- [x] 521 UNSET-cell inventory freeze from seat 448 list; recovery from existing artefacts/CI logs only, no new enumeration or oracle contact
+- [x] 522 Gross F_clean for R1/R3/R4/R5/R6 recovered from artefacts or carried UNSET, never zero-filled or estimated
+- [x] 523 Removal-class splits recovered or carried UNSET per tier
+- [x] 524 Control rows for R1/R1b/R2/R4/R5/R6 recovered or carried UNSET; absence never read as a pass
+- [x] 525 Gate-passers per placement recovered or carried UNSET; truncated=0 stays lane-qualified
+- [x] 526 R6 F_unique + truncated recovered or carried UNSET; R2 closed empty-by-supply re-asserted
+- [x] 527 R3 admitted-subset composition tension (361 vs 365 scan families, batch 45) settled from artefacts or carried as Run C scope blocker
+- [x] 528 R3/R4 deferred states re-asserted: deferred is not closed, searched 0, R4 qualifiers 143 is a floor, never an expect value
+- [x] 529 Tier-table v6: gross vs unique, deferred rows + reopening triggers per seat-369 format, UNSET cells named
+- [x] 530 Batch53 synthesis: tier states one line each, PRICEABLE or PRICEABLE-WITH-UNSET-CELLS, authorises no run
 
 ## Batch 54 — Public-surface delta repeat (TRIGGER-WATCH; no flip path without new material, landed parameter pre-empts)
 - [ ] 531 X replies surface delta since batch 43 (parent live-browser leg flagged; no contact, no seat claim)
