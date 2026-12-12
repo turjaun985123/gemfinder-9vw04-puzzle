@@ -5,7 +5,7 @@ seats 451-490 uncounted). Candidates checked 0, hits 0,
 NOT SOLVED. Verdict: **SYNTHESIS-V5 / GATE-A-UNAPPROVED /
 GATE-B-NO-GO**. Round 5 complete. Weights K 6.4 / P 5.5 /
 N 88.1 verbatim, Δ=0/0/0 batches 41-45 (494). Gross 660,133,
-no unique total. CI: pending (filled in verdict commit).
+no unique total. CI: 48936155522 GREEN.
 
 - 491 Ranking v5: breakdown intake (CONDITIONAL) > author ask
   bundle-of-3 (CONDITIONAL, Gate A closed) > MITM A+R1
