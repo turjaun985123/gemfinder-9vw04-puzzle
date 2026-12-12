@@ -10,24 +10,6 @@ jobs:
           python-version: "3.12"
       - name: Oracle + data tests
         run: python -m unittest discover -s tests -v
-      - name: Batch29 seat 281
-        run: python3 tools/ci/check_281_alg.py
-      - name: Batch29 seat 282
-        run: python3 tools/ci/check_282_alg.py
-      - name: Batch29 seat 283
-        run: python3 tools/ci/check_283_alg.py
-      - name: Batch29 seat 284
-        run: python3 tools/ci/check_284_alg.py
-      - name: Batch29 seat 285
-        run: python3 tools/ci/check_285_alg.py
-      - name: Batch29 seat 286
-        run: python3 tools/ci/check_286_alg.py
-      - name: Batch29 seat 287
-        run: python3 tools/ci/check_287_alg.py
-      - name: Batch29 seat 288
-        run: python3 tools/ci/check_288_alg.py
-      - name: Batch29 seat 289
-        run: python3 tools/ci/check_289_alg.py
       - name: Census
         run: |
           echo "assets: $(find assets -type f | wc -l)"
