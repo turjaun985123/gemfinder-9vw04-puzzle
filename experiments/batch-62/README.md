@@ -3,7 +3,7 @@
 Actual 10/10 ran (cumulative 530). Candidates checked 0, hits 0,
 NOT SOLVED. Verdict (seat 620 template): **T2-PAPER-KILLED** —
 pack ready for T1/T3 only, no lookup run, no adoption made.
-Weights K 6.4 / P 5.5 / N 88.1 verbatim. CI: pending.
+Weights K 6.4 / P 5.5 / N 88.1 verbatim. CI: 48937579302 GREEN.
 
 - 611 Adoption pack: T1/T2/T3 unadopted candidates, adoption is
   owner/coordinator decision per row, silence = unadopted.
