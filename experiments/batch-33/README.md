@@ -1,6 +1,6 @@
 # Batch 33 — Public-surface gaps closure (seats 321–330)
 
-**Status: 10/10 seats ran. Cumulative 330 agents. Candidates checked 0, hits 0, NOT SOLVED. CI pending.**
+**Status: 10/10 seats ran. Cumulative 330 agents. Candidates checked 0, hits 0, NOT SOLVED. CI GREEN.**
 
 Verdict: **SURFACE-INCONCLUSIVE** (per seat 330's tightened rule: SURFACE-NULL requires every open leg searched or returned by a parent leg). Indexed surface is null everywhere searched, but three legs remain unrun: X replies (unindexed, parent live-browser leg), KryoTutorias video metadata (HTTP 429, 4th seat), Reddit (search index effectively blind to reddit.com). No weight movement; K 6.4 / P 5.5 / N 88.1 stand. Prize re-verified UNMOVED 2026-12-12 (seat 329, two explorers, 2,020,760 sats, 2 UTXOs, mempool 0).
 
@@ -17,4 +17,4 @@ Verdict: **SURFACE-INCONCLUSIVE** (per seat 330's tightened rule: SURFACE-NULL r
 
 Parent live-browser legs outstanding: L1 X replies (321 targets), L2 video metadata 429 retry, Reddit search route, direct author profile+replies since status 2131453014422716899. Recommendation from seats 322/323/325: no calendar re-census; trigger-only (breakdown landing, prize move, named claim).
 
-CI: pending.
+CI: commit 0c086f4, run 48932589940 GREEN first push (oracle+data tests, census; no candidate scripts this batch).
