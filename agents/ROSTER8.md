@@ -79,16 +79,16 @@
 # performed or claimed by a seat. Synthesis batch is last.
 
 ## Batch 71 — Controls execution design (LEDGER/design; no flip path, no control run)
-- [ ] 701 Controls A/B/C state re-asserted from Batch 64: CONTROLS-OPEN-CARRIED, B-route ruling owed, control C protocol (seat 634) coordinator-executable with no ruling needed
-- [ ] 702 Control C execution design: scratch-branch/CI steps frozen, planted-failure fixtures named, pass = observed failing in CI, scratch runs never read as passes
-- [ ] 703 Control A design: sequencing behind B ruling (seat 587), closure-bar ambiguity (514 third plant) resolved on paper or carried named
-- [ ] 704 Control B design: four verbatim ruling options (seat 633) refreshed as owner one-lines, public-scratch vs private-mirror consequences stated, draft only
-- [ ] 705 Negative-control semantics: what each control proves, what it cannot prove, failure-of-control vs failure-of-pipeline distinguished
-- [ ] 706 CI wiring design: job/step placement, artefact retention, counts-only logging, no key-shaped material in fixtures
-- [ ] 707 Rollback/abort design: control run contaminating main, fixture leakage, stop rules
-- [ ] 708 Coordinator run-book: exact commands/order for Batch 76, estimated seat cost, prerequisites named per control
-- [ ] 709 Owner/coordinator one-line options: rule B-route / run C only / defer; draft only, authorises no execution
-- [ ] 710 Batch71 synthesis: execution-ready or blocker named per control, Batch 76 gate named
+- [x] 701 Controls A/B/C state re-asserted from Batch 64: CONTROLS-OPEN-CARRIED, B-route ruling owed, control C protocol (seat 634) coordinator-executable with no ruling needed
+- [x] 702 Control C execution design: scratch-branch/CI steps frozen, planted-failure fixtures named, pass = observed failing in CI, scratch runs never read as passes
+- [x] 703 Control A design: sequencing behind B ruling (seat 587), closure-bar ambiguity (514 third plant) resolved on paper or carried named
+- [x] 704 Control B design: four verbatim ruling options (seat 633) refreshed as owner one-lines, public-scratch vs private-mirror consequences stated, draft only
+- [x] 705 Negative-control semantics: what each control proves, what it cannot prove, failure-of-control vs failure-of-pipeline distinguished
+- [x] 706 CI wiring design: job/step placement, artefact retention, counts-only logging, no key-shaped material in fixtures
+- [x] 707 Rollback/abort design: control run contaminating main, fixture leakage, stop rules
+- [x] 708 Coordinator run-book: exact commands/order for Batch 76, estimated seat cost, prerequisites named per control
+- [x] 709 Owner/coordinator one-line options: rule B-route / run C only / defer; draft only, authorises no execution
+- [x] 710 Batch71 synthesis: execution-ready or blocker named per control, Batch 76 gate named
 
 ## Batch 72 — Breakdown-post preparation (LEDGER/design; no flip path, nothing published)
 - [ ] 711 Purpose audit: what a breakdown post would ask for (parameter slots per seat-538), what it must not ask, relation to Gate A A1-A5
