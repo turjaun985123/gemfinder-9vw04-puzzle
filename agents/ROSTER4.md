@@ -119,13 +119,13 @@
 - [x] 390 Batch39 synthesis: decision pack leading with both gate states
 
 ## Batch 40 — Synthesis v4 + Round 5 design
-- [ ] 391 Ranking v4 (batch verdicts + named triggers only)
-- [ ] 392 Negative ledger v4 final (unique vs gross, per-lane, never summed)
-- [ ] 393 Hint cross-check v4 (breakdown included, theme = LR 1)
-- [ ] 394 Generator/construction verdict v4 (Δ table vs K 6.4 / P 5.5 / N 88.1)
-- [ ] 395 Grey/fragment verdict v4 (demoted state + tier states, triggers only)
-- [ ] 396 MITM readiness final gate v4 (Run A/B/C status one line each)
-- [ ] 397 Gap v4 (unknowns from verdict states; author/Run-A-only gaps labelled)
-- [ ] 398 Decision pack v4 (Decisions A/B gate states first paragraph)
-- [ ] 399 Reproducibility v4 (CI ids/verdicts batches 31-39, counts traceable)
-- [ ] 400 Round 5 roster design (seats 401-500) from ranked gaps, flip path per batch
+- [x] 391 Ranking v4 (batch verdicts + named triggers only)
+- [x] 392 Negative ledger v4 final (unique vs gross, per-lane, never summed)
+- [x] 393 Hint cross-check v4 (breakdown included, theme = LR 1)
+- [x] 394 Generator/construction verdict v4 (Δ table vs K 6.4 / P 5.5 / N 88.1)
+- [x] 395 Grey/fragment verdict v4 (demoted state + tier states, triggers only)
+- [x] 396 MITM readiness final gate v4 (Run A/B/C status one line each)
+- [x] 397 Gap v4 (unknowns from verdict states; author/Run-A-only gaps labelled)
+- [x] 398 Decision pack v4 (Decisions A/B gate states first paragraph)
+- [x] 399 Reproducibility v4 (CI ids/verdicts batches 31-39, counts traceable)
+- [x] 400 Round 5 roster design (seats 401-500) from ranked gaps, flip path per batch

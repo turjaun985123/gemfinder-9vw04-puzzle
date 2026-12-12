@@ -1,6 +1,6 @@
 # Gem Finder 9vw04 puzzle — continuous solve programme
 
-**Status: NOT SOLVED. Hits: 0. 370 agents ran (batches 01-37), batch 38 in progress, standing order 2026-12-12: don't stop until solved; Round 4 seats 301-400 in agents/ROSTER4.md. Latest: experiments/batch-37/ TIER-TABLE-FINALISED (Run A NOT STARTED/solver UNBUILT/NO-GO; Run B/C priceable only). Weights K 6.4/P 5.5/N 88.1. Breakdown promise 2026-12-12 INTAKE-NOT-LANDED.**
+**Status: NOT SOLVED. Hits: 0. 400 agents ran (batches 01-40), Round 5 seats 401-500 in agents/ROSTER5.md, standing order 2026-12-12: don't stop until solved; Round 4 seats 301-400 in agents/ROSTER4.md. Latest: experiments/batch-37/ TIER-TABLE-FINALISED (Run A NOT STARTED/solver UNBUILT/NO-GO; Run B/C priceable only). Weights K 6.4/P 5.5/N 88.1. Breakdown promise 2026-12-12 INTAKE-NOT-LANDED.**
 
 Public research repo (owner order 2026-12-11, so CI can run) for the
 Bitcoin WIF puzzle posted by
