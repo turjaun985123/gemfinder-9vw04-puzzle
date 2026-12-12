@@ -105,16 +105,16 @@
 - [x] 640 Batch64 synthesis: controls + provenance closed/open per item, SURFACE-NULL still forbidden or legs all closed, no weight movement
 
 ## Batch 65 — UNSET/deferred closure on new artefacts only (LEDGER; priceable only, no run authorised, no flip path)
-- [ ] 641 New-artefact audit since Batch 53/588: late-run outputs, CI logs, detector/intake material — or CARRY-UNCHANGED recorded, nothing upgraded without source
-- [ ] 642 R1b 311-vs-484 tension (seat 588): settled from artefacts or carried named, never averaged or zero-filled
-- [ ] 643 R3 composition tension (361 vs 365 scan families, seat 527): settled or carried as Run C scope blocker for late-run Batch 57
-- [ ] 644 Truncated-366 correction (seat 588) re-asserted; truncated=0 stays lane-qualified, absence never read as a pass
-- [ ] 645 Gross F_clean / removal splits / control rows / gate-passers: recovered from new artefacts or carried UNSET per cell
-- [ ] 646 R6 F_unique + truncated recovered or carried UNSET; R2 closed empty-by-supply re-asserted
-- [ ] 647 Deferred R3/R4 states re-asserted: deferred is not closed, searched 0, R4 qualifiers 143 is a floor, never an expect value
-- [ ] 648 Re-pricing only if a measured rate landed (late-run 47): session costs refreshed, else prices carried verbatim, no hours invented
-- [ ] 649 Tier-table v7: gross vs unique, deferred rows + reopening triggers per seat-369 format, UNSET cells named
-- [ ] 650 Batch65 synthesis: tier states one line each, PRICEABLE or PRICEABLE-WITH-UNSET-CELLS, authorises no run
+- [x] 641 New-artefact audit since Batch 53/588: late-run outputs, CI logs, detector/intake material — or CARRY-UNCHANGED recorded, nothing upgraded without source
+- [x] 642 R1b 311-vs-484 tension (seat 588): settled from artefacts or carried named, never averaged or zero-filled
+- [x] 643 R3 composition tension (361 vs 365 scan families, seat 527): settled or carried as Run C scope blocker for late-run Batch 57
+- [x] 644 Truncated-366 correction (seat 588) re-asserted; truncated=0 stays lane-qualified, absence never read as a pass
+- [x] 645 Gross F_clean / removal splits / control rows / gate-passers: recovered from new artefacts or carried UNSET per cell
+- [x] 646 R6 F_unique + truncated recovered or carried UNSET; R2 closed empty-by-supply re-asserted
+- [x] 647 Deferred R3/R4 states re-asserted: deferred is not closed, searched 0, R4 qualifiers 143 is a floor, never an expect value
+- [x] 648 Re-pricing only if a measured rate landed (late-run 47): session costs refreshed, else prices carried verbatim, no hours invented
+- [x] 649 Tier-table v7: gross vs unique, deferred rows + reopening triggers per seat-369 format, UNSET cells named
+- [x] 650 Batch65 synthesis: tier states one line each, PRICEABLE or PRICEABLE-WITH-UNSET-CELLS, authorises no run
 
 ## Batch 66 — S-row pre-registration refresh S2/S5/S4 (LEDGER/design; no flip path, none run)
 - [ ] 651 Census state re-asserted: agent-428 ranking S2 > S5 > S4 > S6 > S3 (gated) > S7 > S8, no S-row executed since, T-row outcomes from Batch 63 folded in or absent named
